@@ -1,0 +1,732 @@
+/* ==========================================================================
+   OSPIRA SUBSCRIPTION PAGE
+   Section: Warm Ivory #F7F5F0 | Cards: Deep Navy #0B1020
+   ========================================================================== */
+
+/* ── 1. HERO ─────────────────────────────────────────────────────────────── */
+.mem-hero {
+  padding: clamp(80px, 10vh, 120px) 0 clamp(72px, 9vh, 108px);
+  background-color: #0B1020;
+  border-bottom: 1px solid rgba(177, 138, 56, 0.18);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.mem-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(177, 138, 56, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(177, 138, 56, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+  pointer-events: none;
+}
+
+.mem-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 80% 70% at 50% 40%, rgba(11, 16, 32, 0) 0%, rgba(11, 16, 32, 0.65) 100%);
+  pointer-events: none;
+}
+
+.mem-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.mem-hero-eyebrow {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  color: var(--ospira-accent-gold);
+  margin-bottom: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mem-hero-eyebrow::before,
+.mem-hero-eyebrow::after {
+  content: "";
+  display: inline-block;
+  width: 28px;
+  height: 1px;
+  background: var(--ospira-accent-gold);
+}
+
+.mem-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 4.5vw + 0.5rem, 4.125rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: #F7F5F0;
+  margin-bottom: 0;
+}
+
+.mem-hero-editorial {
+  display: block;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.35rem, 2vw + 0.4rem, 1.875rem);
+  color: var(--ospira-accent-gold);
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  margin-top: 12px;
+  margin-bottom: 24px;
+}
+
+.mem-hero-lede {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 0.5vw + 0.85rem, 1.125rem);
+  font-weight: 400;
+  line-height: 1.7;
+  color: #C2C8D4;
+  max-width: 52ch;
+  margin: 0 auto 36px;
+}
+
+/* ── 2. SUBSCRIPTION OPTIONS SECTION ──────────────────────────────────────── */
+.mem-options {
+  padding: clamp(72px, 9vh, 108px) 0 clamp(56px, 7vh, 84px);
+  background-color: #F7F5F0;
+}
+
+.mem-options-header {
+  text-align: center;
+  margin-bottom: clamp(44px, 5.5vh, 64px);
+}
+
+.mem-options-eyebrow {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  color: var(--ospira-gold-accessible);
+  margin-bottom: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mem-options-eyebrow::before,
+.mem-options-eyebrow::after {
+  content: "";
+  display: inline-block;
+  width: 28px;
+  height: 1px;
+  background: var(--ospira-gold-accessible);
+}
+
+.mem-options-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3vw + 0.4rem, 2.875rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--ospira-dark-text-primary);
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.mem-options-title em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--ospira-gold-accessible);
+}
+
+.mem-options-lede {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 0.5vw + 0.85rem, 1.1rem);
+  font-weight: 400;
+  color: #535D6E;
+  line-height: 1.65;
+  max-width: 56ch;
+  margin: 0 auto;
+}
+
+/* ── 3. THREE-CARD GRID ──────────────────────────────────────────────────── */
+.mem-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 2vw, 26px);
+  align-items: stretch;
+}
+
+/* ── 4. INDIVIDUAL CARD ──────────────────────────────────────────────────── */
+.mem-card {
+  background-color: #0B1020;
+  border: 1px solid rgba(177, 138, 56, 0.22);
+  border-radius: 14px;
+  padding: clamp(28px, 2.6vw, 36px);
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 12px 40px -8px rgba(11, 16, 32, 0.14), 0 2px 6px rgba(11, 16, 32, 0.05);
+  transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.mem-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(177, 138, 56, 0.45);
+  box-shadow: 0 24px 56px -10px rgba(11, 16, 32, 0.22), 0 4px 12px rgba(11, 16, 32, 0.07);
+}
+
+.mem-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, rgba(177, 138, 56, 0.55), transparent);
+  opacity: 0;
+  transition: opacity 0.24s ease;
+}
+
+.mem-card:hover::before {
+  opacity: 1;
+}
+
+.mem-card-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.mem-card-level {
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ospira-gold);
+  line-height: 1;
+}
+
+.mem-card-descriptor {
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--ospira-light-text-muted);
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.mem-card-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.875rem, 2.4vw, 2.375rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  color: var(--ospira-light-text-primary);
+  margin: 0 0 10px 0;
+}
+
+.mem-card-promise {
+  font-family: var(--font-display);
+  font-size: clamp(0.975rem, 1.1vw, 1.05rem);
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--ospira-light-text-secondary);
+  margin: 0 0 20px 0;
+}
+
+.mem-card-audience {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--ospira-light-text-muted);
+  margin: 0 0 20px 0;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(177, 138, 56, 0.14);
+}
+
+.mem-card-audience strong {
+  color: var(--ospira-light-text-secondary);
+  font-weight: 600;
+}
+
+/* ── CARD VISUAL AREA ────────────────────────────────────────────────────── */
+.mem-card-visual {
+  background: #0D111F;
+  border: 1px solid rgba(177, 138, 56, 0.1);
+  border-radius: 9px;
+  padding: 14px;
+  margin-bottom: 20px;
+  min-height: 148px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  position: relative;
+  overflow: hidden;
+}
+
+.mem-card-visual-tag {
+  font-family: var(--font-sans);
+  font-size: 8.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ospira-accent-gold);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.mem-card-visual-tag::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--ospira-accent-gold);
+  flex-shrink: 0;
+  animation: mem-pulse 2.5s infinite;
+}
+
+@keyframes mem-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+/* Signal rows (Level 01) */
+.mem-signal-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mem-signal-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 6px 8px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.mem-signal-item.sig-flag {
+  background: rgba(177, 138, 56, 0.07);
+  border-color: rgba(177, 138, 56, 0.2);
+}
+
+.mem-signal-item.sig-ok {
+  background: rgba(45, 138, 82, 0.05);
+  border-color: rgba(45, 138, 82, 0.14);
+}
+
+.mem-signal-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.sig-flag .mem-signal-dot { background: var(--ospira-accent-gold); }
+.sig-ok .mem-signal-dot { background: #2D8A52; }
+.mem-signal-item:not(.sig-flag):not(.sig-ok) .mem-signal-dot { background: var(--ospira-light-text-muted); }
+
+.mem-signal-text-wrap { flex: 1; }
+
+.mem-signal-lbl {
+  font-family: var(--font-sans);
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin-bottom: 1px;
+}
+
+.sig-flag .mem-signal-lbl { color: var(--ospira-accent-gold); }
+.sig-ok .mem-signal-lbl { color: var(--ospira-signal-ok-bright); }
+.mem-signal-item:not(.sig-flag):not(.sig-ok) .mem-signal-lbl { color: var(--ospira-light-text-muted); }
+
+.mem-signal-txt {
+  font-family: var(--font-sans);
+  font-size: 10px;
+  color: #8892A4;
+  line-height: 1.35;
+}
+
+/* Action flow (Level 02) */
+.mem-action-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mem-action-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 9px;
+  border-radius: 5px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.mem-action-step.act-ospira {
+  background: rgba(177, 138, 56, 0.08);
+  border-color: rgba(177, 138, 56, 0.22);
+}
+
+.mem-action-num {
+  font-family: var(--font-display);
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--ospira-accent-gold);
+  width: 14px;
+  flex-shrink: 0;
+}
+
+.mem-action-label {
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 600;
+  color: #C2C8D4;
+  flex: 1;
+}
+
+.mem-action-owner {
+  font-family: var(--font-sans);
+  font-size: 8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 2px 6px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.act-ospira .mem-action-owner {
+  background: rgba(177, 138, 56, 0.18);
+  color: var(--ospira-gold);
+}
+
+.mem-action-step:not(.act-ospira) .mem-action-owner {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--ospira-light-text-muted);
+}
+
+/* Partnership dual-column (Level 03) */
+.mem-partner-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mem-partner-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.mem-partner-col {
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+.mem-partner-col.col-hotel {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.mem-partner-col.col-ospira {
+  background: rgba(177, 138, 56, 0.09);
+  border: 1px solid rgba(177, 138, 56, 0.26);
+}
+
+.mem-partner-col-hd {
+  font-family: var(--font-sans);
+  font-size: 8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  margin-bottom: 7px;
+}
+
+.col-hotel .mem-partner-col-hd { color: #8892A4; }
+.col-ospira .mem-partner-col-hd { color: var(--ospira-accent-gold); }
+
+.mem-partner-item {
+  font-family: var(--font-sans);
+  font-size: 9.5px;
+  color: #C2C8D4;
+  line-height: 1.4;
+  margin: 0 0 4px 0;
+}
+
+.mem-partner-item::before {
+  content: "·  ";
+  color: rgba(177, 138, 56, 0.5);
+}
+
+.mem-partner-divider {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 2px 0;
+}
+
+.mem-partner-divider-line {
+  flex: 1;
+  height: 1px;
+  background: rgba(177, 138, 56, 0.14);
+}
+
+.mem-partner-divider-lbl {
+  font-family: var(--font-sans);
+  font-size: 7.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ospira-light-text-muted);
+}
+
+/* ── SUPPORTING DETAIL LISTS ─────────────────────────────────────────────── */
+.mem-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 20px;
+  margin-bottom: 0;
+}
+
+.mem-detail-group-label {
+  font-family: var(--font-sans);
+  font-size: 9.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--ospira-accent-gold);
+  margin-bottom: 7px;
+}
+
+.mem-detail-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mem-detail-list li {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.45;
+  color: #C2C8D4;
+  padding-left: 14px;
+  position: relative;
+}
+
+.mem-detail-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: rgba(177, 138, 56, 0.45);
+}
+
+/* Card bottom CTA */
+.mem-card-bottom {
+  margin-top: auto;
+  padding-top: 22px;
+  border-top: 1px solid rgba(177, 138, 56, 0.13);
+}
+
+.mem-card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ospira-light-text-primary);
+  text-decoration: underline;
+  text-decoration-color: rgba(177, 138, 56, 0.4);
+  text-underline-offset: 4px;
+  transition: color 0.18s ease, text-decoration-color 0.18s ease;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.mem-card-cta:hover {
+  color: var(--ospira-gold-hover);
+  text-decoration-color: var(--ospira-gold-hover);
+}
+
+.mem-cta-arrow {
+  color: var(--ospira-gold);
+  font-size: 14px;
+  transition: transform 0.18s ease;
+  display: inline-block;
+}
+
+.mem-card-cta:hover .mem-cta-arrow {
+  transform: translateX(4px);
+}
+
+/* ── 5. BRIDGE SECTION ───────────────────────────────────────────────────── */
+.mem-bridge {
+  padding: clamp(48px, 6vh, 72px) 0;
+  background-color: #F7F5F0;
+  border-top: 1px solid rgba(11, 16, 32, 0.07);
+  border-bottom: 1px solid rgba(177, 138, 56, 0.15);
+}
+
+.mem-bridge-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(24px, 4vw, 56px);
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.mem-bridge-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.375rem, 2vw + 0.3rem, 1.875rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #0B1020;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.mem-bridge-desc {
+  font-family: var(--font-sans);
+  font-size: 14.5px;
+  color: #667085;
+  line-height: 1.65;
+  max-width: 46ch;
+  margin: 0;
+}
+
+.mem-bridge-action { flex-shrink: 0; }
+
+/* ── 6. FINAL CTA ────────────────────────────────────────────────────────── */
+.mem-cta-section {
+  padding: clamp(80px, 10vh, 120px) 0;
+  background: #0B1020;
+  border-top: 1px solid rgba(177, 138, 56, 0.18);
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.mem-cta-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(177, 138, 56, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(177, 138, 56, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+  pointer-events: none;
+}
+
+.mem-cta-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 60% at 50% 50%, rgba(11, 16, 32, 0) 0%, rgba(11, 16, 32, 0.72) 100%);
+  pointer-events: none;
+}
+
+.mem-cta-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.mem-cta-eyebrow {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  color: var(--ospira-accent-gold);
+  margin-bottom: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mem-cta-eyebrow::before,
+.mem-cta-eyebrow::after {
+  content: "";
+  display: inline-block;
+  width: 32px;
+  height: 1px;
+  background: var(--ospira-accent-gold);
+}
+
+.mem-cta-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw + 0.5rem, 3.25rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #F7F5F0;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.mem-cta-title em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--ospira-accent-gold);
+}
+
+.mem-cta-sub {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 0.5vw + 0.85rem, 1.125rem);
+  font-weight: 400;
+  color: #8892A4;
+  line-height: 1.65;
+  max-width: 46ch;
+  margin: 0 auto 36px;
+}
+
+/* ── RESPONSIVE ──────────────────────────────────────────────────────────── */
+@media (max-width: 960px) {
+  .mem-cards-grid {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 20px;
+  }
+  .mem-bridge-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .mem-bridge-desc { max-width: none; }
+}
+
+@media (max-width: 600px) {
+  .mem-card { padding: 24px 20px; border-radius: 12px; }
+  .mem-card-title { font-size: 1.75rem; }
+  .mem-details { grid-template-columns: 1fr; gap: 12px; }
+}

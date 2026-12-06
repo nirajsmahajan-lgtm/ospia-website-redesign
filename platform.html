@@ -1,0 +1,1229 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ospira Platform | Hospitality Command Center | Ospira</title>
+  <meta name="description" content="Ospira connects to the systems your hotel already uses, watches 13 watch areas and 411 KPIs overnight, and delivers one brief every morning with 26 dashboards behind it.">
+
+  <!-- Typography: Manrope (Headlines), Fraunces (Editorial/Italic Serif), Hanken Grotesk (Body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Hanken+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Hanken+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
+  </noscript>
+
+  <link rel="stylesheet" href="/css/variables.css">
+  <link rel="stylesheet" href="/css/theme.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/navigation.css">
+  <link rel="stylesheet" href="/css/sections.css">
+  <link rel="stylesheet" href="/css/how-it-works.css">
+  <link rel="stylesheet" href="/css/what-ospira-does.css">
+  <link rel="stylesheet" href="/css/video-theater.css">
+  <link rel="stylesheet" href="/css/platform.css">
+  <link rel="stylesheet" href="/css/footer.css">
+  <link rel="stylesheet" href="/css/mobile-polish.css">
+  <link rel="stylesheet" href="/css/motion.css">
+  <link rel="stylesheet" href="/css/twinkle-stars.css">
+  <!-- Inline theme init: runs synchronously before first paint to prevent theme flash -->
+  <script>
+    (function(){var t=localStorage.getItem('ospira_theme_preference');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}})();
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- GLOBAL STICKY HEADER -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-lockup" aria-label="Ospira Homepage">
+        <svg class="brand-mark-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="41.176" stroke="var(--ospira-accent-gold)" stroke-width="6.765" />
+          <circle cx="50" cy="50" r="14.706" fill="var(--ospira-accent-gold)" />
+        </svg>
+        <span class="brand-wordmark">spira</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <a href="/hotel-marketing.html" class="nav-link">Hotel Marketing</a>
+        <a href="/platform.html" class="nav-link active">Platform</a>
+        <a href="/hotel-owners.html" class="nav-link">For Hotel Owners</a>
+        <a href="/banquets.html" class="nav-link">Banquets</a>
+        <a href="/ways-to-work.html" class="nav-link">Ways to Work With Us</a>
+        <a href="/about.html" class="nav-link">About</a>
+        <a href="/contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- The Ambient Dimmer (Hospitality Day / Night Transition) -->
+        <button class="ambient-dimmer" id="theme-dimmer-btn" aria-label="Toggle hospitality ambiance" title="Hospitality Ambient Dimmer">
+          <svg class="dimmer-icon" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+          <div class="dimmer-track">
+            <div class="dimmer-dial"></div>
+          </div>
+          <svg class="dimmer-icon" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+
+        <a href="/#audit" class="btn btn-primary btn-sm">
+          Book a 30-min Audit
+        </a>
+
+        <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <ul class="mobile-nav-list">
+      <li>
+        <a href="/hotel-marketing.html" class="mobile-nav-link">
+          <span>Hotel Marketing</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
+      <li>
+        <a href="/platform.html" class="mobile-nav-link active">
+          <span>Platform</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
+      <li>
+        <a href="/hotel-owners.html" class="mobile-nav-link">
+          <span>For Hotel Owners</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
+      <li>
+        <a href="/banquets.html" class="mobile-nav-link">
+          <span>Banquets</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
+      <li>
+        <a href="/ways-to-work.html" class="mobile-nav-link">
+          <span>Ways to Work With Us</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
+      <li>
+        <a href="/about.html" class="mobile-nav-link">
+          <span>About</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
+      <li>
+        <a href="/contact.html" class="mobile-nav-link">
+          <span>Contact</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
+    </ul>
+
+    <div class="mobile-drawer-footer">
+      <a href="/#audit" class="btn btn-primary btn-lg" style="width: 100%;">Book a 30-min Audit</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+
+    <!-- ====================================================================
+         01. PLATFORM INTRODUCTION
+         Hospitality Command Center overview and conceptual flow
+         ==================================================================== -->
+    <section class="section ground-dark plat-hero" id="platform-intro">
+      <svg class="radar-watermark top-right" width="460" height="460" viewBox="0 0 460 460" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="radarSweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#B18A38" stop-opacity="0" />
+            <stop offset="60%" stop-color="#B18A38" stop-opacity="0.06" />
+            <stop offset="100%" stop-color="#B18A38" stop-opacity="0.22" />
+          </linearGradient>
+        </defs>
+        <g class="radar-rings">
+          <circle cx="360" cy="100" r="70" />
+          <circle cx="360" cy="100" r="140" />
+          <circle cx="360" cy="100" r="220" />
+          <circle cx="360" cy="100" r="300" />
+        </g>
+        <g class="radar-sweep-arm">
+          <path class="radar-sweep-wedge" d="M 360 100 L 360 -205 A 305 305 0 0 0 207.5 -164.1 Z" />
+          <line class="radar-sweep-line" x1="360" y1="100" x2="360" y2="-205" />
+        </g>
+        <!-- Detection Targets: 10 Synchronized Radar Blips -->
+        <g class="radar-target radar-target-1">
+          <circle class="radar-ping radar-ping-1" cx="391.5" cy="145.1" r="2.5" />
+          <circle class="radar-blip radar-blip-1" cx="391.5" cy="145.1" r="2.5" />
+        </g>
+        <g class="radar-target radar-target-2">
+          <circle class="radar-ping radar-ping-2" cx="376.2" cy="176.3" r="2.5" />
+          <circle class="radar-blip radar-blip-2" cx="376.2" cy="176.3" r="2.5" />
+        </g>
+        <g class="radar-target radar-target-3">
+          <circle class="radar-ping radar-ping-3" cx="337.7" cy="258.4" r="3.5" />
+          <circle class="radar-blip radar-blip-3" cx="337.7" cy="258.4" r="3.5" />
+        </g>
+        <g class="radar-target radar-target-4">
+          <circle class="radar-ping radar-ping-4" cx="311.4" cy="204.2" r="3" />
+          <circle class="radar-blip radar-blip-4" cx="311.4" cy="204.2" r="3" />
+        </g>
+        <g class="radar-target radar-target-5">
+          <circle class="radar-ping radar-ping-5" cx="199.9" cy="304.9" r="4" />
+          <circle class="radar-blip radar-blip-5" cx="199.9" cy="304.9" r="4" />
+        </g>
+        <g class="radar-target radar-target-6">
+          <circle class="radar-ping radar-ping-6" cx="212.4" cy="199.5" r="3.5" />
+          <circle class="radar-blip radar-blip-6" cx="212.4" cy="199.5" r="3.5" />
+        </g>
+        <g class="radar-target radar-target-7">
+          <circle class="radar-ping radar-ping-7" cx="269.6" cy="129.4" r="2.5" />
+          <circle class="radar-blip radar-blip-7" cx="269.6" cy="129.4" r="2.5" />
+        </g>
+        <g class="radar-target radar-target-8">
+          <circle class="radar-ping radar-ping-8" cx="90.7" cy="118.8" r="3.5" />
+          <circle class="radar-blip radar-blip-8" cx="90.7" cy="118.8" r="3.5" />
+        </g>
+        <g class="radar-target radar-target-9">
+          <circle class="radar-ping radar-ping-9" cx="218.2" cy="69.9" r="3" />
+          <circle class="radar-blip radar-blip-9" cx="218.2" cy="69.9" r="3" />
+        </g>
+        <g class="radar-target radar-target-10">
+          <circle class="radar-ping radar-ping-10" cx="303.7" cy="67.5" r="2.5" />
+          <circle class="radar-blip radar-blip-10" cx="303.7" cy="67.5" r="2.5" />
+        </g>
+        <circle cx="360" cy="100" r="10" class="radar-dot" />
+      </svg>
+
+      <div class="container plat-hero-inner">
+        <div class="eyebrow">Ospira Platform &middot; Hospitality Command Center</div>
+        <h1 class="hero-title">
+          Your hotel's command center.<br>
+          <em>Built around what you already run.</em>
+        </h1>
+        <p class="lede">
+          Ospira connects to the systems your hotel already uses, monitors 13 watch areas across 411 KPIs overnight, and shows leadership what needs attention before it affects performance.
+        </p>
+
+        <div class="plat-hero-actions">
+          <a href="/#audit" class="btn btn-primary btn-lg">
+            Book a 30-min Audit
+            <span class="btn-arrow">&rarr;</span>
+          </a>
+          <a href="#product-tour" class="btn btn-secondary btn-lg">
+            Explore the platform
+          </a>
+        </div>
+
+        <div class="plat-metrics-strip" aria-label="Platform architecture metrics">
+          <div class="plat-metric-box">
+            <div class="plat-metric-num tabular-nums">13</div>
+            <div class="plat-metric-label">Watch Areas</div>
+          </div>
+          <div class="plat-metric-box">
+            <div class="plat-metric-num tabular-nums">26</div>
+            <div class="plat-metric-label">Dashboards</div>
+          </div>
+          <div class="plat-metric-box">
+            <div class="plat-metric-num tabular-nums">411</div>
+            <div class="plat-metric-label">KPIs Monitored</div>
+          </div>
+          <div class="plat-metric-box">
+            <div class="plat-metric-num tabular-nums">6:30 AM</div>
+            <div class="plat-metric-label">Morning Signal</div>
+          </div>
+        </div>
+
+        <!-- 3-Tier Visual Flow from What Ospira Does -->
+        <div class="guide-hero-concept-flow" aria-label="How the Ospira platform works">
+          <div class="concept-tier">
+            <div class="concept-tier-label">YOUR HOTEL</div>
+            <div class="concept-tier-sub">Revenue &middot; Bookings &middot; OTAs &middot; Operations &middot; Banquets</div>
+          </div>
+
+          <div class="concept-tier-connector" aria-hidden="true">
+            <svg viewBox="0 0 16 20" fill="none">
+              <line x1="8" y1="2" x2="8" y2="14" stroke="var(--ospira-accent-gold)" stroke-width="1.75"/>
+              <polyline points="4,11 8,16 12,11" stroke="var(--ospira-accent-gold)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <div class="concept-tier tier-ospira">
+            <div class="concept-tier-label">OSPIRA</div>
+            <div class="concept-tier-sub">Watches for what is changing &middot; Adds budget context &middot; Prioritizes</div>
+          </div>
+
+          <div class="concept-tier-connector" aria-hidden="true">
+            <svg viewBox="0 0 16 20" fill="none">
+              <line x1="8" y1="2" x2="8" y2="14" stroke="var(--ospira-accent-gold)" stroke-width="1.75"/>
+              <polyline points="4,11 8,16 12,11" stroke="var(--ospira-accent-gold)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <div class="concept-tier tier-output">
+            <div class="concept-tier-label">WHAT NEEDS ATTENTION</div>
+            <div class="concept-tier-sub" style="color: #C2C8D4;">One 60-second brief at 6:30 AM, backed by 26 drill-down dashboards</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         02. HOW OSPIRA CONNECTS
+         Read-only integrations without replacing existing systems
+         ==================================================================== -->
+    <section class="section ground-light" id="connect">
+      <div class="container">
+        <div style="text-align: center; max-width: 820px; margin: 0 auto;">
+          <div class="eyebrow">How Ospira Connects</div>
+          <h2 class="section-title">
+            We connect to what you already run.<br>
+            <em>Nothing gets replaced.</em>
+          </h2>
+          <p class="lede" style="margin: 0 auto;">
+            Your hotel already produces thousands of signals every day. Ospira connects securely on a read-only basis with no migrations, no new hardware, and no staff retraining.
+          </p>
+        </div>
+
+        <!-- Approved 4 System Connection Cards with Visual Diagrams -->
+        <div class="systems-grid">
+
+          <!-- System 1: PMS -->
+          <div class="system-card">
+            <div class="system-card-visual" aria-hidden="true">
+              <svg viewBox="0 0 240 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="system-visual-graphic" preserveAspectRatio="xMidYMid meet">
+                <line x1="16" y1="28" x2="224" y2="28" stroke="rgba(102, 112, 133, 0.12)" stroke-width="1" stroke-dasharray="3 3" />
+                <line x1="16" y1="56" x2="224" y2="56" stroke="rgba(102, 112, 133, 0.08)" stroke-width="1" stroke-dasharray="3 3" />
+                <line x1="16" y1="84" x2="224" y2="84" stroke="rgba(11, 16, 32, 0.08)" stroke-width="1" />
+                <line x1="55" y1="84" x2="55" y2="88" stroke="rgba(11, 16, 32, 0.18)" stroke-width="1" />
+                <line x1="110" y1="84" x2="110" y2="88" stroke="rgba(11, 16, 32, 0.18)" stroke-width="1" />
+                <line x1="165" y1="84" x2="165" y2="88" stroke="rgba(11, 16, 32, 0.18)" stroke-width="1" />
+                <line x1="215" y1="84" x2="215" y2="88" stroke="rgba(11, 16, 32, 0.18)" stroke-width="1" />
+                <path d="M 18 78 Q 75 66, 135 46 T 215 32" stroke="rgba(102, 112, 133, 0.45)" stroke-width="1.5" stroke-dasharray="3 3" fill="none" />
+                <path d="M 18 82 C 55 80, 80 72, 110 52 C 135 34, 165 44, 190 28 L 215 16 L 215 84 L 18 84 Z" fill="rgba(11, 16, 32, 0.025)" />
+                <path d="M 18 82 C 55 80, 80 72, 110 52 C 135 34, 165 44, 190 28 L 215 16" stroke="#0B1020" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                <circle cx="55" cy="79" r="2.75" fill="#0B1020" />
+                <circle cx="110" cy="52" r="2.75" fill="#0B1020" />
+                <circle cx="165" cy="40" r="2.75" fill="#0B1020" />
+                <line x1="215" y1="16" x2="215" y2="84" stroke="#B18A38" stroke-width="1.25" stroke-dasharray="2 2" />
+                <circle cx="215" cy="16" r="5" stroke="#B18A38" stroke-width="1.75" fill="#FFFFFF" />
+                <circle cx="215" cy="16" r="2.5" fill="#B18A38" />
+              </svg>
+            </div>
+            <div class="system-card-body">
+              <h3 class="system-card-insight">Tracks room bookings and revenue pacing.</h3>
+              <p class="system-card-sources">Check-ins <span class="source-dot">&middot;</span> Room status <span class="source-dot">&middot;</span> Night audit</p>
+            </div>
+            <div class="system-card-divider"></div>
+            <div class="system-card-footer">
+              <span class="system-card-category">PMS &middot; Front Desk</span>
+              <span class="system-status-indicator"><span class="status-dot"></span>Read-Only Sync</span>
+            </div>
+          </div>
+
+          <!-- System 2: POS -->
+          <div class="system-card">
+            <div class="system-card-visual" aria-hidden="true">
+              <svg viewBox="0 0 240 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="system-visual-graphic" preserveAspectRatio="xMidYMid meet">
+                <line x1="12" y1="14" x2="12" y2="88" stroke="rgba(11, 16, 32, 0.1)" stroke-width="1" />
+                <line x1="20" y1="20" x2="52" y2="20" stroke="rgba(11, 16, 32, 0.18)" stroke-width="1.5" stroke-linecap="round" />
+                <line x1="60" y1="20" x2="160" y2="20" stroke="#0B1020" stroke-width="2.25" stroke-linecap="round" />
+                <line x1="170" y1="20" x2="200" y2="20" stroke="rgba(11, 16, 32, 0.28)" stroke-width="1.75" stroke-linecap="round" />
+                <circle cx="216" cy="20" r="2.5" fill="rgba(11, 16, 32, 0.2)" />
+                <line x1="20" y1="38" x2="48" y2="38" stroke="rgba(11, 16, 32, 0.18)" stroke-width="1.5" stroke-linecap="round" />
+                <line x1="56" y1="38" x2="146" y2="38" stroke="#0B1020" stroke-width="2.25" stroke-linecap="round" />
+                <line x1="156" y1="38" x2="194" y2="38" stroke="rgba(11, 16, 32, 0.28)" stroke-width="1.75" stroke-linecap="round" />
+                <circle cx="216" cy="38" r="2.5" fill="rgba(11, 16, 32, 0.2)" />
+                <rect x="14" y="49" width="212" height="24" rx="4" stroke="#B18A38" stroke-width="1" stroke-dasharray="3 3" fill="rgba(177, 138, 56, 0.05)" />
+                <line x1="22" y1="61" x2="56" y2="61" stroke="#B18A38" stroke-width="1.5" stroke-linecap="round" />
+                <line x1="64" y1="61" x2="142" y2="61" stroke="#B18A38" stroke-width="2.25" stroke-linecap="round" />
+                <path d="M 152 56 L 162 66 M 162 56 L 152 66" stroke="#B18A38" stroke-width="1.5" stroke-linecap="round" />
+                <line x1="172" y1="61" x2="198" y2="61" stroke="#B18A38" stroke-width="1.5" stroke-dasharray="2 2" stroke-linecap="round" />
+                <circle cx="216" cy="61" r="3.5" fill="#B18A38" />
+                <line x1="20" y1="82" x2="50" y2="82" stroke="rgba(11, 16, 32, 0.18)" stroke-width="1.5" stroke-linecap="round" />
+                <line x1="58" y1="82" x2="168" y2="82" stroke="#0B1020" stroke-width="2.25" stroke-linecap="round" />
+                <line x1="178" y1="82" x2="204" y2="82" stroke="rgba(11, 16, 32, 0.28)" stroke-width="1.75" stroke-linecap="round" />
+                <circle cx="216" cy="82" r="2.5" fill="rgba(11, 16, 32, 0.2)" />
+              </svg>
+            </div>
+            <div class="system-card-body">
+              <h3 class="system-card-insight">Monitors restaurant revenue and unusual bill voids.</h3>
+              <p class="system-card-sources">Dining covers <span class="source-dot">&middot;</span> Outlets <span class="source-dot">&middot;</span> Bill voids</p>
+            </div>
+            <div class="system-card-divider"></div>
+            <div class="system-card-footer">
+              <span class="system-card-category">POS &middot; Dining &amp; Outlets</span>
+              <span class="system-status-indicator"><span class="status-dot"></span>Overnight Sync</span>
+            </div>
+          </div>
+
+          <!-- System 3: Channels & OTAs -->
+          <div class="system-card">
+            <div class="system-card-visual" aria-hidden="true">
+              <svg viewBox="0 0 240 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="system-visual-graphic" preserveAspectRatio="xMidYMid meet">
+                <line x1="18" y1="18" x2="222" y2="18" stroke="rgba(102, 112, 133, 0.08)" stroke-width="1" stroke-dasharray="3 3" />
+                <line x1="18" y1="26" x2="222" y2="26" stroke="#0B1020" stroke-width="2.25" stroke-linecap="round" />
+                <circle cx="18" cy="26" r="3.5" fill="#0B1020" />
+                <line x1="18" y1="48" x2="222" y2="48" stroke="rgba(102, 112, 133, 0.3)" stroke-width="1.5" stroke-dasharray="3 3" stroke-linecap="round" />
+                <circle cx="18" cy="48" r="3" fill="rgba(102, 112, 133, 0.3)" />
+                <path d="M 125 48 L 125 26 L 222 26 L 222 74 L 145 74 Z" fill="rgba(177, 138, 56, 0.04)" />
+                <path d="M 18 48 L 90 48 L 125 74 L 222 74" stroke="#0B1020" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                <circle cx="18" cy="48" r="2" fill="#0B1020" />
+                <line x1="172" y1="28" x2="172" y2="72" stroke="#B18A38" stroke-width="1.5" stroke-dasharray="2 2" />
+                <line x1="167" y1="28" x2="177" y2="28" stroke="#B18A38" stroke-width="1.75" stroke-linecap="round" />
+                <line x1="167" y1="72" x2="177" y2="72" stroke="#B18A38" stroke-width="1.75" stroke-linecap="round" />
+                <circle cx="125" cy="74" r="3" fill="#B18A38" />
+                <circle cx="222" cy="74" r="5" stroke="#B18A38" stroke-width="1.75" fill="#FFFFFF" />
+                <circle cx="222" cy="74" r="2.5" fill="#B18A38" />
+              </svg>
+            </div>
+            <div class="system-card-body">
+              <h3 class="system-card-insight">Flags rising OTA commissions and rate undercuts.</h3>
+              <p class="system-card-sources">Channel parity <span class="source-dot">&middot;</span> Channel mix <span class="source-dot">&middot;</span> OTAs</p>
+            </div>
+            <div class="system-card-divider"></div>
+            <div class="system-card-footer">
+              <span class="system-card-category">Distribution &middot; Channels</span>
+              <span class="system-status-indicator"><span class="status-dot"></span>Daily Check</span>
+            </div>
+          </div>
+
+          <!-- System 4: Direct & Banquets -->
+          <div class="system-card">
+            <div class="system-card-visual" aria-hidden="true">
+              <svg viewBox="0 0 240 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="system-visual-graphic" preserveAspectRatio="xMidYMid meet">
+                <circle cx="20" cy="22" r="3" fill="rgba(11, 16, 32, 0.3)" />
+                <circle cx="18" cy="50" r="5" stroke="#B18A38" stroke-width="1.75" fill="#FFFFFF" />
+                <circle cx="18" cy="50" r="2.5" fill="#B18A38" />
+                <circle cx="20" cy="78" r="3" fill="rgba(11, 16, 32, 0.3)" />
+                <path d="M 23 22 C 55 22, 75 46, 106 50" stroke="rgba(11, 16, 32, 0.22)" stroke-width="1.5" stroke-dasharray="2.5 2" fill="none" />
+                <line x1="26" y1="50" x2="106" y2="50" stroke="#0B1020" stroke-width="2.25" stroke-linecap="round" />
+                <path d="M 23 78 C 55 78, 75 54, 106 50" stroke="rgba(11, 16, 32, 0.22)" stroke-width="1.5" stroke-dasharray="2.5 2" fill="none" />
+                <line x1="112" y1="14" x2="112" y2="86" stroke="rgba(11, 16, 32, 0.08)" stroke-width="1" stroke-dasharray="2 2" />
+                <circle cx="112" cy="50" r="8" stroke="#0B1020" stroke-width="1.5" fill="#FFFFFF" />
+                <circle cx="112" cy="50" r="4.5" stroke="#B18A38" stroke-width="1.5" fill="#FFFFFF" />
+                <circle cx="112" cy="50" r="2" fill="#B18A38" />
+                <path d="M 120 47 C 148 42, 175 24, 218 22" stroke="#0B1020" stroke-width="1.75" stroke-linecap="round" fill="none" />
+                <circle cx="218" cy="22" r="3" fill="#0B1020" />
+                <line x1="120" y1="50" x2="216" y2="50" stroke="#B18A38" stroke-width="2.25" stroke-linecap="round" />
+                <path d="M 158 46 L 163 50 L 158 54" stroke="#B18A38" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M 170 46 L 175 50 L 170 54" stroke="#B18A38" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                <circle cx="216" cy="50" r="5" stroke="#B18A38" stroke-width="1.75" fill="#FFFFFF" />
+                <circle cx="216" cy="50" r="2.5" fill="#B18A38" />
+                <path d="M 120 53 C 148 58, 175 76, 218 78" stroke="#0B1020" stroke-width="1.75" stroke-linecap="round" fill="none" />
+                <circle cx="218" cy="78" r="3" fill="#0B1020" />
+              </svg>
+            </div>
+            <div class="system-card-body">
+              <h3 class="system-card-insight">Responds to event and wedding enquiries in under 90 seconds.</h3>
+              <p class="system-card-sources">Website <span class="source-dot">&middot;</span> Search <span class="source-dot">&middot;</span> WhatsApp</p>
+            </div>
+            <div class="system-card-divider"></div>
+            <div class="system-card-footer">
+              <span class="system-card-category">Acquisition &middot; Direct</span>
+              <span class="system-status-indicator"><span class="status-dot"></span>Instant Routing</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- The Ospira Reading Layer & Connected System Types -->
+        <div class="plat-reading-bridge">
+          <div class="plat-sources-pills" aria-label="Hotel system categories connected to Ospira">
+            <span class="plat-source-pill">PMS</span>
+            <span class="plat-source-pill">RMS</span>
+            <span class="plat-source-pill">Channel Manager</span>
+            <span class="plat-source-pill">Booking Engine</span>
+            <span class="plat-source-pill">POS / F&amp;B</span>
+            <span class="plat-source-pill">Website</span>
+            <span class="plat-source-pill">Search &amp; Paid Media</span>
+            <span class="plat-source-pill">Social Media</span>
+            <span class="plat-source-pill">Web Analytics</span>
+            <span class="plat-source-pill">Finance</span>
+            <span class="plat-source-pill">HR</span>
+            <span class="plat-source-pill">Quality / SOPs</span>
+            <span class="plat-source-pill">Excel &amp; Sheets</span>
+          </div>
+
+          <div class="guide-funnel-lines" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <line x1="16" y1="2" x2="16" y2="24" stroke="var(--ospira-accent-gold)" stroke-width="2" stroke-dasharray="3 3"/>
+              <polyline points="10,20 16,28 22,20" stroke="var(--ospira-accent-gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <div class="guide-central-layer">
+            <div class="guide-central-layer-title">The Ospira Reading Layer</div>
+            <p class="guide-central-layer-desc">
+              A secure, read-only connector that listens to your existing systems without disrupting daily operations.
+            </p>
+          </div>
+
+          <p class="guide-reassurance-quote" style="margin-top: 8px; margin-bottom: 0;">
+            &ldquo;Ospira does not replace these systems. It connects to what you already run.&rdquo;
+          </p>
+        </div>
+
+        <!-- Progressive Disclosure: Read-Only Integration Details -->
+        <div class="plat-disclosures-wrap">
+          <details class="disclosure-box">
+            <summary class="disclosure-summary">How does Ospira connect in 48 hours without engineering work?</summary>
+            <div class="disclosure-body">
+              <strong>Zero Disruption:</strong> Ospira connects directly to existing hospitality platforms. You share read-only access or standard night-audit reports. Setup is handled within 48 hours, and your team continues working in the same software without changing a single habit.
+            </div>
+          </details>
+
+          <details class="disclosure-box">
+            <summary class="disclosure-summary">What data permissions does Ospira require?</summary>
+            <div class="disclosure-body">
+              <strong>Strictly Read-Only:</strong> Ospira never asks for write access, guest credit card details, or payment permissions. It only reads operational and revenue reports, fully encrypted, without altering your existing records.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         03. THE MORNING SIGNAL
+         Retains desktop monitor Morning Signal mockup and 6:30 AM brief narrative
+         ==================================================================== -->
+    <section class="section ground-dark" id="morning-signal">
+      <div class="container">
+        <div style="text-align: center; max-width: 820px; margin: 0 auto;">
+          <div class="eyebrow">The Morning Signal</div>
+          <h2 class="section-title">
+            One clear brief at 6:30 AM.<br>
+            <em>Zero dashboard digging.</em>
+          </h2>
+          <p class="lede" style="margin: 0 auto;">
+            One brief every morning, with 26 dashboards behind it when you want to dig in. Ospira filters normal daily movement overnight and highlights what requires a decision before the day begins.
+          </p>
+        </div>
+
+        <!-- Approved Desktop Monitor Mockup from Homepage -->
+        <div class="finds-monitor-wrapper">
+          <div class="finds-monitor-chassis">
+            <div class="finds-monitor-bezel">
+              <span class="device-camera-dot"></span>
+            </div>
+
+            <div class="finds-monitor-screen">
+              <div class="morning-signal-screen">
+                <div class="ms-header">
+                  <div class="ms-eyebrow-row">
+                    <div class="ms-badge">
+                      <span class="ms-dot"></span>
+                      <span class="ms-badge-text">MORNING SIGNAL</span>
+                    </div>
+                    <div class="ms-date">Illustrative Example &middot; 6:30 AM Brief</div>
+                  </div>
+                  <h3 class="ms-title">3 things need attention</h3>
+                </div>
+
+                <div class="ms-insights-grid">
+                  <!-- 01 · REVENUE PACING -->
+                  <div class="ms-insight-card">
+                    <div class="ms-card-top">
+                      <span class="ms-insight-tag">01 &middot; REVENUE PACING</span>
+                    </div>
+                    <h4 class="ms-insight-headline">Pacing behind monthly plan</h4>
+                    <div class="ms-insight-body">
+                      <p class="ms-insight-desc">Forward room revenue falls behind plan early enough for rate action to recover margin.</p>
+                      <p class="ms-insight-subval">Illustrative pacing gap</p>
+                    </div>
+                    <div class="ms-visual ms-visual-pacing">
+                      <div class="ms-visual-labels">
+                        <span class="ms-vlabel">Pacing vs Target</span>
+                        <span class="ms-vval-deficit">Behind Plan</span>
+                      </div>
+                      <div class="ms-pacing-track">
+                        <div class="ms-pacing-fill" style="width: 58%;"></div>
+                        <div class="ms-pacing-target-mark" title="Target"></div>
+                      </div>
+                      <div class="ms-visual-sublabels">
+                        <span>Current Pace</span>
+                        <span class="ms-target-text">Monthly Target</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 02 · OTA DEPENDENCY -->
+                  <div class="ms-insight-card">
+                    <div class="ms-card-top">
+                      <span class="ms-insight-tag">02 &middot; OTA DEPENDENCY</span>
+                    </div>
+                    <h4 class="ms-insight-headline">Commission exposure is rising</h4>
+                    <div class="ms-insight-body">
+                      <p class="ms-insight-desc">Higher-cost OTA channels are taking a larger share of bookings that could come direct.</p>
+                    </div>
+                    <div class="ms-visual ms-visual-distribution">
+                      <div class="ms-visual-labels">
+                        <span class="ms-vlabel">Channel Mix</span>
+                        <span class="ms-vval-mix">Illustrative</span>
+                      </div>
+                      <div class="ms-channel-bar">
+                        <div class="ms-cbar-ota" style="width: 68%;"></div>
+                        <div class="ms-cbar-direct" style="width: 32%;"></div>
+                      </div>
+                      <div class="ms-visual-sublabels ms-cbar-legend">
+                        <span><span class="ms-legend-dot ms-ldot-ota"></span> OTA Share</span>
+                        <span><span class="ms-legend-dot ms-ldot-direct"></span> Direct Share</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- 03 · GUEST COMPLAINTS & OPERATIONAL DRIFT -->
+                  <div class="ms-insight-card">
+                    <div class="ms-card-top">
+                      <span class="ms-insight-tag">03 &middot; GUEST &amp; OPS DRIFT</span>
+                    </div>
+                    <h4 class="ms-insight-headline">Recurring guest &amp; ops delays</h4>
+                    <div class="ms-insight-body">
+                      <p class="ms-insight-desc">Repeated guest feedback around check-in wait times and room turnaround drift surfaces early.</p>
+                    </div>
+                    <div class="ms-visual ms-visual-timing">
+                      <div class="ms-visual-labels">
+                        <span class="ms-vlabel">Service Drift</span>
+                        <span class="ms-vval-warn">FLAGGED</span>
+                      </div>
+                      <div class="ms-timing-flow">
+                        <div class="ms-timing-node">
+                          <span class="ms-tnode-dot"></span>
+                          <span class="ms-tnode-text">Check-in</span>
+                        </div>
+                        <div class="ms-timing-rail">
+                          <span class="ms-trail-line"></span>
+                          <span class="ms-trail-pill">Target SLA</span>
+                        </div>
+                        <div class="ms-timing-node ms-node-waiting">
+                          <span class="ms-tnode-dot ms-dot-pending"></span>
+                          <span class="ms-tnode-text ms-text-pending">Delayed</span>
+                        </div>
+                      </div>
+                      <div class="ms-visual-sublabels">
+                        <span>Repeated feedback surfaced early</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="ms-footer">
+                  <span class="ms-footer-text">&ldquo;Ospira surfaced 3 signals worth looking at today.&rdquo;</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="finds-monitor-stand-neck"></div>
+          <div class="finds-monitor-stand-base"></div>
+        </div>
+
+        <!-- 3 Brief Principles -->
+        <div class="plat-signal-principles">
+          <div class="plat-principle-card">
+            <div class="plat-principle-num">01 &middot; Prioritized Signal</div>
+            <h3 class="plat-principle-title">Only what needs attention</h3>
+            <p class="plat-principle-desc">Separates normal daily fluctuations from issues moving away from budget or service standards.</p>
+          </div>
+
+          <div class="plat-principle-card">
+            <div class="plat-principle-num">02 &middot; Financial Clarity</div>
+            <h3 class="plat-principle-title">Numbers paired with impact</h3>
+            <p class="plat-principle-desc">Every flagged issue shows what slipped against your approved plan rather than leaving teams guessing.</p>
+          </div>
+
+          <div class="plat-principle-card">
+            <div class="plat-principle-num">03 &middot; Executive Delivery</div>
+            <h3 class="plat-principle-title">Ready at 6:30 AM every day</h3>
+            <p class="plat-principle-desc">Arrives before the 10:00 AM stand-up via WhatsApp, email, or mobile link so leadership starts aligned.</p>
+          </div>
+        </div>
+
+        <div class="plat-disclosures-wrap plat-dark-disclosure">
+          <details class="disclosure-box">
+            <summary class="disclosure-summary">Who receives the 6:30 AM leadership brief and how is it delivered?</summary>
+            <div class="disclosure-body">
+              <strong>Delivered to Your Phone:</strong> Briefs arrive at 6:30 AM by mobile link, email, or WhatsApp to Owners, General Managers, and department leaders. No app to install and no extra logins. Each leader sees the priorities that need attention across their responsibilities.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         04. WHERE MARGIN QUIETLY LEAKS
+         4 Core Leakage Cards and Day 1 Drift Calculation Card
+         ==================================================================== -->
+    <section class="section ground-light" id="margin-leaks">
+      <div class="container">
+        <div style="text-align: center; max-width: 820px; margin: 0 auto;">
+          <div class="eyebrow">Early Drift Detection</div>
+          <h2 class="section-title">
+            Where margin quietly leaks.
+          </h2>
+          <p class="lede" style="margin: 0 auto;">
+            Most margin erosion happens quietly between monthly accounting closes. Ospira catches movement early across revenue pacing, distribution parity, property operations, and banquet enquiries.
+          </p>
+        </div>
+
+        <div class="watch-bridge-container">
+          <!-- Left Column: The 4 Core Margin Leakage Areas -->
+          <div class="plat-leak-grid">
+
+            <!-- Area 1: Revenue Pacing -->
+            <div class="plat-leak-card is-drift">
+              <div class="plat-leak-signal" aria-hidden="true">
+                <svg width="100%" height="32" viewBox="0 0 160 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <line x1="4" y1="12" x2="156" y2="12" stroke="rgba(102, 112, 133, 0.35)" stroke-width="1.2" stroke-dasharray="2.5 2" />
+                  <path d="M 4 22 C 35 20, 60 14, 95 12 C 120 10.5, 135 18, 154 24" stroke="#0B1020" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle cx="50" cy="18" r="2" fill="rgba(11, 16, 32, 0.4)" />
+                  <circle cx="95" cy="12" r="2" fill="rgba(11, 16, 32, 0.6)" />
+                  <line x1="154" y1="13" x2="154" y2="21" stroke="#B8484A" stroke-width="1" stroke-dasharray="1.5 1.5" />
+                  <circle cx="154" cy="24" r="3.5" stroke="#B8484A" stroke-width="1.25" fill="#FFFFFF" />
+                  <circle cx="154" cy="24" r="1.75" fill="#B8484A" />
+                </svg>
+              </div>
+              <h3 class="plat-leak-insight">ADR and RevPAR tracked against monthly budget.</h3>
+              <div class="plat-leak-category">01 &middot; Revenue Pacing</div>
+            </div>
+
+            <!-- Area 2: Rate Parity -->
+            <div class="plat-leak-card is-drift">
+              <div class="plat-leak-signal" aria-hidden="true">
+                <svg width="100%" height="32" viewBox="0 0 160 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <line x1="4" y1="8" x2="156" y2="8" stroke="#0B1020" stroke-width="1.5" stroke-linecap="round" />
+                  <circle cx="4" cy="8" r="2" fill="#0B1020" />
+                  <line x1="4" y1="18" x2="70" y2="18" stroke="rgba(102, 112, 133, 0.4)" stroke-width="1.2" stroke-dasharray="2 2" />
+                  <path d="M 4 18 H 65 L 90 26 H 154" stroke="#B8484A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  <line x1="125" y1="9" x2="125" y2="25" stroke="#B8484A" stroke-width="1" stroke-dasharray="1.5 1.5" />
+                  <circle cx="154" cy="26" r="3" fill="#B8484A" />
+                </svg>
+              </div>
+              <h3 class="plat-leak-insight">Flags OTA commission creep and rate undercuts.</h3>
+              <div class="plat-leak-category">02 &middot; Rate Parity</div>
+            </div>
+
+            <!-- Area 3: Operations -->
+            <div class="plat-leak-card">
+              <div class="plat-leak-signal" aria-hidden="true">
+                <svg width="100%" height="32" viewBox="0 0 160 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <line x1="4" y1="16" x2="156" y2="16" stroke="rgba(102, 112, 133, 0.28)" stroke-width="1" />
+                  <line x1="14" y1="16" x2="75" y2="16" stroke="#0B1020" stroke-width="2" stroke-linecap="round" />
+                  <circle cx="14" cy="16" r="2.5" fill="#0B1020" />
+                  <circle cx="75" cy="16" r="2.5" fill="#0B1020" />
+                  <line x1="100" y1="8" x2="100" y2="24" stroke="rgba(102, 112, 133, 0.45)" stroke-width="1.2" stroke-dasharray="2 2" />
+                  <line x1="75" y1="16" x2="140" y2="16" stroke="#B18A38" stroke-width="2" stroke-linecap="round" />
+                  <circle cx="140" cy="16" r="4" stroke="#B18A38" stroke-width="1.25" fill="#FFFFFF" />
+                  <circle cx="140" cy="16" r="2" fill="#B18A38" />
+                </svg>
+              </div>
+              <h3 class="plat-leak-insight">Turnover delays and check-in bottlenecks detected early.</h3>
+              <div class="plat-leak-category">03 &middot; Operations</div>
+            </div>
+
+            <!-- Area 4: Banquets -->
+            <div class="plat-leak-card is-drift">
+              <div class="plat-leak-signal" aria-hidden="true">
+                <svg width="100%" height="32" viewBox="0 0 160 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="8" cy="16" r="2.5" fill="#B18A38" />
+                  <line x1="12" y1="16" x2="55" y2="16" stroke="#0B1020" stroke-width="1.5" stroke-linecap="round" />
+                  <path d="M 55 16 C 75 16, 85 9, 105 9 H 152" stroke="rgba(102, 112, 133, 0.4)" stroke-width="1.2" stroke-dasharray="2 2" />
+                  <path d="M 55 16 C 75 16, 85 23, 105 23 H 146" stroke="#B8484A" stroke-width="1.75" stroke-linecap="round" />
+                  <circle cx="150" cy="23" r="3.5" stroke="#B8484A" stroke-width="1.25" fill="#FFFFFF" />
+                  <circle cx="150" cy="23" r="1.75" fill="#B8484A" />
+                  <path d="M 85 20 L 89 23 L 85 26" stroke="#B8484A" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3 class="plat-leak-insight">Unanswered event enquiries flagged before competitors respond.</h3>
+              <div class="plat-leak-category">04 &middot; Banquets</div>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Overnight Drift Calculation Card from How It Works -->
+          <div>
+            <div class="watch-signal-card">
+              <div>
+                <div class="signal-card-eyebrow">
+                  <span class="signal-type-tag">Morning Signal &middot; Day 1 Detection</span>
+                  <span class="signal-status-tag"><span class="pulse-dot pulse-red"></span>Active Drift</span>
+                </div>
+                <h3 class="signal-headline">
+                  Property pacing to miss monthly target by <span class="highlight-deviation">₹9.0 L</span>.
+                </h3>
+                <p class="signal-explanation">
+                  Flagged on Day 1 rather than after month-end, giving leadership three weeks to adjust rates and recover demand.
+                </p>
+              </div>
+
+              <div class="signal-evidence-box">
+                <div class="evidence-header">Illustrative Overnight Drift Check</div>
+
+                <div class="evidence-steps">
+                  <div class="evidence-row">
+                    <span class="evidence-label">
+                      <span class="evidence-step-num">1.</span> Actual Pickup
+                      <span class="evidence-source">(PMS Night Audit)</span>
+                    </span>
+                    <span class="evidence-val tabular-nums">RevPAR: ₹1,428</span>
+                  </div>
+
+                  <div class="evidence-row">
+                    <span class="evidence-label">
+                      <span class="evidence-step-num">2.</span> Monthly Budget Target
+                      <span class="evidence-source">(Approved Plan)</span>
+                    </span>
+                    <span class="evidence-val tabular-nums">Target: ₹2,876</span>
+                  </div>
+
+                  <div class="evidence-deviation-highlight">
+                    <div class="deviation-row">
+                      <span class="deviation-label">3. Gap Identified &middot; Pacing Behind Target</span>
+                      <span class="deviation-val tabular-nums">Below Budget</span>
+                    </div>
+                    <div class="deviation-track" aria-hidden="true">
+                      <div class="deviation-track-fill"></div>
+                      <div class="deviation-track-target"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="signal-card-footer">
+                <span class="signal-footer-label">Daily Budget Check</span>
+                <span class="signal-footer-status">Overnight Sync</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         05. 13 WATCH AREAS
+         All 13 watch areas across 4 operational domains
+         ==================================================================== -->
+    <section class="section ground-dark" id="watch-areas">
+      <div class="container">
+        <div style="text-align: center; max-width: 820px; margin: 0 auto;">
+          <div class="eyebrow">13 Watch Areas</div>
+          <h2 class="section-title">
+            13 watch areas. <em>Organized around how a hotel runs.</em>
+          </h2>
+          <p class="lede" style="margin: 0 auto;">
+            Ospira groups its 13 watch areas across Commercial, Customer, Operational, and Resources, so every department stays accountable against the same approved budget.
+          </p>
+        </div>
+
+        <div class="plat-domains-grid">
+
+          <!-- Domain 1: Commercial (6 Watch Areas) -->
+          <div class="plat-domain-card">
+            <div class="plat-domain-top">
+              <span class="plat-domain-name">Commercial</span>
+              <span class="plat-domain-count">6 Watch Areas</span>
+            </div>
+            <h3 class="plat-domain-headline">Revenue pacing, rate parity, and outlet margins.</h3>
+            <ul class="plat-watch-list" aria-label="Commercial watch areas">
+              <li class="plat-watch-item">
+                <span class="plat-watch-num">01</span>
+                <span class="plat-watch-name">Revenue &amp; AOP</span>
+              </li>
+              <li class="plat-watch-item">
+                <span class="plat-watch-num">02</span>
+                <span class="plat-watch-name">Sales</span>
+              </li>
+              <li class="plat-watch-item">
+                <span class="plat-watch-num">03</span>
+                <span class="plat-watch-name">Marketing</span>
+              </li>
+              <li class="plat-watch-item">
+                <span class="plat-watch-num">04</span>
+                <span class="plat-watch-name">F&amp;B</span>
+              </li>
+              <li class="plat-watch-item">
+                <span class="plat-watch-num">05</span>
+                <span class="plat-watch-name">Banquets</span>
+              </li>
+              <li class="plat-watch-item">
+                <span class="plat-watch-num">06</span>
+                <span class="plat-watch-name">Distribution</span>
+              </li>
+            </ul>
+            <div class="plat-domain-meta">
+              <span>RevPAR &middot; ADR &middot; OTA Mix</span>
+              <span class="plat-domain-cadence">Daily Sync</span>
+            </div>
+          </div>
+
+          <!-- Domain 2: Customer (2 Watch Areas) -->
+          <div class="plat-domain-card">
+            <div class="plat-domain-top">
+              <span class="plat-domain-name">Customer</span>
+              <span class="plat-domain-count">2 Watch Areas</span>
+            </div>
+            <h3 class="plat-domain-headline">Reviews, guest sentiment, and repeat retention.</h3>
+            <ul class="plat-watch-list" aria-label="Customer watch areas">
+              <li class="plat-watch-item">
+                <span class="plat-watch-num">07</span>
+                <span class="plat-watch-name">Reputation</span>
+              </li>
+              <li class="plat-watch-item">
+                <span class="plat-watch-num">08</span>
+                <span class="plat-watch-name">Customer Health</span>
+              </li>
+            </ul>
+            <div class="plat-domain-meta">
+              <span>Reputation &middot; Response Speed</span>
+              <span class="plat-domain-cadence">Real-Time</span>
+            </div>
+          </div>
+
+          <!-- Domain 3: Operational (3 Watch Areas) -->
+          <div class="plat-domain-card">
+            <div class="plat-domain-top">
+              <span class="plat-domain-name">Operational</span>
+              <span class="plat-domain-count">3 Watch Areas</span>
+            </div>
+            <h3 class="plat-domain-headline">Room readiness, check-in flow, and service SOPs.</h3>
+            <ul class="plat-watch-list" aria-label="Operational watch areas">
+              <li class="plat-watch-item">
+                <span class="plat-watch-num">09</span>
+                <span class="plat-watch-name">Operations</span>
+              </li>
+              <li class="plat-watch-item">
+                <span class="plat-watch-num">10</span>
+                <span class="plat-watch-name">Quality &amp; SOPs</span>
+              </li>
+              <li class="plat-watch-item">
+                <span class="plat-watch-num">11</span>
+                <span class="plat-watch-name">Compliance</span>
+              </li>
+            </ul>
+            <div class="plat-domain-meta">
+              <span>Turnover &middot; Check-in Delays</span>
+              <span class="plat-domain-cadence">Shift Vitals</span>
+            </div>
+          </div>
+
+          <!-- Domain 4: Resources (2 Watch Areas) -->
+          <div class="plat-domain-card">
+            <div class="plat-domain-top">
+              <span class="plat-domain-name">Resources</span>
+              <span class="plat-domain-count">2 Watch Areas</span>
+            </div>
+            <h3 class="plat-domain-headline">Receivables, cash flow, and staffing costs.</h3>
+            <ul class="plat-watch-list" aria-label="Resources watch areas">
+              <li class="plat-watch-item">
+                <span class="plat-watch-num">12</span>
+                <span class="plat-watch-name">Finance</span>
+              </li>
+              <li class="plat-watch-item">
+                <span class="plat-watch-num">13</span>
+                <span class="plat-watch-name">HR</span>
+              </li>
+            </ul>
+            <div class="plat-domain-meta">
+              <span>Cash Flow &middot; Staff Costs</span>
+              <span class="plat-domain-cadence">Overnight Sync</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         06. 411 KPIs
+         Defined formulas, data sources, budget benchmarks, and operations comparison
+         ==================================================================== -->
+    <section class="section ground-light" id="kpi-library">
+      <div class="container">
+        <div style="text-align: center; max-width: 820px; margin: 0 auto;">
+          <div class="eyebrow">411 KPI Library</div>
+          <h2 class="section-title">
+            411 KPIs tracked nightly.<br>
+            <em>Benchmarked to your plan.</em>
+          </h2>
+          <p class="lede" style="margin: 0 auto;">
+            Each of the 13 watch areas is mapped to clear KPIs with a defined formula and data source. Instead of only comparing today to last year, Ospira measures daily movement against your approved annual budget across 26 drill-down dashboards.
+          </p>
+        </div>
+
+        <!-- 3 Structural Pillars of the 411 KPI Library -->
+        <div class="plat-kpi-pillars">
+          <div class="plat-kpi-pillar">
+            <div class="plat-kpi-pillar-val tabular-nums">411 KPIs</div>
+            <div class="plat-kpi-pillar-title">Defined Formulas</div>
+            <p class="plat-kpi-pillar-desc">Consistent calculations mapped directly to your PMS, POS, channel, and finance sources across all 13 watch areas.</p>
+          </div>
+
+          <div class="plat-kpi-pillar">
+            <div class="plat-kpi-pillar-val tabular-nums">26 Dashboards</div>
+            <div class="plat-kpi-pillar-title">Department Drill-Downs</div>
+            <p class="plat-kpi-pillar-desc">One brief every morning, with 26 dashboards behind it when you want to dig in by outlet, channel, or segment.</p>
+          </div>
+
+          <div class="plat-kpi-pillar">
+            <div class="plat-kpi-pillar-val">Day 1</div>
+            <div class="plat-kpi-pillar-title">Budget Context</div>
+            <p class="plat-kpi-pillar-desc">Performance is checked against your approved budget daily rather than discovered after monthly books close.</p>
+          </div>
+        </div>
+
+        <!-- Visual Transformation: Raw Data -> Actionable Budget Context (from What Ospira Does) -->
+        <div class="guide-context-transform" aria-label="Difference between raw figures and budget context">
+          <div class="context-box">
+            <div class="context-box-label">Raw Data (A Number)</div>
+            <div class="context-box-val">₹42L revenue</div>
+            <div class="context-box-note">
+              No comparison. No plan. Leadership cannot tell if this is ahead, behind, or where to act.
+            </div>
+          </div>
+
+          <div class="context-transform-arrow" aria-hidden="true">
+            <span>becomes</span>
+            <svg viewBox="0 0 32 20" fill="none">
+              <line x1="2" y1="10" x2="24" y2="10" stroke="var(--ospira-accent-gold)" stroke-width="2"/>
+              <polyline points="19,5 26,10 19,15" stroke="var(--ospira-accent-gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <div class="context-box highlight">
+            <div class="context-box-label">Ospira Context</div>
+            <div class="context-box-val">₹9L behind plan</div>
+            <div class="context-box-note">
+              Benchmarked against monthly budget on Day 12. Leadership knows immediately where action is needed.
+            </div>
+          </div>
+        </div>
+
+        <!-- Operational Comparison Table from How It Works -->
+        <div class="plat-compare-wrap">
+          <table class="mechanism-compare-table">
+            <thead>
+              <tr>
+                <th style="width: 24%;">Operational Area</th>
+                <th style="width: 38%;">Traditional Reporting</th>
+                <th style="width: 38%;">The Ospira Platform</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="font-weight: 600; color: #0B1020;">Integration Effort</td>
+                <td class="compare-bad">Months of setup, software migration, and staff training</td>
+                <td class="compare-good">48-hour read-only setup with your existing software</td>
+              </tr>
+              <tr>
+                <td style="font-weight: 600; color: #0B1020;">Data Visibility</td>
+                <td class="compare-bad">Scattered across separate logins and spreadsheets</td>
+                <td class="compare-good">411 daily KPIs unified across 13 watch areas overnight</td>
+              </tr>
+              <tr>
+                <td style="font-weight: 600; color: #0B1020;">Variance Detection</td>
+                <td class="compare-bad">Discovered after month-end when accounts close</td>
+                <td class="compare-good">Flagged on Day 1 against approved plan, leaving weeks to act</td>
+              </tr>
+              <tr>
+                <td style="font-weight: 600; color: #0B1020;">Morning Stand-up Prep</td>
+                <td class="compare-bad">Manual report assembly before morning meetings</td>
+                <td class="compare-good">One brief every morning at 6:30 AM before stand-up</td>
+              </tr>
+              <tr>
+                <td style="font-weight: 600; color: #0B1020;">OTA Rate Disparity</td>
+                <td class="compare-bad">Found weeks later after OTA commissions accumulate</td>
+                <td class="compare-good">Flagged the day an OTA undercuts your direct rate</td>
+              </tr>
+              <tr>
+                <td style="font-weight: 600; color: #0B1020;">Banquet Enquiries</td>
+                <td class="compare-bad">Enquiries sit in mailboxes for hours while competitors reply</td>
+                <td class="compare-good">Enquiries qualified and routed in under 90 seconds</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Approved KPI Library FAQs from How It Works -->
+        <div class="plat-disclosures-wrap">
+          <details class="disclosure-box">
+            <summary class="disclosure-summary">What makes Ospira different from standard reporting dashboards?</summary>
+            <div class="disclosure-body">
+              <strong>Proactive Briefs With Drill-Down Depth:</strong> Standard dashboards display historical charts and expect leaders to search for problems. Ospira checks all 411 KPIs against your approved budget overnight, sends the priority items at 6:30 AM, and provides 26 dashboards behind the brief when you want to inspect the detail.
+            </div>
+          </details>
+
+          <details class="disclosure-box">
+            <summary class="disclosure-summary">How does Ospira spot budget drift before the monthly books close?</summary>
+            <div class="disclosure-body">
+              <strong>Daily Tracking vs. Month-End Surprises:</strong> Hotels often discover missed budgets only after monthly accounts close. Ospira tracks daily pickup and operating signals against your annual operating plan, alerting leadership within 24 hours so weeks remain to adjust.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         07. PRODUCT TOUR & FINAL AUDIT CTA
+         Live video chapters, product dashboard screenshots, and Audit link
+         ==================================================================== -->
+    <section class="section ground-dark" id="product-tour">
+      <div class="container">
+        <div style="text-align: center; max-width: 820px; margin: 0 auto var(--space-2xl) auto;">
+          <div class="eyebrow">Product Tour</div>
+          <h2 class="section-title">
+            See the command center <em>in action.</em>
+          </h2>
+          <p class="lede" style="margin: 0 auto;">
+            Explore the platform across live command center views, morning briefs, and all 13 watch areas.
+          </p>
+        </div>
+
+        <!-- Video Walkthrough Player with Chapter Navigation -->
+        <div class="video-theater-wrap" style="max-width: 960px; margin: 0 auto;">
+          <div class="video-screen-container">
+            <video id="theater-video" controls poster="" preload="metadata">
+              <source src="/ospira-video.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="video-chapters-bar">
+            <button class="video-chapter-btn active" data-time="7">Unified Dashboard</button>
+            <button class="video-chapter-btn" data-time="16">Owner KPI Command</button>
+            <button class="video-chapter-btn" data-time="21">Commercial KPIs</button>
+            <button class="video-chapter-btn" data-time="28">Asset Optimization</button>
+            <button class="video-chapter-btn" data-time="35">Front Desk</button>
+            <button class="video-chapter-btn" data-time="40">Guest 360</button>
+            <button class="video-chapter-btn" data-time="47">Loyalty Model</button>
+            <button class="video-chapter-btn" data-time="64">OTA Integrations</button>
+          </div>
+        </div>
+
+        <!-- Final Audit CTA -->
+        <div class="plat-final-cta">
+          <div class="eyebrow">Start With One Property</div>
+          <h2 class="section-title">
+            See what Ospira would find <em>in your hotel.</em>
+          </h2>
+          <p class="lede" style="margin: 0 auto var(--space-xl) auto; max-width: 58ch;">
+            Spend 30 minutes with us. We review one property's numbers against plan through a read-only connection and return a confidential one-page brief.
+          </p>
+          <a href="/#audit" class="btn btn-primary btn-lg">
+            Book a 30-min Audit
+            <span class="btn-arrow">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- INSTITUTIONAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand & Tagline -->
+        <div class="footer-brand-col">
+          <div class="brand-lockup">
+            <svg class="brand-mark-svg" viewBox="0 0 100 100" fill="none">
+              <circle cx="50" cy="50" r="41.176" stroke="var(--ospira-accent-gold)" stroke-width="6.765" />
+              <circle cx="50" cy="50" r="14.706" fill="var(--ospira-accent-gold)" />
+            </svg>
+            <span class="brand-wordmark" style="color: #F7F5F0;">spira</span>
+          </div>
+          <div class="footer-tagline">
+            Know what needs attention. Before it costs you.
+          </div>
+          <div class="footer-attribution">
+            An eRevCom Company
+          </div>
+          <div class="footer-social-row">
+            <a href="https://www.instagram.com/ospira.ai?utm_source=ig_web_button_share_sheet&stkn=ZDNlZDc0MzIxNw==" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Ospira on Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/company/ospirahospitality/home/?viewAsMember=true" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Ospira on LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <div class="footer-nav-col">
+          <div class="footer-col-title">Navigation</div>
+          <div class="footer-nav-grid">
+            <ul class="footer-links">
+              <li><a href="/hotel-marketing.html" class="footer-link">Hotel Marketing</a></li>
+              <li><a href="/platform.html" class="footer-link">Platform</a></li>
+              <li><a href="/hotel-owners.html" class="footer-link">For Hotel Owners</a></li>
+              <li><a href="/banquets.html" class="footer-link">Banquets</a></li>
+            </ul>
+            <ul class="footer-links">
+              <li><a href="/ways-to-work.html" class="footer-link">Ways to Work With Us</a></li>
+              <li><a href="/about.html" class="footer-link">About</a></li>
+              <li><a href="/contact.html" class="footer-link">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Col 3: Direct Contact -->
+        <div>
+          <div class="footer-col-title">Direct Contact</div>
+          <div class="footer-contact-item">imran@ospira.ai</div>
+          <div class="footer-contact-item">+91 98731 59631</div>
+          <div style="margin-top: var(--space-md);">
+            <a href="/#audit" class="btn btn-primary btn-sm">Book a 30-min Audit</a>
+          </div>
+        </div>
+
+        <!-- Col 4: Office Hubs -->
+        <div>
+          <div class="footer-col-title">Operating Hubs</div>
+          <div class="footer-contact-item" style="margin-bottom: 12px;">
+            <strong style="color: #F7F5F0;">Noida Hub</strong><br>
+            2nd Floor, A-184, Sector 63, Noida, Uttar Pradesh 201301
+          </div>
+          <div class="footer-contact-item">
+            <strong style="color: #F7F5F0;">Dehradun Hub</strong><br>
+            180, Mayur Vihar, Sahastradhara Road, Dehradun
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Ospira. All rights reserved.
+        </div>
+        <div class="footer-legal-links">
+          <a href="/privacy.html" class="footer-link">Privacy Policy</a>
+          <a href="/terms.html" class="footer-link">Terms of Service</a>
+          <a href="/audit-terms.html" class="footer-link">Audit Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/js/theme.js"></script>
+  <script type="module" src="/js/navigation.js"></script>
+  <script type="module" src="/js/video-theater.js"></script>
+  <script type="module" src="/js/motion.js"></script>
+</body>
+</html>

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Ospira : Built by Hoteliers, For Hoteliers | Ospira</title>
+  <meta name="description" content="Meet the leadership team behind Ospira. Decades of operational experience across Indian hospitality, hotel distribution, and revenue management.">
+  
+  <!-- Typography: Manrope (Headlines), Fraunces (Editorial/Italic Serif), Hanken Grotesk (Body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Hanken+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Hanken+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
+  </noscript>
+
+  <!-- Core CSS -->
+  <link rel="stylesheet" href="/css/variables.css">
+  <link rel="stylesheet" href="/css/theme.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/components.css">
+  <link rel="stylesheet" href="/css/navigation.css">
+  <link rel="stylesheet" href="/css/sections.css">
+  <link rel="stylesheet" href="/css/ui-storytelling.css">
+  <link rel="stylesheet" href="/css/about.css">
+  <link rel="stylesheet" href="/css/footer.css">
+  <link rel="stylesheet" href="/css/mobile-polish.css">
+  <link rel="stylesheet" href="/css/motion.css">
+  <!-- Inline theme init: runs synchronously before first paint to prevent theme flash -->
+  <script>
+    (function(){var t=localStorage.getItem('ospira_theme_preference');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}})();
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- GLOBAL STICKY HEADER -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-lockup" aria-label="Ospira Homepage">
+        <svg class="brand-mark-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="41.176" stroke="var(--ospira-accent-gold)" stroke-width="6.765" />
+          <circle cx="50" cy="50" r="14.706" fill="var(--ospira-accent-gold)" />
+        </svg>
+        <span class="brand-wordmark">spira</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <a href="/hotel-marketing.html" class="nav-link">Hotel Marketing</a>
+        <a href="/platform.html" class="nav-link">Platform</a>
+        <a href="/hotel-owners.html" class="nav-link">For Hotel Owners</a>
+        <a href="/banquets.html" class="nav-link">Banquets</a>
+        <a href="/ways-to-work.html" class="nav-link">Ways to Work With Us</a>
+        <a href="/about.html" class="nav-link active">About</a>
+        <a href="/contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- The Ambient Dimmer (Hospitality Day / Night Transition) -->
+        <button class="ambient-dimmer" id="theme-dimmer-btn" aria-label="Toggle hospitality ambiance" title="Hospitality Ambient Dimmer">
+          <svg class="dimmer-icon" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+          <div class="dimmer-track">
+            <div class="dimmer-dial"></div>
+          </div>
+          <svg class="dimmer-icon" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+
+        <a href="/#audit" class="btn btn-primary btn-sm">
+          Book a 30-min Audit
+        </a>
+
+        <button class="mobile-toggle" id="mobile-toggle-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <ul class="mobile-nav-list">
+      <li>
+        <a href="/hotel-marketing.html" class="mobile-nav-link">
+          <span>Hotel Marketing</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
+      <li>
+        <a href="/platform.html" class="mobile-nav-link">
+          <span>Platform</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
+      <li>
+        <a href="/hotel-owners.html" class="mobile-nav-link">
+          <span>For Hotel Owners</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
+      <li>
+        <a href="/banquets.html" class="mobile-nav-link">
+          <span>Banquets</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
+      <li>
+        <a href="/ways-to-work.html" class="mobile-nav-link">
+          <span>Ways to Work With Us</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
+      <li>
+        <a href="/about.html" class="mobile-nav-link active">
+          <span>About</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
+      <li>
+        <a href="/contact.html" class="mobile-nav-link">
+          <span>Contact</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
+    </ul>
+
+    <div class="mobile-drawer-footer">
+      <a href="/#audit" class="btn btn-primary btn-lg" style="width: 100%;">Book a 30-min Audit</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+
+    <!-- ====================================================================
+         01. HERO: BUILT BY HOTELIERS
+         ==================================================================== -->
+    <section class="section ground-dark hero-section about-hero-section" id="about-hero">
+      <div class="container" style="position: relative; z-index: 1;">
+        <div class="hero-content about-hero-content">
+          <div class="eyebrow">Hospitality Trust &amp; Pedigree</div>
+          <h1 class="hero-title">
+            Built for how
+            <em>Indian hospitality actually runs.</em>
+          </h1>
+          <p class="lede">
+            Ospira was built by hotel operators and revenue veterans who have run properties, not just software. Every calculation we run has been designed around how Indian hospitality actually works.
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ====================================================================
+         02. WHY OSPIRA UNDERSTANDS HOSPITALITY
+         ==================================================================== -->
+    <section class="section ground-light">
+      <div class="container">
+        
+        <div style="text-align: center; max-width: 820px; margin: 0 auto;">
+          <div class="eyebrow">The Operational Reality</div>
+          <h2 class="section-title">
+            We speak GOPPAR, RevPAR, and OTA parity<br>
+            <em>because we have lived it.</em>
+          </h2>
+        </div>
+
+        <div class="trust-manifesto-box">
+          <div class="trust-manifesto-quote">
+            "Ospira was built from inside the hospitality industry. We do not ask hotels to change how they run or replace their PMS. We read what you already run, calculate what is drifting against your budget, and deliver a 60-second brief before the morning stand-up."
+          </div>
+          <div class="trust-manifesto-author">
+            The Ospira Operating Ethos &middot; An eRevCom Company
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ====================================================================
+         03. EXECUTIVE LEADERSHIP: OVER 100 COMBINED YEARS OF PEDIGREE
+         ==================================================================== -->
+    <section class="section ground-dark" style="border-top: 1px solid var(--ospira-border-subtle); border-bottom: 1px solid var(--ospira-border-subtle);">
+      <div class="container">
+        
+        <div style="text-align: center; max-width: 800px; margin: 0 auto var(--space-xl) auto;">
+          <div class="eyebrow">Executive Leadership</div>
+          <h2 class="section-title">
+            The team behind <em>the instrument.</em>
+          </h2>
+          <p class="lede" style="margin: 0 auto;">
+            Decades of verified hospitality experience across hotel ownership, revenue management, and distribution.
+          </p>
+        </div>
+
+        <div class="leadership-grid">
+
+          <!-- Leader 1: Bishu Chatterjee -->
+          <div class="leader-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <h3 class="card-key-insight" style="font-size: 1.15rem;">Hospitality relations &amp; owner trust.</h3>
+              <p class="card-context">
+                40+ years in luxury hotel operations across India.
+              </p>
+            </div>
+            <div class="card-metadata-row">
+              <span class="card-metadata-label">Bishu Chatterjee</span>
+              <span class="micro-badge" style="font-size: 10px; padding: 2px 8px; border-radius: 4px; background: rgba(177, 138, 56, 0.1); color: var(--ospira-accent-gold); font-weight: 600;">Chief Evangelist</span>
+            </div>
+          </div>
+
+          <!-- Leader 2: Imran Ahmad -->
+          <div class="leader-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <h3 class="card-key-insight" style="font-size: 1.15rem;">Revenue strategy &amp; distribution profit.</h3>
+              <p class="card-context">
+                20+ years managing hotel revenue and digital distribution.
+              </p>
+            </div>
+            <div class="card-metadata-row">
+              <span class="card-metadata-label">Imran Ahmad</span>
+              <span class="micro-badge" style="font-size: 10px; padding: 2px 8px; border-radius: 4px; background: rgba(177, 138, 56, 0.1); color: var(--ospira-accent-gold); font-weight: 600;">Chief Executive Officer</span>
+            </div>
+          </div>
+
+          <!-- Leader 3: Abhishek Goswami -->
+          <div class="leader-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <h3 class="card-key-insight" style="font-size: 1.15rem;">Secure, read-only data architecture.</h3>
+              <p class="card-context">
+                20+ years connecting hotel systems securely.
+              </p>
+            </div>
+            <div class="card-metadata-row">
+              <span class="card-metadata-label">Abhishek Goswami</span>
+              <span class="micro-badge" style="font-size: 10px; padding: 2px 8px; border-radius: 4px; background: rgba(177, 138, 56, 0.1); color: var(--ospira-accent-gold); font-weight: 600;">Chief Technology Officer</span>
+            </div>
+          </div>
+
+          <!-- Leader 4: Sandeep Srivastava -->
+          <div class="leader-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <h3 class="card-key-insight" style="font-size: 1.15rem;">Rate parity &amp; direct channel growth.</h3>
+              <p class="card-context">
+                23+ years managing OTA relationships and direct hotel revenue.
+              </p>
+            </div>
+            <div class="card-metadata-row">
+              <span class="card-metadata-label">Sandeep Srivastava</span>
+              <span class="micro-badge" style="font-size: 10px; padding: 2px 8px; border-radius: 4px; background: rgba(177, 138, 56, 0.1); color: var(--ospira-accent-gold); font-weight: 600;">Chief Business Officer</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ====================================================================
+         05. CORPORATE ROOTS & OPERATIONAL PRESENCE
+         ==================================================================== -->
+    <section class="section ground-light" style="border-top: 1px solid var(--ospira-border-subtle);">
+      <div class="container">
+        
+        <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+          <div class="eyebrow">Corporate Presence</div>
+          <h2 class="section-title">
+            Where we operate: <em>Noida and Dehradun.</em>
+          </h2>
+          <p class="lede" style="margin: 0 auto;">
+            Our hospitality analysts and client teams operate across two hubs in North India.
+          </p>
+        </div>
+
+        <div class="offices-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); max-width: 760px; margin-left: auto; margin-right: auto;">
+
+          <div class="office-box">
+            <div class="office-city">Noida</div>
+            <div class="office-role">Revenue Operations &amp; Client Success</div>
+            <div class="office-address">
+              2nd Floor, A-184, Sector 63<br>
+              Noida, Uttar Pradesh 201301
+            </div>
+          </div>
+
+          <div class="office-box">
+            <div class="office-city">Dehradun</div>
+            <div class="office-role">Regional Hospitality Operations</div>
+            <div class="office-address">
+              180, Mayur Vihar, Sahastradhara Road<br>
+              Dehradun, Uttarakhand
+            </div>
+          </div>
+
+        </div>
+
+        <div style="text-align: center; margin-top: var(--space-2xl); font-size: var(--text-sm); color: var(--ospira-text-secondary);">
+          Direct Executive Line: <a href="mailto:imran@ospira.ai" style="color: var(--ospira-accent-gold); text-decoration: none; font-weight: 600;">imran@ospira.ai</a> &middot; Phone: <span style="color: var(--ospira-text-primary); font-weight: 600;">+91 98731 59631</span>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ====================================================================
+         06. FINAL CTA: BOOK A 30-MIN AUDIT
+         ==================================================================== -->
+    <section class="section ground-dark" style="border-top: 1px solid var(--ospira-border-subtle);">
+      <div class="container text-center" style="max-width: 820px; margin: 0 auto;">
+        <div class="eyebrow">Put Our Experience To Work</div>
+        <h2 class="section-title">
+          Experience hospitality intelligence <em>firsthand.</em>
+        </h2>
+        <p class="lede" style="margin: 0 auto var(--space-xl) auto;">
+          Spend 30 minutes with us. Connect one property and receive a confidential, one-page report showing where performance is slipping.
+        </p>
+        <div style="display: flex; justify-content: center; gap: var(--space-md); flex-wrap: wrap;">
+          <a href="/contact.html" class="btn btn-primary btn-lg">
+            Book a 30-min Audit
+          </a>
+          <a href="/platform.html" class="btn btn-secondary btn-lg">
+            Explore Platform
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <!-- INSTITUTIONAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand & Tagline -->
+        <div class="footer-brand-col">
+          <div class="brand-lockup">
+            <svg class="brand-mark-svg" viewBox="0 0 100 100" fill="none">
+              <circle cx="50" cy="50" r="41.176" stroke="var(--ospira-accent-gold)" stroke-width="6.765" />
+              <circle cx="50" cy="50" r="14.706" fill="var(--ospira-accent-gold)" />
+            </svg>
+            <span class="brand-wordmark" style="color: #F7F5F0;">spira</span>
+          </div>
+          <div class="footer-tagline">
+            Know what needs attention. Before it costs you.
+          </div>
+          <div class="footer-attribution">
+            An eRevCom Company
+          </div>
+          <div class="footer-social-row">
+            <a href="https://www.instagram.com/ospira.ai?utm_source=ig_web_button_share_sheet&stkn=ZDNlZDc0MzIxNw==" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Ospira on Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/company/ospirahospitality/home/?viewAsMember=true" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Ospira on LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <div class="footer-nav-col">
+          <div class="footer-col-title">Navigation</div>
+          <div class="footer-nav-grid">
+            <ul class="footer-links">
+              <li><a href="/hotel-marketing.html" class="footer-link">Hotel Marketing</a></li>
+              <li><a href="/platform.html" class="footer-link">Platform</a></li>
+              <li><a href="/hotel-owners.html" class="footer-link">For Hotel Owners</a></li>
+              <li><a href="/banquets.html" class="footer-link">Banquets</a></li>
+            </ul>
+            <ul class="footer-links">
+              <li><a href="/ways-to-work.html" class="footer-link">Ways to Work With Us</a></li>
+              <li><a href="/about.html" class="footer-link">About</a></li>
+              <li><a href="/contact.html" class="footer-link">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Col 3: Direct Contact -->
+        <div>
+          <div class="footer-col-title">Direct Contact</div>
+          <div class="footer-contact-item">imran@ospira.ai</div>
+          <div class="footer-contact-item">+91 98731 59631</div>
+          <div style="margin-top: var(--space-md);">
+            <a href="/#audit" class="btn btn-primary btn-sm">Book a 30-min Audit</a>
+          </div>
+        </div>
+
+        <!-- Col 4: Office Hubs -->
+        <div>
+          <div class="footer-col-title">Operating Hubs</div>
+          <div class="footer-contact-item" style="margin-bottom: 12px;">
+            <strong style="color: #F7F5F0;">Noida Hub</strong><br>
+            2nd Floor, A-184, Sector 63, Noida, Uttar Pradesh 201301
+          </div>
+          <div class="footer-contact-item">
+            <strong style="color: #F7F5F0;">Dehradun Hub</strong><br>
+            180, Mayur Vihar, Sahastradhara Road, Dehradun
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Ospira. All rights reserved.
+        </div>
+        <div class="footer-legal-links">
+          <a href="/privacy.html" class="footer-link">Privacy Policy</a>
+          <a href="/terms.html" class="footer-link">Terms of Service</a>
+          <a href="/audit-terms.html" class="footer-link">Audit Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/js/theme.js"></script>
+  <script type="module" src="/js/navigation.js"></script>
+  <script type="module" src="/js/motion.js"></script>
+</body>
+</html>

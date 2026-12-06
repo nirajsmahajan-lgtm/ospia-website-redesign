@@ -1,0 +1,968 @@
+/* ==========================================================================
+   WHAT OSPIRA DOES — "OSPIRA, EXPLAINED SIMPLY"
+   A visual explainer guide to understanding Ospira:
+   What is it? -> What does it look at? -> What does it notice? -> What does it give me? -> What happens next?
+   Design System: Deep Navy #0B1020, Warm Ivory #F7F5F0, Ospira Gold #B18A38, Muted Slate #667085
+   ========================================================================== */
+
+/* ── 1. HERO: START WITH THE SIMPLEST EXPLANATION ────────────────────────── */
+.guide-hero {
+  padding: clamp(72px, 10vh, 120px) 0 clamp(64px, 8vh, 100px);
+  background-color: #0B1020;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(177, 138, 56, 0.16);
+  text-align: center;
+}
+
+.guide-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(177, 138, 56, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(177, 138, 56, 0.03) 1px, transparent 1px);
+  background-size: 56px 56px;
+  pointer-events: none;
+}
+
+.guide-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 75% 65% at 50% 30%, rgba(11, 16, 32, 0) 0%, rgba(11, 16, 32, 0.8) 100%);
+  pointer-events: none;
+}
+
+.guide-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+.guide-eyebrow {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--ospira-accent-gold);
+  margin-bottom: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.guide-eyebrow::before,
+.guide-eyebrow::after {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 1px;
+  background: var(--ospira-accent-gold);
+}
+
+.guide-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 4.8vw, 4.25rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: #F7F5F0;
+  margin-bottom: 16px;
+}
+
+.guide-hero-editorial {
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.6rem, 2.8vw, 2.4rem);
+  color: var(--ospira-accent-gold);
+  line-height: 1.25;
+  margin-bottom: 24px;
+}
+
+.guide-hero-sub {
+  font-family: var(--font-sans);
+  font-size: clamp(1.05rem, 1.25vw, 1.2rem);
+  font-weight: 400;
+  color: #C2C8D4;
+  line-height: 1.7;
+  max-width: 58ch;
+  margin: 0 auto clamp(36px, 5vh, 52px);
+}
+
+/* Hero Simple 3-Tier Concept Diagram */
+.guide-hero-concept-flow {
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.concept-tier {
+  width: 100%;
+  padding: 16px 20px;
+  border-radius: 10px;
+  text-align: center;
+  background: #12182B;
+  border: 1px solid rgba(177, 138, 56, 0.24);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  transition: all var(--transition-fast);
+}
+
+.concept-tier-label {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #F7F5F0;
+  margin-bottom: 4px;
+}
+
+.concept-tier-sub {
+  font-size: 12px;
+  color: #8892A4;
+}
+
+.concept-tier.tier-ospira {
+  background: #0B1020;
+  border: 1.5px solid var(--ospira-accent-gold);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.5), 0 0 20px rgba(177, 138, 56, 0.15);
+}
+
+.concept-tier.tier-ospira .concept-tier-label {
+  color: var(--ospira-accent-gold);
+  font-size: 15px;
+  letter-spacing: 0.14em;
+}
+
+.concept-tier.tier-output {
+  background: rgba(177, 138, 56, 0.1);
+  border: 1px solid rgba(177, 138, 56, 0.4);
+}
+
+.concept-tier.tier-output .concept-tier-label {
+  color: var(--ospira-accent-gold);
+}
+
+.concept-tier-connector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  color: var(--ospira-accent-gold);
+}
+
+.concept-tier-connector svg {
+  width: 16px;
+  height: 20px;
+}
+
+/* ── 2. START WITH THE HOTEL, NOT OSPIRA ──────────────────────────────────── */
+.guide-sources-section {
+  padding: clamp(72px, 9vh, 108px) 0;
+  background-color: #F7F5F0;
+  color: #0B1020;
+  border-bottom: 1px solid rgba(11, 16, 32, 0.08);
+  position: relative;
+}
+
+.guide-section-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto clamp(36px, 5vh, 48px);
+}
+
+.guide-section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.4vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: #0B1020;
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+.guide-section-title.dark {
+  color: #F7F5F0;
+}
+
+.guide-section-title em {
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--ospira-accent-gold);
+}
+
+.guide-section-sub {
+  font-family: var(--font-sans);
+  font-size: clamp(1rem, 1.15vw, 1.125rem);
+  color: #667085;
+  line-height: 1.65;
+  margin: 0 auto;
+}
+
+.guide-section-sub.dark {
+  color: #8892A4;
+}
+
+/* Hotel Sources Funneling into Central Ospira Layer */
+.guide-funnel-viz {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.guide-sources-cluster {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.guide-source-chip {
+  background: #FFFFFF;
+  border: 1px solid rgba(11, 16, 32, 0.1);
+  border-radius: 8px;
+  padding: 12px 18px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+  text-align: center;
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.guide-source-chip:hover {
+  transform: translateY(-2px);
+  border-color: rgba(177, 138, 56, 0.35);
+}
+
+.guide-source-chip-name {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  color: #0B1020;
+  margin-bottom: 2px;
+}
+
+.guide-source-chip-detail {
+  font-size: 11px;
+  color: var(--ospira-dark-text-muted);
+}
+
+.guide-funnel-lines {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--ospira-accent-gold);
+  height: 36px;
+}
+
+.guide-funnel-lines svg {
+  width: 32px;
+  height: 32px;
+}
+
+.guide-central-layer {
+  width: 100%;
+  max-width: 580px;
+  background: #0B1020;
+  border: 1.5px solid var(--ospira-accent-gold);
+  border-radius: 12px;
+  padding: 22px 28px;
+  color: #F7F5F0;
+  text-align: center;
+  box-shadow: 0 16px 40px rgba(11, 16, 32, 0.15);
+}
+
+.guide-central-layer-title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--ospira-accent-gold);
+  margin-bottom: 4px;
+}
+
+.guide-central-layer .guide-central-layer-desc,
+.ground-light .guide-central-layer p.guide-central-layer-desc {
+  font-size: 13px;
+  color: #F7F5F0;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.guide-reassurance-quote {
+  text-align: center;
+  margin-top: 28px;
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: #535D6E;
+}
+
+/* ── 3. THEN OSPIRA WATCHES: SIGNALS BEING DETECTED ───────────────────────── */
+.guide-watches-section {
+  padding: clamp(72px, 9vh, 108px) 0;
+  background-color: #0B1020;
+  color: #F7F5F0;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(177, 138, 56, 0.16);
+}
+
+.guide-signals-container {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Not cards! Clean detector rows resembling signals being picked up */
+.guide-signal-row {
+  background: #12182B;
+  border: 1px solid rgba(177, 138, 56, 0.2);
+  border-radius: 8px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.guide-signal-row:hover {
+  border-color: rgba(177, 138, 56, 0.45);
+  transform: translateX(3px);
+}
+
+.guide-signal-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+}
+
+.guide-signal-indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--ospira-accent-gold);
+  box-shadow: 0 0 10px rgba(177, 138, 56, 0.6);
+  flex-shrink: 0;
+}
+
+.guide-signal-indicator.drift {
+  background: #E26868;
+  box-shadow: 0 0 10px rgba(226, 104, 104, 0.6);
+}
+
+.guide-signal-domain {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ospira-accent-gold);
+  width: 105px;
+  flex-shrink: 0;
+}
+
+.guide-signal-quote {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #F7F5F0;
+  letter-spacing: -0.01em;
+}
+
+.guide-signal-status {
+  font-size: 11px;
+  color: #8892A4;
+  letter-spacing: 0.04em;
+  text-align: right;
+  flex-shrink: 0;
+}
+
+/* ── 4. IT PUTS THE IMPORTANT THINGS IN CONTEXT (DATA VS INFO) ────────────── */
+.guide-context-section {
+  padding: clamp(72px, 9vh, 108px) 0;
+  background-color: #F7F5F0;
+  color: #0B1020;
+  border-bottom: 1px solid rgba(11, 16, 32, 0.08);
+}
+
+.guide-context-transform {
+  max-width: 800px;
+  margin: clamp(36px, 5vh, 48px) auto 0;
+  background: #FFFFFF;
+  border: 1px solid rgba(11, 16, 32, 0.1);
+  border-radius: 14px;
+  padding: clamp(28px, 4vw, 44px);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.04);
+  display: grid;
+  grid-template-columns: 1fr auto 1.15fr;
+  align-items: center;
+  gap: clamp(20px, 3vw, 36px);
+}
+
+.context-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.context-box-label {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--ospira-dark-text-muted);
+}
+
+.context-box-val {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  font-weight: 700;
+  color: #0B1020;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.context-box-note {
+  font-size: 13px;
+  color: #667085;
+  line-height: 1.45;
+}
+
+.guide-sources-section .guide-section-title em,
+.guide-context-section .guide-section-title em,
+.guide-master-diagram-section .guide-section-title em {
+  color: var(--ospira-gold-accessible);
+}
+
+.guide-sources-section .guide-funnel-lines,
+.guide-master-diagram-section .master-flow-bridge {
+  color: var(--ospira-gold-accessible);
+}
+
+.guide-context-transform .context-transform-arrow,
+.guide-context-transform .context-transform-arrow span {
+  color: var(--ospira-gold-accessible);
+}
+.context-transform-arrow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: var(--ospira-accent-gold);
+}
+
+.context-transform-arrow span {
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-size: 14px;
+  color: var(--ospira-accent-gold);
+}
+
+.context-transform-arrow svg {
+  width: 32px;
+  height: 20px;
+}
+
+.context-box.highlight {
+  background: #0B1020;
+  padding: 20px 24px;
+  border-radius: 10px;
+  border: 1px solid var(--ospira-accent-gold);
+}
+
+.context-box.highlight .context-box-label {
+  color: var(--ospira-accent-gold);
+}
+
+.context-box.highlight .context-box-val {
+  color: #E26868;
+}
+
+.context-box.highlight .context-box-note {
+  color: #C2C8D4;
+}
+
+/* ── 5. THEN IT PRIORITIZES: NOISE REDUCTION ─────────────────────────────── */
+.guide-filter-section {
+  padding: clamp(72px, 9vh, 108px) 0;
+  background-color: #0B1020;
+  color: #F7F5F0;
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid rgba(177, 138, 56, 0.16);
+  border-bottom: 1px solid rgba(177, 138, 56, 0.16);
+}
+
+.guide-filter-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(177, 138, 56, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(177, 138, 56, 0.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+  pointer-events: none;
+}
+
+.guide-filter-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+.guide-filter-section .guide-section-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto clamp(36px, 5vh, 48px);
+}
+
+.guide-filter-section .guide-section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.4vw, 3rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--ospira-light-text-primary);
+  line-height: 1.18;
+  margin-bottom: 16px;
+}
+
+.guide-filter-section .guide-section-title .headline-gold {
+  color: var(--ospira-accent-gold);
+  display: inline;
+}
+
+.guide-filter-section .guide-section-sub {
+  font-family: var(--font-sans);
+  font-size: clamp(1.05rem, 1.25vw, 1.2rem);
+  color: #C2C8D4;
+  line-height: 1.7;
+  max-width: 58ch;
+  margin: 0 auto;
+}
+
+.guide-filter-section .guide-filter-viz {
+  max-width: 680px;
+  margin: clamp(32px, 4.5vh, 48px) auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.guide-filter-section .filter-signal-item {
+  padding: 16px 22px;
+  border-radius: var(--radius-lg, 10px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-family: var(--font-sans);
+  font-size: 14.5px;
+  line-height: 1.45;
+  transition: all var(--transition-fast);
+}
+
+/* Normal rows */
+.guide-filter-section .filter-signal-item.normal {
+  background: var(--ospira-navy-elevated);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--ospira-light-text-secondary);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.guide-filter-section .filter-signal-item.normal .filter-status-tag {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--ospira-light-text-muted);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* Needs Attention rows */
+.guide-filter-section .filter-signal-item.needs-attention {
+  background: var(--ospira-navy);
+  border: 1.5px solid var(--ospira-accent-gold);
+  color: var(--ospira-light-text-primary);
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4), 0 0 16px rgba(177, 138, 56, 0.12);
+}
+
+.guide-filter-section .filter-signal-item.needs-attention .filter-status-tag {
+  background: var(--ospira-accent-gold);
+  color: var(--ospira-navy);
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 4px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(177, 138, 56, 0.35);
+}
+
+/* Closing Statement */
+.guide-filter-section .guide-noise-summary {
+  text-align: center;
+  margin-top: clamp(32px, 4.5vh, 44px);
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 1.8vw, 1.35rem);
+  font-weight: 700;
+  color: var(--ospira-light-text-primary);
+}
+
+.guide-filter-section .guide-noise-summary em {
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--ospira-accent-gold);
+}
+
+@media (max-width: 540px) {
+  .guide-filter-section .filter-signal-item {
+    padding: 14px 16px;
+    gap: 12px;
+    font-size: 13.5px;
+  }
+}
+
+/* ── 6. THE OUTPUT: A CLEAR BRIEF (SIMPLIFIED MORNING SIGNAL) ─────────────── */
+.guide-output-section {
+  padding: clamp(72px, 9vh, 108px) 0;
+  background-color: #0B1020;
+  color: #F7F5F0;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(177, 138, 56, 0.16);
+}
+
+.guide-simple-brief {
+  max-width: 680px;
+  margin: clamp(36px, 5vh, 48px) auto 0;
+  background: #12182B;
+  border: 1px solid rgba(177, 138, 56, 0.32);
+  border-radius: 12px;
+  padding: clamp(24px, 4vw, 36px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.simple-brief-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid rgba(177, 138, 56, 0.2);
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.simple-brief-title {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ospira-accent-gold);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.simple-brief-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.simple-brief-item {
+  padding: 14px 18px;
+  background: #0B1020;
+  border: 1px solid rgba(177, 138, 56, 0.18);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.simple-brief-item-left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.simple-brief-num {
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ospira-accent-gold);
+}
+
+.simple-brief-finding {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #F7F5F0;
+}
+
+.simple-brief-tag {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: rgba(177, 138, 56, 0.15);
+  color: var(--ospira-accent-gold);
+  white-space: nowrap;
+}
+
+.guide-output-takeaway {
+  text-align: center;
+  margin-top: 28px;
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  color: #C2C8D4;
+}
+
+/* ── 7. THE WHOLE IDEA IN ONE DIAGRAM ─────────────────────────────────────── */
+.guide-master-diagram-section {
+  padding: clamp(80px, 10vh, 116px) 0;
+  background-color: #F7F5F0;
+  color: #0B1020;
+  border-bottom: 1px solid rgba(11, 16, 32, 0.08);
+}
+
+.master-flow-track {
+  max-width: 1040px;
+  margin: clamp(40px, 5vh, 56px) auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Responsive flow steps */
+.master-flow-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.master-flow-step {
+  background: #FFFFFF;
+  border: 1px solid rgba(11, 16, 32, 0.1);
+  border-radius: 10px;
+  padding: 18px 16px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.master-flow-step.highlight {
+  background: #0B1020;
+  border-color: var(--ospira-accent-gold);
+  box-shadow: 0 10px 28px rgba(11, 16, 32, 0.15);
+}
+
+.master-step-num {
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ospira-dark-text-muted);
+  margin-bottom: 4px;
+}
+
+.master-flow-step.highlight .master-step-num {
+  color: var(--ospira-accent-gold);
+}
+
+.master-step-title {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0B1020;
+  line-height: 1.25;
+}
+
+.master-flow-step.highlight .master-step-title {
+  color: #F7F5F0;
+}
+
+.master-flow-bridge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ospira-accent-gold);
+  font-size: 16px;
+  padding: 4px 0;
+}
+
+/* ── 8. WHAT OSPIRA DOESN'T DO ────────────────────────────────────────────── */
+.guide-not-do-section {
+  padding: clamp(72px, 9vh, 108px) 0;
+  background-color: var(--ospira-navy);
+  color: var(--ospira-light-text-primary);
+  border-bottom: 1px solid rgba(177, 138, 56, 0.16);
+}
+
+.guide-not-do-grid {
+  max-width: 760px;
+  margin: clamp(32px, 4vh, 48px) auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.guide-not-do-item {
+  background: var(--ospira-navy-elevated);
+  border: 1px solid rgba(177, 138, 56, 0.20);
+  border-radius: 8px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  color: var(--ospira-light-text-secondary);
+}
+
+.not-do-icon {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(226, 104, 104, 0.15);
+  color: #E26868;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.guide-not-do-anchor {
+  margin-top: 32px;
+  padding: 20px;
+  background: rgba(177, 138, 56, 0.08);
+  border: 1px solid rgba(177, 138, 56, 0.3);
+  border-radius: 10px;
+  text-align: center;
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  color: var(--ospira-accent-gold);
+}
+
+/* ── 9. FINAL CTA ────────────────────────────────────────────────────────── */
+.guide-cta-section {
+  padding: clamp(80px, 10vh, 120px) 0;
+  background: #0B1020;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.guide-cta-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(177, 138, 56, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(177, 138, 56, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+  pointer-events: none;
+}
+
+.guide-cta-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.guide-cta-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw + 0.5rem, 3.25rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #F7F5F0;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.guide-cta-sub {
+  font-family: var(--font-sans);
+  font-size: clamp(1.05rem, 0.5vw + 0.85rem, 1.2rem);
+  font-weight: 400;
+  color: #8892A4;
+  line-height: 1.65;
+  max-width: 48ch;
+  margin: 0 auto 36px;
+}
+
+/* ── RESPONSIVE ──────────────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .guide-context-transform {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .context-transform-arrow {
+    transform: rotate(90deg);
+  }
+
+  .guide-signal-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .guide-signal-status {
+    text-align: left;
+  }
+
+  .master-flow-steps {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .master-flow-bridge {
+    transform: rotate(90deg);
+  }
+
+  .simple-brief-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}

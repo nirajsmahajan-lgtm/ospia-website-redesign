@@ -1,0 +1,78 @@
+/* ==========================================================================
+   OSPIRA DESIGN SYSTEM: CORE VARIABLES
+   ========================================================================== */
+
+:root {
+  /* Typography Families:
+     --font-display: Manrope (headlines, major section titles, primary display)
+     --font-serif / --font-editorial: Fraunces (editorial italics, secondary quotes, metrics)
+     --font-sans: Hanken Grotesk (body, UI, navigation, buttons, labels) */
+  --font-display: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-serif: 'Fraunces', Georgia, 'Times New Roman', Cambria, serif;
+  --font-editorial: 'Fraunces', Georgia, 'Times New Roman', Cambria, serif;
+  --font-sans: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  /* Typography Scale — Refined 6-Level Hierarchy:
+     Level 1: Hero headline (64–80px desktop)
+     Level 2: Hero secondary statement (30–36px desktop)
+     Level 3: Major section headings (42–56px desktop)
+     Level 3B: Secondary headings (28–36px desktop)
+     Level 4: Supporting / introductory text (18–20px desktop)
+     Level 5: Labels / eyebrow text (12–14px desktop)
+     Level 6: UI / metadata (13–15px desktop)
+     Body: Primary readable content (16–18px desktop) */
+  --text-2xs: 0.75rem;     /* 12px — micro-badges, status dots, fine metadata */
+  --text-xs: 0.8125rem;    /* 13px — labels, timestamps, secondary metadata */
+  --text-sm: 0.875rem;     /* 14px — UI, navigation, buttons, table headers */
+  --text-base: 1.0625rem;  /* 17px — primary readable body copy */
+  --text-lg: 1.1875rem;    /* 19px — supporting / introductory text */
+  --text-xl: 1.375rem;     /* 22px — feature callouts, cards */
+  --text-2xl: 1.875rem;    /* 30px — secondary headings / h3 */
+  --text-3xl: 2.25rem;     /* 36px — hero secondary statement / editorial accents */
+  --text-4xl: 3.125rem;    /* 50px — major section headings / h2 */
+  --text-5xl: 4.5rem;      /* 72px — hero headline / h1 */
+
+  /* Line Heights */
+  --leading-tight: 1.14;
+  --leading-snug: 1.22;
+  --leading-normal: 1.65;
+  --leading-relaxed: 1.75;
+
+  /* Letter Spacing */
+  --tracking-tighter: -0.03em;
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0em;
+  --tracking-wide: 0.04em;
+  --tracking-widest: 0.12em;
+
+  /* Spacing Scale (8px Grid) */
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 128px;
+  --space-5xl: 160px;
+
+  /* Layout Containers */
+  --container-max: 1280px;
+  --container-narrow: 840px;
+  --container-editorial: 680px;
+  --header-height: 72px;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-pill: 9999px;
+
+  /* Animation Physics */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-theme: 380ms var(--ease-in-out-smooth);
+  --transition-fast: 160ms var(--ease-out-expo);
+  --transition-normal: 240ms var(--ease-out-expo);
+}

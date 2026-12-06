@@ -1,0 +1,708 @@
+/* ==========================================================================
+   OSPIRA FOCUSED UI STORYTELLING COMPONENTS
+   Focused, cropped UI compositions designed to be understood in 3 seconds.
+   ========================================================================== */
+
+.focused-ui-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+  margin-top: var(--space-2xl);
+}
+
+@media (min-width: 900px) {
+  .focused-ui-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Base Focused Visual Instrument Card (Minimal Weight, Visual First) */
+.focused-ui-card {
+  background-color: var(--ospira-bg-surface);
+  border: 1px solid var(--ospira-border-subtle);
+  border-radius: var(--radius-md);
+  padding: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  position: relative;
+  transition: border-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.focused-ui-card:hover {
+  border-color: rgba(177, 138, 56, 0.45);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+
+/* Visual Media Container for Photography / UI in Cards */
+.card-visual-media {
+  position: relative;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  margin-bottom: var(--space-sm);
+  height: 140px;
+  background: var(--ospira-navy);
+}
+
+.card-visual-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.focused-ui-card:hover .card-visual-img {
+  transform: scale(1.03);
+}
+
+.card-visual-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(11, 16, 32, 0.1) 0%, rgba(11, 16, 32, 0.72) 100%);
+  display: flex;
+  align-items: flex-end;
+  padding: 10px 12px;
+}
+
+/* Card Hierarchy 4-Tier Standard
+   1. Key Insight: Manrope 600/700, larger size, strong contrast, comfortable line-height
+   2. Supporting Context: Manrope 400/500, smaller, lower visual emphasis
+   3. Visual: Supporting element (reinforcing rather than competing)
+   4. Category / Metadata: Smallest visual emphasis, subtle uppercase tracking */
+
+.card-key-insight {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.125rem, 1.3vw, 1.25rem);
+  line-height: 1.35;
+  color: var(--ospira-text-primary);
+  margin: 0 0 6px 0;
+  letter-spacing: -0.01em;
+}
+
+.ground-dark .focused-ui-card {
+  background-color: var(--ospira-navy-elevated);
+  border: 1px solid rgba(177, 138, 56, 0.20);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
+}
+
+.ground-light .focused-ui-card {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(11, 16, 32, 0.08);
+  box-shadow: 0 4px 20px rgba(11, 16, 32, 0.04);
+}
+
+.ground-dark .card-key-insight {
+  color: var(--ospira-light-text-primary);
+}
+
+.ground-light .card-key-insight {
+  color: var(--ospira-dark-text-primary);
+}
+
+.card-context {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  margin: 0 0 var(--space-sm) 0;
+}
+
+.ground-dark .card-context {
+  color: var(--ospira-light-text-secondary);
+}
+
+.ground-light .card-context {
+  color: var(--ospira-dark-text-secondary);
+}
+
+.ground-dark .card-metadata-label,
+.ground-dark .card-micro-label {
+  color: var(--ospira-light-text-muted);
+}
+
+.ground-light .card-metadata-label,
+.ground-light .card-micro-label {
+  color: var(--ospira-dark-text-muted);
+}
+
+.ground-dark .card-metadata-row {
+  border-top: 1px solid rgba(177, 138, 56, 0.16);
+}
+
+.ground-light .card-metadata-row {
+  border-top: 1px solid rgba(11, 16, 32, 0.08);
+}
+
+.card-visual-slot {
+  margin: 0 0 var(--space-md) 0;
+}
+
+.card-metadata-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-xs);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--ospira-border-subtle);
+  margin-top: auto;
+}
+
+.card-metadata-label {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ospira-text-muted);
+}
+
+.card-micro-label {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+  color: var(--ospira-text-muted);
+  margin-bottom: 4px;
+}
+
+.card-micro-takeaway {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ospira-text-primary);
+  line-height: 1.35;
+  margin: 0 0 6px 0;
+}
+
+/* Card Header */
+.ui-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-md);
+  padding-bottom: var(--space-xs);
+  border-bottom: 1px solid var(--ospira-border-subtle);
+}
+
+.ui-card-title {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+  font-weight: 600;
+  color: var(--ospira-text-secondary);
+}
+
+/* Main Display Metric */
+.ui-metric-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: var(--space-xs);
+}
+
+.ui-big-val {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.2vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.ui-big-val.drift {
+  color: var(--ospira-signal-drift);
+}
+
+.ui-big-val.watch {
+  color: var(--ospira-signal-watch);
+}
+
+.ui-big-val.gold {
+  color: var(--ospira-accent-gold);
+}
+
+.ui-target-badge {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  color: var(--ospira-text-muted);
+  text-align: right;
+}
+
+.ui-statement {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ospira-text-primary);
+  margin-bottom: var(--space-sm);
+}
+
+/* Micro Pacing Bar */
+.ui-meter-wrap {
+  margin: var(--space-sm) 0 var(--space-md) 0;
+}
+
+.ui-meter-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--ospira-text-muted);
+  margin-bottom: 4px;
+}
+
+.ui-meter-track {
+  width: 100%;
+  height: 6px;
+  background-color: var(--ospira-bg-recessed);
+  border: 1px solid var(--ospira-border-subtle);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  position: relative;
+}
+
+.ground-light .ui-meter-track {
+  background-color: var(--ospira-cream-recessed);
+  border-color: rgba(11, 16, 32, 0.08);
+}
+
+.ground-dark .ui-meter-track {
+  background-color: var(--ospira-navy-recessed);
+  border-color: rgba(177, 138, 56, 0.20);
+}
+
+.ui-meter-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+}
+
+.ui-meter-fill.fill-drift {
+  background-color: var(--ospira-signal-drift);
+}
+
+.ui-meter-fill.fill-watch {
+  background-color: var(--ospira-signal-watch);
+}
+
+.ui-meter-fill.fill-gold {
+  background-color: var(--ospira-accent-gold);
+}
+
+/* Distribution Split Bar */
+.channel-split-bar {
+  display: flex;
+  width: 100%;
+  height: 8px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--ospira-border-subtle);
+  overflow: hidden;
+  margin: 8px 0;
+}
+
+.ground-light .channel-split-bar {
+  border-color: rgba(11, 16, 32, 0.08);
+}
+
+.ground-dark .channel-split-bar {
+  border-color: rgba(177, 138, 56, 0.20);
+}
+
+.split-direct {
+  background-color: var(--ospira-accent-gold);
+  height: 100%;
+}
+
+.split-ota {
+  background-color: var(--ospira-signal-drift);
+  height: 100%;
+}
+
+/* Highlighted Annotation Callout Box */
+.ui-annotation-box {
+  background-color: var(--ospira-bg-recessed);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  border-left: 3px solid var(--ospira-accent-gold);
+  margin-top: var(--space-md);
+}
+
+.ground-light .ui-annotation-box {
+  background-color: var(--ospira-cream-recessed);
+}
+
+.ground-dark .ui-annotation-box {
+  background-color: var(--ospira-navy-recessed);
+}
+
+.ui-annotation-box.drift {
+  border-left-color: var(--ospira-signal-drift);
+  background-color: var(--ospira-signal-drift-soft);
+}
+
+.ui-annotation-box.watch {
+  border-left-color: var(--ospira-signal-watch);
+  background-color: var(--ospira-signal-watch-soft);
+}
+
+.ui-annotation-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: var(--tracking-wide);
+  margin-bottom: 2px;
+}
+
+.ui-annotation-box.drift .ui-annotation-label {
+  color: var(--ospira-signal-drift);
+}
+
+.ui-annotation-box.watch .ui-annotation-label {
+  color: var(--ospira-signal-watch);
+}
+
+.ui-annotation-box.gold .ui-annotation-label {
+  color: var(--ospira-accent-gold);
+}
+
+.ui-annotation-text {
+  font-size: var(--text-xs);
+  color: var(--ospira-text-primary);
+  line-height: 1.45;
+  margin: 0;
+}
+
+/* Room Incident Mini Row */
+.room-incident-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  background-color: var(--ospira-bg-recessed);
+  border-radius: var(--radius-sm);
+  margin-bottom: 6px;
+  font-size: var(--text-xs);
+}
+
+.room-incident-badge {
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* Hero Console Switcher */
+.hero-console-tabs {
+  display: flex;
+  background-color: var(--ospira-navy-recessed);
+  border-bottom: 1px solid rgba(177, 138, 56, 0.15);
+  padding: 6px;
+  gap: 6px;
+}
+
+.hero-tab-pill {
+  flex: 1;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--ospira-light-text-muted);
+  cursor: pointer;
+  text-align: center;
+  transition: all var(--transition-fast);
+}
+
+.hero-tab-pill:hover {
+  color: var(--ospira-light-text-primary);
+}
+
+.hero-tab-pill.active {
+  background-color: var(--ospira-navy-elevated);
+  border-color: rgba(177, 138, 56, 0.25);
+  color: var(--ospira-gold);
+}
+
+/* Hero Morning Brief Card (Simulated Focused Console View) */
+.hero-brief-view {
+  padding: var(--space-md);
+  background-color: var(--ospira-navy);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.hero-brief-headline {
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ospira-light-text-primary);
+}
+
+.hero-brief-headline em {
+  font-style: italic;
+  color: var(--ospira-accent-gold);
+}
+
+.hero-brief-signals {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hero-signal-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--ospira-border-subtle);
+  transition: background var(--transition-fast);
+}
+
+.hero-signal-row:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.hero-signal-row.drift {
+  border-left-color: var(--ospira-signal-drift);
+}
+
+.hero-signal-row.watch {
+  border-left-color: var(--ospira-signal-watch);
+}
+
+.hero-signal-row.gold {
+  border-left-color: var(--ospira-accent-gold);
+}
+
+.hero-signal-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hero-signal-name {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--ospira-light-text-primary);
+}
+
+.hero-signal-detail {
+  font-size: 11px;
+  color: var(--ospira-light-text-muted);
+}
+
+.hero-signal-val {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* Cropped Software Interface Ribbon */
+.ui-cropped-ribbon {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  background: var(--ospira-bg-recessed);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-md);
+  font-size: 11px;
+  color: var(--ospira-text-muted);
+}
+
+.ui-ribbon-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ospira-text-primary);
+}
+
+/* Pinned Visual Callout Tag */
+.ui-pinned-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  margin-bottom: var(--space-sm);
+}
+
+.ui-pinned-tag.drift {
+  background: rgba(184, 72, 74, 0.15);
+  color: var(--ospira-signal-drift);
+  border: 1px solid rgba(184, 72, 74, 0.3);
+}
+
+.ui-pinned-tag.watch {
+  background: rgba(212, 155, 53, 0.15);
+  color: var(--ospira-signal-watch);
+  border: 1px solid rgba(212, 155, 53, 0.3);
+}
+
+.ui-pinned-tag.gold {
+  background: rgba(177, 138, 56, 0.15);
+  color: var(--ospira-accent-gold);
+  border: 1px solid rgba(177, 138, 56, 0.3);
+}
+
+/* Progressive Reveal Drawer */
+.ui-reveal-wrap {
+  margin-top: var(--space-sm);
+}
+
+.ui-reveal-btn {
+  background: transparent;
+  border: none;
+  padding: 4px 0;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--ospira-accent-gold);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: opacity var(--transition-fast);
+}
+
+.ui-reveal-btn:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+.ui-reveal-content {
+  margin-top: 6px;
+  padding: 10px 12px;
+  background: var(--ospira-bg-recessed);
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--ospira-border-subtle);
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--ospira-text-secondary);
+  display: none;
+}
+
+.ui-reveal-content.open {
+  display: block;
+  animation: fadeIn 200ms ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Section 02 Raw Log Stream vs Distilled Signal */
+.raw-log-stream {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-family: monospace;
+  font-size: 11px;
+  margin: var(--space-sm) 0;
+}
+
+.raw-log-stream .raw-log-entry {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 4px;
+  border-left: 2px solid var(--ospira-border-strong);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+[data-theme="light"] .raw-log-stream .raw-log-entry {
+  background: rgba(11, 16, 32, 0.04);
+  border-left: 2px solid var(--ospira-dark-text-muted);
+}
+
+.raw-log-time {
+  color: var(--ospira-text-muted);
+  font-size: 10px;
+}
+
+.raw-log-src {
+  font-weight: 600;
+  color: var(--ospira-text-primary);
+}
+
+.raw-log-msg {
+  color: var(--ospira-text-secondary);
+}
+
+[data-theme="light"] .raw-log-msg {
+  color: var(--ospira-dark-text-secondary);
+}
+
+/* WhatsApp Micro-Chat Preview for Banquets */
+.whatsapp-chat-box {
+  background: var(--ospira-navy);
+  border: 1px solid rgba(177, 138, 56, 0.25);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  margin-top: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.whatsapp-chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  padding-bottom: 8px;
+  font-size: 11px;
+  color: var(--ospira-light-text-muted);
+}
+
+.chat-bubble {
+  max-width: 85%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.chat-bubble.inbound {
+  align-self: flex-start;
+  background: var(--ospira-navy-elevated);
+  color: var(--ospira-light-text-primary);
+  border-bottom-left-radius: 2px;
+}
+
+.chat-bubble.ai-outbound {
+  align-self: flex-end;
+  background: rgba(177, 138, 56, 0.15);
+  border: 1px solid rgba(177, 138, 56, 0.3);
+  color: var(--ospira-light-text-primary);
+  border-bottom-right-radius: 2px;
+}
+
+.chat-bubble-time {
+  font-size: 10px;
+  color: var(--ospira-light-text-muted);
+  text-align: right;
+  margin-top: 2px;
+}

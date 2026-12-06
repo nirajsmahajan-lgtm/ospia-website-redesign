@@ -1,0 +1,132 @@
+/* ==========================================================================
+   OSPIRA THEME SYSTEM: HOSPITALITY DAY & NIGHT
+   ========================================================================== */
+
+:root {
+  /* Canonical Brand Palette Tokens */
+  --ospira-navy: #0B1020;
+  --ospira-navy-elevated: #12182B;
+  --ospira-navy-recessed: #0D111F;
+
+  --ospira-gold: #B18A38;
+  --ospira-gold-hover: #C49B44;
+  --ospira-gold-accessible: #9E792D;
+  --ospira-gold-rgb: 177, 138, 56;
+
+  --ospira-ivory: #F7F5F0;
+  --ospira-linen: #EFECE4;
+  --ospira-cream-surface: #FAF8F4;
+  --ospira-cream-recessed: #F2EFE8;
+
+  --ospira-light-text-primary: #F7F5F0;
+  --ospira-light-text-secondary: #C2C8D4;
+  --ospira-light-text-muted: #8892A4;
+
+  --ospira-dark-text-primary: #0B1020;
+  --ospira-dark-text-secondary: #535D6E;
+  --ospira-dark-text-muted: #667085;
+
+  /* Semantic Status Indicator Tokens */
+  --ospira-signal-drift: #B8484A;
+  --ospira-signal-drift-bright: #E26868;
+  --ospira-signal-drift-soft: rgba(184, 72, 74, 0.15);
+  --ospira-signal-watch: #D49B35;
+  --ospira-signal-watch-soft: rgba(212, 155, 53, 0.15);
+  --ospira-signal-ok: #2D8A52;
+  --ospira-signal-ok-bright: #4CAF50;
+  --ospira-signal-ok-soft: rgba(45, 138, 82, 0.12);
+}
+
+:root,
+[data-theme="dark"] {
+  --ospira-bg-primary: var(--ospira-navy);
+  --ospira-bg-surface: var(--ospira-navy-elevated);
+  --ospira-bg-recessed: var(--ospira-navy-recessed);
+  --ospira-bg-card: var(--ospira-navy-elevated);
+  --ospira-bg-section-alt: var(--ospira-navy-recessed);
+  --ospira-bg-nav: var(--ospira-navy);
+  --ospira-bg-dropdown: var(--ospira-navy-elevated);
+  --ospira-bg-input: var(--ospira-navy);
+
+  --ospira-text-primary: var(--ospira-light-text-primary);
+  --ospira-text-secondary: var(--ospira-light-text-secondary);
+  --ospira-text-muted: var(--ospira-light-text-muted);
+
+  --ospira-border-subtle: rgba(177, 138, 56, 0.20);
+  --ospira-border-strong: rgba(177, 138, 56, 0.38);
+  --ospira-border-focus: rgba(177, 138, 56, 0.85);
+
+  --ospira-accent-gold: var(--ospira-gold);
+  --ospira-accent-gold-hover: var(--ospira-gold-hover);
+  --ospira-accent-gold-accessible: var(--ospira-gold-accessible);
+  --ospira-accent-gold-soft: rgba(177, 138, 56, 0.14);
+  --ospira-accent-gold-text: var(--ospira-navy);
+
+  --ospira-signal-drift: #B8484A;
+  --ospira-signal-drift-soft: rgba(184, 72, 74, 0.15);
+  --ospira-signal-watch: #D49B35;
+  --ospira-signal-watch-soft: rgba(212, 155, 53, 0.15);
+  --ospira-signal-ok: #2D8A52;
+  --ospira-signal-ok-soft: rgba(45, 138, 82, 0.12);
+
+  --ospira-radar-color: rgba(177, 138, 56, 0.26);
+  --ospira-scrim-image: linear-gradient(180deg, rgba(11, 16, 32, 0.4) 0%, rgba(11, 16, 32, 0.92) 100%);
+  --ospira-code-bg: var(--ospira-navy-recessed);
+
+  --dimmer-track: var(--ospira-navy-elevated);
+  --dimmer-dial: var(--ospira-ivory);
+  --dimmer-border: rgba(177, 138, 56, 0.25);
+  --dimmer-icon-active: var(--ospira-gold);
+  --dimmer-icon-idle: var(--ospira-light-text-muted);
+}
+
+[data-theme="light"] {
+  --ospira-bg-primary: var(--ospira-ivory);
+  --ospira-bg-surface: var(--ospira-cream-surface);
+  --ospira-bg-recessed: var(--ospira-cream-recessed);
+  --ospira-bg-card: #FFFFFF;
+  --ospira-bg-section-alt: var(--ospira-cream-recessed);
+  --ospira-bg-nav: var(--ospira-navy);
+  --ospira-bg-dropdown: var(--ospira-cream-surface);
+  --ospira-bg-input: #FFFFFF;
+
+  --ospira-text-primary: var(--ospira-dark-text-primary);
+  --ospira-text-secondary: var(--ospira-dark-text-secondary);
+  --ospira-text-muted: var(--ospira-dark-text-muted);
+
+  --ospira-border-subtle: rgba(11, 16, 32, 0.08);
+  --ospira-border-strong: rgba(11, 16, 32, 0.18);
+  --ospira-border-focus: rgba(177, 138, 56, 0.90);
+
+  --ospira-accent-gold: var(--ospira-gold);
+  --ospira-accent-gold-hover: var(--ospira-gold-hover);
+  --ospira-accent-gold-accessible: var(--ospira-gold-accessible);
+  --ospira-accent-gold-soft: rgba(177, 138, 56, 0.12);
+  --ospira-accent-gold-text: var(--ospira-navy);
+
+  --ospira-signal-drift: #B8484A;
+  --ospira-signal-drift-soft: rgba(184, 72, 74, 0.08);
+  --ospira-signal-watch: #B87C1E;
+  --ospira-signal-watch-soft: rgba(184, 124, 30, 0.08);
+  --ospira-signal-ok: #2D8A52;
+  --ospira-signal-ok-soft: rgba(45, 138, 82, 0.08);
+
+  --ospira-radar-color: rgba(177, 138, 56, 0.18);
+  --ospira-scrim-image: linear-gradient(180deg, rgba(247, 245, 240, 0.2) 0%, rgba(247, 245, 240, 0.95) 100%);
+  --ospira-code-bg: var(--ospira-cream-recessed);
+
+  --dimmer-track: var(--ospira-cream-recessed);
+  --dimmer-dial: var(--ospira-gold);
+  --dimmer-border: rgba(11, 16, 32, 0.14);
+  --dimmer-icon-active: var(--ospira-gold);
+  --dimmer-icon-idle: var(--ospira-dark-text-muted);
+}
+
+/* Global Ambient Transition */
+body {
+  background-color: var(--ospira-bg-primary);
+  color: var(--ospira-text-primary);
+  transition: background-color var(--transition-theme),
+              color var(--transition-theme),
+              border-color var(--transition-theme);
+}

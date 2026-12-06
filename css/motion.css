@@ -1,0 +1,433 @@
+/* ==========================================================================
+   OSPIRA RESTRAINED MOTION SYSTEM
+   Keywords: Calm, Precise, Editorial, Smooth, Understated
+   Communicates: Hierarchy, Interaction, and State
+   Strictly zero dashes.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   01. GLOBAL INTERACTION TIMING & PHYSICS
+   -------------------------------------------------------------------------- */
+:root {
+  --motion-ease-precise: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --motion-duration-micro: 160ms;
+  --motion-duration-short: 240ms;
+  --motion-duration-medium: 360ms;
+  --motion-duration-reveal: 480ms;
+}
+
+/* --------------------------------------------------------------------------
+   02. SCROLL REVEALS (CALM & EDITORIAL)
+   -------------------------------------------------------------------------- */
+/* Elements start hidden only when JavaScript motion is supported */
+html.js-motion [data-reveal] {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity var(--motion-duration-reveal) var(--motion-ease-precise),
+              transform var(--motion-duration-reveal) var(--motion-ease-precise);
+  will-change: opacity, transform;
+}
+
+html.js-motion [data-reveal].is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Optional Stagger for Card Grids */
+html.js-motion [data-reveal-stagger] > *:nth-child(1) { transition-delay: 40ms; }
+html.js-motion [data-reveal-stagger] > *:nth-child(2) { transition-delay: 90ms; }
+html.js-motion [data-reveal-stagger] > *:nth-child(3) { transition-delay: 140ms; }
+html.js-motion [data-reveal-stagger] > *:nth-child(4) { transition-delay: 190ms; }
+
+/* --------------------------------------------------------------------------
+   03. CTA BUTTON & LINK INTERACTIONS
+   -------------------------------------------------------------------------- */
+.btn {
+  position: relative;
+  transition: transform var(--motion-duration-micro) var(--motion-ease-precise),
+              background-color var(--motion-duration-micro) ease,
+              border-color var(--motion-duration-micro) ease,
+              box-shadow var(--motion-duration-micro) var(--motion-ease-precise);
+  will-change: transform, box-shadow;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(177, 138, 56, 0.32);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 4px rgba(177, 138, 56, 0.2);
+}
+
+.btn-secondary:hover {
+  transform: translateY(-1px);
+  border-color: var(--ospira-accent-gold);
+  background-color: var(--ospira-bg-recessed);
+}
+
+.btn-secondary:active {
+  transform: translateY(0);
+}
+
+/* Button Directional Arrow Nudge */
+.btn-arrow,
+.btn span.arrow,
+.btn svg.btn-icon {
+  display: inline-block;
+  transition: transform var(--motion-duration-micro) var(--motion-ease-precise);
+}
+
+.btn:hover .btn-arrow,
+.btn:hover span.arrow,
+.btn:hover svg.btn-icon {
+  transform: translateX(3px);
+}
+
+/* --------------------------------------------------------------------------
+   04. NAVIGATION & HEADER MOTION
+   -------------------------------------------------------------------------- */
+.site-header {
+  transition: height var(--motion-duration-short) var(--motion-ease-precise),
+              background-color var(--transition-theme),
+              border-color var(--transition-theme),
+              box-shadow var(--motion-duration-short) ease,
+              backdrop-filter var(--motion-duration-short) ease;
+}
+
+.brand-mark-svg {
+  transition: width var(--motion-duration-short) var(--motion-ease-precise),
+              height var(--motion-duration-short) var(--motion-ease-precise);
+}
+
+.brand-wordmark {
+  transition: font-size var(--motion-duration-short) var(--motion-ease-precise),
+              color var(--transition-theme);
+}
+
+.nav-link {
+  transition: color var(--motion-duration-micro) ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--ospira-accent-gold);
+  transition: width var(--motion-duration-short) var(--motion-ease-precise);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Mobile Drawer Slide */
+.mobile-drawer {
+  transition: transform var(--motion-duration-short) var(--motion-ease-precise),
+              opacity var(--motion-duration-short) ease,
+              top var(--motion-duration-short) ease,
+              height var(--motion-duration-short) ease;
+}
+
+/* --------------------------------------------------------------------------
+   05. AMBIENT LIGHT / DARK DIMMER
+   -------------------------------------------------------------------------- */
+.ambient-dimmer {
+  transition: border-color var(--motion-duration-micro) ease,
+              background-color var(--motion-duration-micro) ease;
+}
+
+.dimmer-track {
+  transition: background-color var(--motion-duration-short) var(--motion-ease-standard),
+              border-color var(--motion-duration-short) ease;
+}
+
+.dimmer-dial {
+  transition: transform var(--motion-duration-short) var(--motion-ease-precise),
+              background-color var(--motion-duration-short) ease;
+}
+
+.dimmer-icon {
+  transition: opacity var(--motion-duration-short) ease,
+              stroke var(--transition-theme);
+}
+
+[data-theme="dark"] .dimmer-icon:first-child {
+  opacity: 0.45;
+}
+
+[data-theme="dark"] .dimmer-icon:last-child {
+  opacity: 1;
+}
+
+[data-theme="light"] .dimmer-icon:first-child {
+  opacity: 1;
+}
+
+[data-theme="light"] .dimmer-icon:last-child {
+  opacity: 0.45;
+}
+
+/* --------------------------------------------------------------------------
+   06. HERO PRODUCT CONSOLE DUAL MODE DISSOLVE
+   -------------------------------------------------------------------------- */
+.hero-tab-pill {
+  transition: background-color var(--motion-duration-micro) ease,
+              border-color var(--motion-duration-micro) ease,
+              color var(--motion-duration-micro) ease;
+}
+
+.hero-brief-view,
+.hero-video-view {
+  animation: consoleDissolveIn var(--motion-duration-short) var(--motion-ease-precise) forwards;
+}
+
+@keyframes consoleDissolveIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-signal-row {
+  transition: background-color var(--motion-duration-micro) ease,
+              border-left-color var(--motion-duration-micro) ease,
+              transform var(--motion-duration-micro) var(--motion-ease-precise);
+}
+
+.hero-signal-row:hover {
+  transform: translateX(2px);
+}
+
+/* --------------------------------------------------------------------------
+   07. INSIGHT STATES & PROGRESS METERS
+   -------------------------------------------------------------------------- */
+.focused-ui-card {
+  transition: transform var(--motion-duration-micro) var(--motion-ease-precise),
+              border-color var(--motion-duration-micro) ease,
+              box-shadow var(--motion-duration-micro) var(--motion-ease-precise);
+}
+
+.focused-ui-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.1);
+}
+
+/* Progress Meter Width Expansion on Scroll */
+.ui-meter-fill {
+  transition: width 750ms var(--motion-ease-precise);
+  will-change: width;
+}
+
+.split-direct,
+.split-ota {
+  transition: width 750ms var(--motion-ease-precise);
+  will-change: width;
+}
+
+/* Progressive Reveal Drawer Animation */
+.ui-reveal-btn {
+  transition: opacity var(--motion-duration-micro) ease,
+              color var(--motion-duration-micro) ease;
+}
+
+.ui-reveal-content {
+  overflow: hidden;
+  transition: max-height var(--motion-duration-short) var(--motion-ease-precise),
+              opacity var(--motion-duration-short) ease,
+              padding var(--motion-duration-short) ease;
+}
+
+.ui-reveal-content.open {
+  animation: revealSlideDown var(--motion-duration-short) var(--motion-ease-precise) forwards;
+}
+
+@keyframes revealSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   08. BANQUET JOURNEY & WHATSAPP CHAT MOTION
+   -------------------------------------------------------------------------- */
+.journey-step-container {
+  transition: border-color var(--motion-duration-short) ease,
+              box-shadow var(--motion-duration-short) ease;
+}
+
+.journey-step-container:hover {
+  border-color: var(--ospira-border-strong);
+}
+
+.chat-bubble {
+  transition: transform var(--motion-duration-micro) ease;
+}
+
+.chat-bubble.inbound {
+  animation: chatBubblePop 320ms var(--motion-ease-precise) forwards;
+}
+
+.chat-bubble.ai-outbound {
+  animation: chatBubblePop 320ms var(--motion-ease-precise) 150ms forwards;
+  opacity: 0;
+}
+
+@keyframes chatBubblePop {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   09. ROLE SWITCHER & SERVICE LEVEL MOTION
+   -------------------------------------------------------------------------- */
+.role-tab-btn {
+  transition: background-color var(--motion-duration-micro) ease,
+              border-color var(--motion-duration-micro) ease,
+              color var(--motion-duration-micro) ease,
+              box-shadow var(--motion-duration-micro) ease;
+}
+
+.role-workbench-card {
+  transition: border-color var(--motion-duration-short) ease;
+}
+
+.role-narrative-col,
+.role-ui-artifact {
+  animation: roleCrossFade var(--motion-duration-short) var(--motion-ease-precise);
+}
+
+@keyframes roleCrossFade {
+  from {
+    opacity: 0.2;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.spectrum-step-btn {
+  transition: background-color var(--motion-duration-micro) ease,
+              border-color var(--motion-duration-micro) ease,
+              color var(--motion-duration-micro) ease;
+}
+
+.spectrum-card {
+  transition: border-color var(--motion-duration-short) ease,
+              box-shadow var(--motion-duration-short) ease,
+              transform var(--motion-duration-short) var(--motion-ease-precise);
+}
+
+.spectrum-card:hover {
+  transform: translateY(-2px);
+}
+
+/* --------------------------------------------------------------------------
+   10. SYSTEM CONNECTORS & INSTRUMENT BREATHING PULSE
+   -------------------------------------------------------------------------- */
+.pulse-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.pulse-gold {
+  background-color: var(--ospira-accent-gold);
+  box-shadow: 0 0 0 0 rgba(177, 138, 56, 0.4);
+  animation: calmInstrumentPulse 3.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.pulse-red {
+  background-color: var(--ospira-signal-drift);
+  box-shadow: 0 0 0 0 rgba(184, 72, 74, 0.4);
+  animation: calmDriftPulse 2.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes calmInstrumentPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(177, 138, 56, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(177, 138, 56, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(177, 138, 56, 0);
+  }
+}
+
+@keyframes calmDriftPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(184, 72, 74, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(184, 72, 74, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(184, 72, 74, 0);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   11. PREFERS REDUCED MOTION (ABSOLUTE RESPECT & COMPLIANCE)
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  html.js-motion [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .pulse-dot {
+    animation: none !important;
+  }
+
+  .btn:hover,
+  .focused-ui-card:hover,
+  .spectrum-card:hover,
+  .hero-signal-row:hover {
+    transform: none !important;
+  }
+
+  .hero-brief-view,
+  .hero-video-view,
+  .chat-bubble.inbound,
+  .chat-bubble.ai-outbound,
+  .role-narrative-col,
+  .role-ui-artifact {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

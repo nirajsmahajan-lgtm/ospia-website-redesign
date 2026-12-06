@@ -1,0 +1,608 @@
+/* ==========================================================================
+   OSPIRA CONTACT US PAGE STYLES
+   Minimal, warm, premium hospitality contact experience
+   Design: Deep Navy (#0B1020) hero with subtle gold grid texture,
+   white headline, Ospira Gold (#B18A38) accents, and
+   elevated Deep Navy (#12182B) enquiry form card.
+   Cross-browser tested: Chrome, Edge, Firefox, Safari.
+   ========================================================================== */
+
+/* ── 1. HERO / INTRO SECTION ──────────────────────────────────────────────── */
+.contact-hero-section {
+  padding: clamp(60px, 8vh, 100px) 0 clamp(70px, 9vh, 110px);
+  background-color: #0B1020;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(177, 138, 56, 0.20);
+}
+
+/* Subtle, restrained gold grid texture for dark navy background - zero grey overlay */
+.contact-hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(177, 138, 56, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(177, 138, 56, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.contact-hero-inner {
+  position: relative;
+  z-index: 2;
+}
+
+.contact-split-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: clamp(40px, 5.5vw, 84px);
+  align-items: start;
+}
+
+/* ── LEFT COLUMN: EDITORIAL INTRO ────────────────────────────────────────── */
+.contact-intro-col {
+  padding-top: clamp(8px, 1.5vw, 24px);
+}
+
+.contact-eyebrow {
+  font-family: var(--font-display, "Manrope", sans-serif);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--ospira-accent-gold, #B18A38);
+  margin-bottom: 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 28px;
+  height: 1px;
+  background: var(--ospira-accent-gold, #B18A38);
+}
+
+.contact-headline {
+  font-family: var(--font-display, "Manrope", sans-serif);
+  font-size: clamp(2.35rem, 4.2vw, 3.65rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  color: var(--ospira-light-text-primary);
+  margin-bottom: 18px;
+}
+
+.contact-editorial-line {
+  font-family: var(--font-serif, "Fraunces", Georgia, serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.3rem, 2vw, 1.75rem);
+  color: var(--ospira-accent-gold, #B18A38);
+  line-height: 1.35;
+  margin-bottom: 24px;
+}
+
+.contact-supporting-copy {
+  font-family: var(--font-sans, "Hanken Grotesk", sans-serif);
+  font-size: clamp(1.025rem, 1.15vw, 1.125rem);
+  font-weight: 400;
+  color: #C2C8D4;
+  line-height: 1.7;
+  max-width: 50ch;
+  margin-bottom: 36px;
+}
+
+/* Reassurance points with crisp, readable contrast */
+.contact-commitments {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(177, 138, 56, 0.22);
+  max-width: 46ch;
+}
+
+.contact-commitment-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-sans, "Hanken Grotesk", sans-serif);
+  font-size: var(--text-sm, 14px);
+  font-weight: 500;
+  color: #F7F5F0;
+  line-height: 1.5;
+}
+
+.contact-commitment-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ospira-accent-gold, #B18A38);
+  flex-shrink: 0;
+  box-shadow: 0 0 8px rgba(177, 138, 56, 0.45);
+}
+
+/* ── RIGHT COLUMN: CONTACT FORM CARD (Deep Navy) ─────────────────────────── */
+.contact-card-wrap {
+  position: relative;
+}
+
+.contact-card {
+  background-color: #12182B;
+  border: 1px solid rgba(177, 138, 56, 0.28);
+  border-radius: 14px;
+  padding: clamp(28px, 4vw, 40px);
+  box-shadow:
+    0 24px 60px -12px rgba(0, 0, 0, 0.65),
+    0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+  position: relative;
+  color: #F7F5F0;
+  transition: border-color var(--transition-normal, 240ms ease);
+}
+
+.contact-card-header {
+  margin-bottom: 26px;
+}
+
+.contact-card-title {
+  font-family: var(--font-display, "Manrope", sans-serif);
+  font-size: clamp(1.4rem, 2vw, 1.7rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #F7F5F0;
+  margin-bottom: 6px;
+}
+
+.contact-card-subtitle {
+  font-family: var(--font-sans, "Hanken Grotesk", sans-serif);
+  font-size: var(--text-xs, 12px);
+  color: var(--ospira-light-text-muted);
+  line-height: 1.5;
+}
+
+/* Form Fields */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.contact-label {
+  font-family: var(--font-sans, "Hanken Grotesk", sans-serif);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #C2C8D4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.contact-label .req {
+  color: var(--ospira-accent-gold, #B18A38);
+  margin-left: 2px;
+}
+
+.contact-label .opt {
+  color: var(--ospira-light-text-muted);
+  font-weight: 400;
+  text-transform: none;
+  font-size: 11px;
+  letter-spacing: 0;
+}
+
+.contact-input,
+.contact-select,
+.contact-textarea {
+  width: 100%;
+  padding: 12px 15px;
+  background-color: var(--ospira-navy);
+  border: 1px solid rgba(177, 138, 56, 0.22);
+  border-radius: var(--radius-sm, 6px);
+  color: #F7F5F0;
+  font-family: var(--font-sans, "Hanken Grotesk", sans-serif);
+  font-size: 14px;
+  transition: all var(--transition-fast, 180ms ease);
+  appearance: none;
+  -webkit-appearance: none;
+  box-sizing: border-box;
+}
+
+.contact-input::placeholder,
+.contact-textarea::placeholder {
+  color: var(--ospira-light-text-muted);
+}
+
+.contact-input:focus,
+.contact-select:focus,
+.contact-textarea:focus {
+  outline: 0;
+  border-color: var(--ospira-accent-gold, #B18A38);
+  box-shadow: 0 0 0 3px rgba(177, 138, 56, 0.25);
+  background-color: #12182B;
+}
+
+/* Custom styled select with chevron */
+.contact-select-wrap {
+  position: relative;
+}
+
+.contact-select-wrap select {
+  padding-right: 36px;
+  cursor: pointer;
+}
+
+.contact-select-wrap select option {
+  background-color: #0B1020;
+  color: #F7F5F0;
+  padding: 8px 12px;
+}
+
+.contact-select-arrow {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--ospira-accent-gold, #B18A38);
+  width: 14px;
+  height: 14px;
+}
+
+.contact-textarea {
+  resize: vertical;
+  min-height: 84px;
+  line-height: 1.5;
+}
+
+/* Validation error state */
+.contact-field-group.has-error .contact-input,
+.contact-field-group.has-error .contact-select,
+.contact-field-group.has-error .contact-textarea {
+  border-color: var(--ospira-signal-drift);
+  box-shadow: 0 0 0 2px rgba(184, 72, 74, 0.25);
+}
+
+.contact-error-msg {
+  font-size: 11px;
+  color: var(--ospira-signal-drift-bright);
+  display: none;
+  margin-top: 2px;
+}
+
+.contact-field-group.has-error .contact-error-msg {
+  display: block;
+}
+
+/* Primary Submit Button */
+.contact-submit-btn {
+  width: 100%;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin-top: 6px;
+  cursor: pointer;
+  position: relative;
+}
+
+.contact-submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Success Confirmation Panel */
+.contact-success-panel {
+  display: none;
+  text-align: center;
+  padding: 32px 16px;
+}
+
+.contact-success-panel.active {
+  display: block;
+  animation: fadeInPanel 0.35s ease-out forwards;
+}
+
+@keyframes fadeInPanel {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.contact-success-icon {
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: rgba(177, 138, 56, 0.15);
+  border: 1px solid var(--ospira-accent-gold, #B18A38);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ospira-accent-gold, #B18A38);
+}
+
+.contact-success-icon svg {
+  width: 26px;
+  height: 26px;
+  stroke: var(--ospira-accent-gold, #B18A38);
+}
+
+.contact-success-title {
+  font-family: var(--font-display, "Manrope", sans-serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #F7F5F0;
+  margin-bottom: 12px;
+}
+
+.contact-success-body {
+  font-family: var(--font-sans, "Hanken Grotesk", sans-serif);
+  font-size: var(--text-sm, 14px);
+  color: #C2C8D4;
+  line-height: 1.65;
+  max-width: 44ch;
+  margin: 0 auto 24px;
+}
+
+.contact-reset-btn {
+  background: transparent;
+  border: 1px solid rgba(177, 138, 56, 0.3);
+  color: var(--ospira-accent-gold, #B18A38);
+  padding: 8px 18px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: var(--radius-sm, 6px);
+  cursor: pointer;
+  transition: all var(--transition-fast, 180ms ease);
+}
+
+.contact-reset-btn:hover {
+  background: rgba(177, 138, 56, 0.1);
+  border-color: var(--ospira-accent-gold, #B18A38);
+}
+
+/* ── 2. DIRECT CONTACT AREA (Deep Navy) ───────────────────────────────────── */
+.contact-direct-card {
+  margin-top: 18px;
+  padding: 16px 20px;
+  background-color: #12182B;
+  border: 1px solid rgba(177, 138, 56, 0.22);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.contact-direct-text {
+  font-family: var(--font-sans, "Hanken Grotesk", sans-serif);
+  font-size: 13px;
+  color: var(--ospira-light-text-secondary);
+}
+
+.contact-direct-link {
+  font-family: var(--font-sans, "Hanken Grotesk", sans-serif);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ospira-accent-gold, #B18A38);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all var(--transition-fast, 180ms ease);
+  white-space: nowrap;
+}
+
+.contact-direct-link:hover {
+  color: var(--ospira-accent-gold-hover, #C49B44);
+  transform: translateX(2px);
+}
+
+.contact-direct-channels {
+  width: 100%;
+  padding-top: 10px;
+  margin-top: 6px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--ospira-light-text-muted);
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.contact-direct-channels a {
+  color: var(--ospira-light-text-secondary);
+  text-decoration: none;
+  transition: color var(--transition-fast, 180ms ease);
+}
+
+.contact-direct-channels a:hover {
+  color: var(--ospira-accent-gold, #B18A38);
+}
+
+/* ── 3. SMALL TRUST SECTION (Warm Surface) ────────────────────────────────── */
+.contact-trust-section {
+  padding: clamp(60px, 8vh, 90px) 0;
+  background-color: #FAF8F4;
+  border-top: 1px solid rgba(11, 16, 32, 0.08);
+  position: relative;
+}
+
+.contact-trust-inner {
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-trust-title {
+  font-family: var(--font-display, "Manrope", sans-serif);
+  font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: #0B1020;
+  margin-bottom: 12px;
+}
+
+.contact-trust-copy {
+  font-family: var(--font-sans, "Hanken Grotesk", sans-serif);
+  font-size: clamp(0.95rem, 1.1vw, 1.05rem);
+  color: var(--ospira-dark-text-secondary);
+  line-height: 1.65;
+  max-width: 58ch;
+  margin: 0 auto clamp(36px, 5vh, 48px);
+}
+
+/* Trust Visual Flow */
+.trust-flow-container {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  align-items: center;
+  gap: clamp(12px, 2vw, 24px);
+  background-color: #FFFFFF;
+  border: 1px solid rgba(11, 16, 32, 0.08);
+  border-radius: 12px;
+  padding: clamp(24px, 3.5vw, 36px) clamp(20px, 3vw, 32px);
+  box-shadow: 0 4px 20px rgba(11, 16, 32, 0.04);
+}
+
+.trust-node {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background-color: #FAF8F4;
+}
+
+.trust-node-highlight {
+  border: 1px solid rgba(177, 138, 56, 0.35);
+  background-color: rgba(177, 138, 56, 0.08);
+}
+
+.trust-node-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2px;
+}
+
+.trust-node-step {
+  font-family: var(--font-display, "Manrope", sans-serif);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #667085;
+}
+
+.trust-node-status {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 3px;
+  background-color: rgba(102, 112, 133, 0.12);
+  color: #667085;
+}
+
+.trust-node-status.gold {
+  background-color: rgba(177, 138, 56, 0.15);
+  color: var(--ospira-gold-accessible);
+}
+
+.trust-node-title {
+  font-family: var(--font-display, "Manrope", sans-serif);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #0B1020;
+}
+
+.trust-node-desc {
+  font-family: var(--font-sans, "Hanken Grotesk", sans-serif);
+  font-size: 12px;
+  color: var(--ospira-dark-text-secondary);
+  line-height: 1.45;
+}
+
+.trust-flow-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ospira-accent-gold, #B18A38);
+  flex-shrink: 0;
+}
+
+.trust-flow-arrow svg {
+  width: 32px;
+  height: 14px;
+}
+
+/* ── 4. RESPONSIVE BEHAVIOR ──────────────────────────────────────────────── */
+@media (max-width: 960px) {
+  .contact-split-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .contact-intro-col {
+    padding-top: 0;
+  }
+
+  .contact-supporting-copy {
+    max-width: 100%;
+  }
+
+  .trust-flow-container {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .trust-flow-arrow {
+    transform: rotate(90deg);
+    padding: 6px 0;
+  }
+}
+
+@media (max-width: 580px) {
+  .contact-field-row {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .contact-card {
+    padding: 24px 18px;
+  }
+
+  .contact-direct-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .contact-direct-channels {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

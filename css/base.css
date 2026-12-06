@@ -1,0 +1,404 @@
+/* ==========================================================================
+   OSPIRA BASE STYLES & RESET
+   ========================================================================== */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--ospira-text-primary);
+  background-color: var(--ospira-bg-primary);
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  min-height: 100vh;
+  text-rendering: optimizeLegibility;
+}
+
+img, video, canvas, audio, iframe, embed, object {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+svg {
+  display: inline-block;
+  vertical-align: middle;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+  color: inherit;
+}
+
+button::-moz-focus-inner {
+  border: 0;
+  padding: 0;
+}
+
+/* Layout Containers */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--space-md);
+  padding-right: var(--space-md);
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: var(--space-xl);
+    padding-right: var(--space-xl);
+  }
+}
+
+.container-narrow {
+  max-width: var(--container-narrow);
+}
+
+.container-editorial {
+  max-width: var(--container-editorial);
+}
+
+/* Section Vertical Rhythms */
+.section {
+  position: relative;
+  padding-top: 80px;
+  padding-bottom: 80px;
+  overflow: hidden;
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding-top: clamp(52px, 6.5vh, 76px);
+    padding-bottom: clamp(52px, 6.5vh, 76px);
+  }
+}
+
+.section-compact {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+@media (min-width: 1024px) {
+  .section-compact {
+    padding-top: clamp(40px, 4.5vh, 56px);
+    padding-bottom: clamp(40px, 4.5vh, 56px);
+  }
+}
+
+/* ==========================================================================
+   INTENTIONAL MIXED-GROUND SYSTEM: EDITORIAL SECTION PACING
+   Light sections: clarity, explanation, reading (#F7F5F0 / #EFECE4)
+   Dark sections: emphasis, insight, contrast, premium moments (#0B1020)
+   ========================================================================== */
+
+.ground-dark {
+  --ospira-bg-primary: var(--ospira-navy);
+  --ospira-bg-surface: var(--ospira-navy-elevated);
+  --ospira-bg-recessed: var(--ospira-navy-recessed);
+  --ospira-bg-card: var(--ospira-navy-elevated);
+  --ospira-bg-section-alt: var(--ospira-navy-recessed);
+  --ospira-bg-input: var(--ospira-navy);
+  --ospira-text-primary: var(--ospira-light-text-primary);
+  --ospira-text-secondary: var(--ospira-light-text-secondary);
+  --ospira-text-muted: var(--ospira-light-text-muted);
+  --ospira-accent-gold-hover: var(--ospira-gold-hover);
+  --ospira-border-subtle: rgba(177, 138, 56, 0.20);
+  --ospira-border-strong: rgba(177, 138, 56, 0.38);
+  background-color: var(--ospira-navy) !important;
+  color: var(--ospira-light-text-primary) !important;
+}
+
+.ground-light {
+  --ospira-bg-primary: var(--ospira-ivory);
+  --ospira-bg-surface: #FFFFFF;
+  --ospira-bg-recessed: var(--ospira-cream-recessed);
+  --ospira-bg-card: #FFFFFF;
+  --ospira-bg-section-alt: var(--ospira-cream-recessed);
+  --ospira-bg-input: #FFFFFF;
+  --ospira-text-primary: var(--ospira-dark-text-primary);
+  --ospira-text-secondary: var(--ospira-dark-text-secondary);
+  --ospira-text-muted: var(--ospira-dark-text-muted);
+  --ospira-border-subtle: rgba(11, 16, 32, 0.08);
+  --ospira-border-strong: rgba(11, 16, 32, 0.18);
+  background-color: var(--ospira-ivory) !important;
+  color: var(--ospira-dark-text-primary) !important;
+}
+
+/* Warm Linen Tonal Variation for consecutive light pacing (e.g. Roles, Banquets) */
+.ground-linen {
+  --ospira-bg-primary: var(--ospira-linen);
+  --ospira-bg-surface: var(--ospira-cream-surface);
+  --ospira-bg-recessed: var(--ospira-cream-recessed);
+  --ospira-bg-card: var(--ospira-cream-surface);
+  --ospira-bg-section-alt: var(--ospira-cream-recessed);
+  --ospira-border-subtle: rgba(11, 16, 32, 0.09);
+  --ospira-border-strong: rgba(11, 16, 32, 0.20);
+  background-color: var(--ospira-linen) !important;
+}
+
+/* Ground-specific typography rules */
+.ground-dark h1,
+.ground-dark h2,
+.ground-dark h3,
+.ground-dark h4,
+.ground-dark .section-title,
+.ground-dark .subsection-title {
+  color: var(--ospira-light-text-primary);
+}
+
+.ground-dark p,
+.ground-dark .lede {
+  color: var(--ospira-light-text-secondary);
+}
+
+.ground-dark .hairline-rule {
+  background-color: rgba(177, 138, 56, 0.20);
+}
+
+.ground-light h1,
+.ground-light h2,
+.ground-light h3,
+.ground-light h4,
+.ground-light .section-title,
+.ground-light .subsection-title {
+  color: var(--ospira-dark-text-primary);
+}
+
+.ground-light p,
+.ground-light .lede {
+  color: var(--ospira-dark-text-secondary);
+}
+
+.ground-light .hairline-rule {
+  background-color: rgba(11, 16, 32, 0.08);
+}
+
+/* Shared Ospira Gold Accent (Accessible #9E792D on light/linen grounds, #B18A38 on dark grounds) */
+.ground-dark em,
+.ground-dark .serif-italic,
+.ground-dark .eyebrow {
+  color: var(--ospira-gold);
+}
+
+.ground-light em,
+.ground-light .serif-italic,
+.ground-light .eyebrow,
+.ground-linen em,
+.ground-linen .serif-italic,
+.ground-linen .eyebrow {
+  color: var(--ospira-gold-accessible);
+}
+
+.eyebrow {
+  color: var(--ospira-accent-gold);
+}
+
+/* Subtle boundary transitions */
+.ground-dark + .ground-light,
+.ground-light + .ground-dark,
+.ground-dark + .ground-dark {
+  border-top: 1px solid rgba(177, 138, 56, 0.18);
+}
+
+.ground-light + .ground-linen,
+.ground-linen + .ground-dark {
+  border-top: 1px solid rgba(177, 138, 56, 0.16);
+}
+
+/* Typography Elements — Refined 6-Level Hierarchy */
+h1, h2, h3, h4, .headline {
+  font-family: var(--font-display);
+  letter-spacing: var(--tracking-tight);
+  text-wrap: balance;
+  color: var(--ospira-text-primary);
+}
+
+/* LEVEL 1 — Hero headline:
+   Manrope 700, generous line-height, dominates viewport (64–80px desktop scale) */
+h1, .hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.75rem, 5.2vw + 0.5rem, 4.5rem);
+  font-weight: 700;
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tighter);
+  margin-bottom: var(--space-md);
+}
+
+/* LEVEL 2 — Hero secondary statement:
+   Fraunces 400 italic gold, clearly smaller supporting thought (30–36px desktop scale) */
+.hero-title em {
+  display: block;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.5rem, 2.4vw + 0.4rem, 2.25rem);
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+  color: var(--ospira-accent-gold);
+  margin-top: 0.35em;
+}
+
+/* LEVEL 3 — Major section headings:
+   Manrope 700, consistent sizing across sections (42–56px desktop scale) */
+h2, .section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.125rem, 3vw + 0.4rem, 3.125rem);
+  font-weight: 700;
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-tight);
+  margin-bottom: 12px;
+}
+
+/* Section Title Editorial Italic Accent */
+.section-title em, h2 em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--ospira-accent-gold);
+}
+
+.ground-light .section-title em,
+.ground-light h2 em,
+.ground-linen .section-title em,
+.ground-linen h2 em {
+  color: var(--ospira-gold-accessible);
+}
+
+/* LEVEL 3B — Secondary headings / Subsection titles (28–36px desktop scale) */
+h3, .subsection-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 1.6vw + 0.4rem, 1.875rem);
+  font-weight: 600;
+  line-height: 1.28;
+  letter-spacing: -0.015em;
+  margin-bottom: var(--space-sm);
+}
+
+h4 {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 1vw + 0.35rem, 1.35rem);
+  font-weight: 600;
+  line-height: 1.35;
+  margin-bottom: var(--space-xs);
+}
+
+/* Editorial Serif Emphasis — Original Fraunces italic unchanged */
+.serif-italic, em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--ospira-accent-gold);
+}
+
+/* LEVEL 5 — Labels / eyebrow text:
+   Manrope 600, uppercase, supporting context (12–14px desktop scale) */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-family: var(--font-display);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-widest);
+  color: var(--ospira-accent-gold);
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+/* Body & Paragraphs (16–18px desktop scale) */
+p {
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--ospira-text-secondary);
+  margin-bottom: var(--space-md);
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+/* LEVEL 4 — Supporting / introductory text:
+   Manrope 400/500, comfortable reading width, breathable (18–20px desktop scale) */
+.lede {
+  font-family: var(--font-display);
+  font-size: clamp(1.125rem, 0.5vw + 0.85rem, 1.25rem);
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--ospira-text-secondary);
+  max-width: 64ch;
+}
+
+/* Tabular Numerals for Financial Ledgers & Dashboards */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+/* Structural Hairline Rules */
+.hairline-rule {
+  height: 1px;
+  width: 100%;
+  background-color: var(--ospira-border-subtle);
+  border: none;
+  margin: var(--space-xl) 0;
+}
+
+/* Accessible Focus States */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 2px solid var(--ospira-accent-gold);
+  outline-offset: 3px;
+}
+
+/* Accessibility Skip Link */
+.skip-link {
+  position: absolute;
+  top: -120px;
+  left: 16px;
+  background-color: var(--ospira-accent-gold);
+  color: var(--ospira-navy);
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  z-index: 10000;
+  text-decoration: none;
+  transition: top 160ms var(--ease-out-expo);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.skip-link:focus {
+  top: 16px;
+  outline: 2px solid #F7F5F0;
+}
+
+/* Links */
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}

@@ -1,0 +1,222 @@
+/* ==========================================================================
+   OSPIRA MORNING BRIEF INTERACTIVE ARTIFACT
+   ========================================================================== */
+
+.brief-container {
+  max-width: 540px;
+  margin: 0 auto;
+  background-color: var(--ospira-bg-surface);
+  border: 1px solid var(--ospira-border-strong);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.12);
+  transition: all var(--transition-theme);
+}
+
+.brief-header {
+  padding: var(--space-md) var(--space-lg);
+  background-color: var(--ospira-bg-recessed);
+  border-bottom: 1px solid var(--ospira-border-subtle);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brief-logo-lockup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--ospira-text-primary);
+}
+
+.brief-timestamp {
+  text-align: right;
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  color: var(--ospira-text-muted);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+}
+
+.brief-body {
+  padding: var(--space-lg);
+}
+
+.brief-eyebrow {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-widest);
+  color: var(--ospira-text-muted);
+  margin-bottom: var(--space-xs);
+}
+
+.brief-headline-alert {
+  font-family: var(--font-serif);
+  font-size: 1.625rem;
+  font-weight: 600;
+  color: var(--ospira-signal-drift);
+  line-height: 1.25;
+  margin-bottom: var(--space-sm);
+  letter-spacing: var(--tracking-tight);
+}
+
+.brief-summary-text {
+  font-size: var(--text-sm);
+  color: var(--ospira-text-secondary);
+  line-height: 1.5;
+  margin-bottom: var(--space-md);
+}
+
+/* Metric Grid */
+.brief-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xs);
+  margin-bottom: var(--space-md);
+}
+
+.brief-metric-card {
+  background-color: var(--ospira-bg-recessed);
+  border: 1px solid var(--ospira-border-subtle);
+  border-radius: var(--radius-sm);
+  padding: var(--space-sm) var(--space-xs);
+  text-align: center;
+}
+
+.brief-metric-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--ospira-text-muted);
+  margin-bottom: 4px;
+}
+
+.brief-metric-val {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--ospira-text-primary);
+  margin-bottom: 2px;
+}
+
+.brief-metric-val.drift {
+  color: var(--ospira-signal-drift);
+}
+
+.brief-metric-sub {
+  font-size: 10px;
+  color: var(--ospira-text-muted);
+}
+
+/* Drift Alerts List */
+.brief-alerts-list {
+  border-top: 1px solid var(--ospira-border-subtle);
+  padding-top: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.brief-alerts-title {
+  font-size: 11px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: var(--tracking-widest);
+  color: var(--ospira-text-secondary);
+  margin-bottom: var(--space-sm);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brief-alert-item {
+  background-color: var(--ospira-bg-recessed);
+  border: 1px solid var(--ospira-border-subtle);
+  border-radius: var(--radius-sm);
+  padding: var(--space-sm);
+  margin-bottom: var(--space-xs);
+  transition: all var(--transition-fast);
+}
+
+.brief-alert-item:hover {
+  border-color: var(--ospira-border-strong);
+}
+
+.brief-alert-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.brief-alert-property {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: var(--text-sm);
+  color: var(--ospira-text-primary);
+}
+
+.brief-alert-desc {
+  font-size: var(--text-xs);
+  color: var(--ospira-text-secondary);
+  line-height: 1.45;
+}
+
+/* Callout Lockup Box */
+.brief-locked-box {
+  background-color: var(--ospira-navy);
+  color: var(--ospira-light-text-primary);
+  padding: var(--space-md);
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(177, 138, 56, 0.2);
+  margin-bottom: var(--space-md);
+}
+
+.brief-locked-quote {
+  font-family: var(--font-serif);
+  font-size: var(--text-base);
+  font-style: italic;
+  color: var(--ospira-light-text-primary);
+  margin-bottom: 4px;
+}
+
+.brief-locked-quote em {
+  color: var(--ospira-gold);
+}
+
+.brief-locked-note {
+  font-size: var(--text-xs);
+  color: var(--ospira-light-text-muted);
+}
+
+/* Interactive Drift Inspector Tabs */
+.brief-controls {
+  display: flex;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.brief-tab-btn {
+  background-color: var(--ospira-bg-surface);
+  border: 1px solid var(--ospira-border-subtle);
+  border-radius: var(--radius-pill);
+  padding: 6px 14px;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--ospira-text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.brief-tab-btn.active, .brief-tab-btn:hover {
+  background-color: var(--ospira-accent-gold-soft);
+  color: var(--ospira-accent-gold);
+  border-color: var(--ospira-accent-gold);
+}

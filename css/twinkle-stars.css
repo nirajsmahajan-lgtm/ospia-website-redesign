@@ -1,0 +1,77 @@
+/* ==========================================================================
+   OSPIRA AMBIENT HERO TWINKLING STARS
+   Subtle atmospheric detail for internal page heroes.
+   Deep Navy night sky aesthetic: tiny, low opacity, slow gentle pulses.
+   ========================================================================== */
+
+.hero-stars-field {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* Ensure all hero foreground content sits firmly above the star field */
+.guide-hero > .container,
+.guide-hero-inner,
+.ho-hero > .container,
+.ho-hero-copy,
+.ho-hero-visual,
+.mem-hero > .container,
+.mem-hero-inner,
+.contact-hero-section > .container,
+.contact-hero-inner,
+.section.ground-dark > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.star-point {
+  position: absolute;
+  width: var(--size, 1.5px);
+  height: var(--size, 1.5px);
+  border-radius: 50%;
+  opacity: var(--min-op, 0.08);
+  pointer-events: none;
+  will-change: opacity;
+  animation: starTwinkle var(--dur, 7s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+/* Very soft Warm Ivory / white (#F7F5F0) */
+.star-point.star-ivory {
+  background-color: #F7F5F0;
+}
+
+/* Occasional extremely subtle Ospira Gold (#B18A38) */
+.star-point.star-gold {
+  background-color: #B18A38;
+}
+
+@keyframes starTwinkle {
+  0%, 100% {
+    opacity: var(--min-op, 0.08);
+  }
+  50% {
+    opacity: var(--max-op, 0.45);
+  }
+}
+
+/* Reduced density on mobile devices */
+@media (max-width: 768px) {
+  .star-point.desktop-only {
+    display: none !important;
+  }
+}
+
+/* Fully respect prefers-reduced-motion: disable animation */
+@media (prefers-reduced-motion: reduce) {
+  .star-point {
+    animation: none !important;
+    opacity: 0.1 !important;
+  }
+}
+
