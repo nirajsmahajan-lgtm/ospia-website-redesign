@@ -7,9 +7,9 @@
 (function () {
   'use strict';
 
-  // Guard: skip homepage under all URL formats
+  // Guard: skip homepage under all URL formats (including subpath deployments)
   var path = window.location.pathname.toLowerCase();
-  var isHomepage = path === '' || path === '/' || path.endsWith('/index.html') || path.endsWith('\\index.html') || path.endsWith('/index') || path === '/index';
+  var isHomepage = path === '' || path.endsWith('/') || path.endsWith('/index.html') || path.endsWith('\\index.html') || path.endsWith('/index');
   if (isHomepage) return;
 
   // Configuration: sparse, subtle, premium hotel night sky
