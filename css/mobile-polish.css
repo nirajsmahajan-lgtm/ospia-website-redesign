@@ -335,13 +335,14 @@ input[type="button"],
   }
 
   .hm-sig-title {
-    font-size: clamp(1.85rem, 6.8vw, 2.35rem);
-    line-height: 1.12;
+    font-size: clamp(1.75rem, 6.4vw, 2.25rem);
+    line-height: 1.14;
     margin-bottom: 18px;
   }
 
   .hm-sig-title-gold {
-    font-size: clamp(1.3rem, 4.6vw, 1.6rem);
+    font-size: clamp(1.25rem, 4.5vw, 1.6rem);
+    line-height: 1.28;
     margin-top: 0.28em;
   }
 
@@ -349,7 +350,7 @@ input[type="button"],
     gap: 24px;
   }
 
-  .hm-sig-lede {
+  .hm-signature-section .hm-sig-lede {
     font-size: 0.9375rem;
     line-height: 1.65;
     margin-bottom: 0;
@@ -362,28 +363,6 @@ input[type="button"],
 
   .hm-route {
     padding: 14px 12px;
-  }
-
-  .hm-route-nodes {
-    gap: 5px;
-  }
-
-  .hm-connector {
-    min-width: 12px;
-  }
-
-  .hm-node {
-    padding: 7px 7px;
-    gap: 5px;
-    flex-shrink: 1;
-    min-width: 0;
-  }
-
-  .hm-node-title {
-    font-size: 10.5px;
-    white-space: normal;
-    text-align: center;
-    line-height: 1.2;
   }
 
   .hm-sig-pillar-card {
@@ -2141,16 +2120,24 @@ input[type="button"],
    19. BUTTONS AND CTAs (480px and below)
    -------------------------------------------------------------------------- */
 
-@media (max-width: 480px) {
+@media (max-width: 639px) {
   .hm-sig-cta-row {
     width: 100%;
   }
 
   .hm-sig-cta-row .btn {
     width: 100%;
+    max-width: 100%;
+    min-height: 50px;
+    height: auto;
+    padding: 12px 20px;
     justify-content: center;
+    white-space: normal;
+    text-align: center;
   }
+}
 
+@media (max-width: 480px) {
   .btn {
     font-size: 0.8125rem;
   }
