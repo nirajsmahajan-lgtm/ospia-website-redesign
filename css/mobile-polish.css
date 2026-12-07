@@ -320,6 +320,74 @@ input[type="button"],
   .eyebrow {
     font-size: 0.71875rem;
     letter-spacing: 0.09em;
+    white-space: normal;
+    text-wrap: balance;
+    line-height: 1.4;
+  }
+
+  .plat-screen-caption {
+    flex-wrap: wrap;
+  }
+
+  .hm-signature-section {
+    padding-top: 52px;
+    padding-bottom: 52px;
+  }
+
+  .hm-sig-title {
+    font-size: clamp(1.85rem, 6.8vw, 2.35rem);
+    line-height: 1.12;
+    margin-bottom: 18px;
+  }
+
+  .hm-sig-title-gold {
+    font-size: clamp(1.3rem, 4.6vw, 1.6rem);
+    margin-top: 0.28em;
+  }
+
+  .hm-sig-top-grid {
+    gap: 24px;
+  }
+
+  .hm-sig-lede {
+    font-size: 0.9375rem;
+    line-height: 1.65;
+    margin-bottom: 0;
+    max-width: 100%;
+  }
+
+  .hm-path-panel {
+    padding: 18px 14px;
+  }
+
+  .hm-route {
+    padding: 14px 12px;
+  }
+
+  .hm-route-nodes {
+    gap: 5px;
+  }
+
+  .hm-connector {
+    min-width: 12px;
+  }
+
+  .hm-node {
+    padding: 7px 7px;
+    gap: 5px;
+    flex-shrink: 1;
+    min-width: 0;
+  }
+
+  .hm-node-title {
+    font-size: 10.5px;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.2;
+  }
+
+  .hm-sig-pillar-card {
+    padding: 22px 20px;
   }
 }
 
@@ -1609,14 +1677,17 @@ input[type="button"],
 
   .ho-hero-title {
     font-size: clamp(1.875rem, 7vw, 2.4rem);
-    line-height: 1.1;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    word-spacing: 0.04em;
     text-wrap: balance;
-    margin-bottom: 14px;
+    margin-bottom: 18px;
   }
 
   .ho-hero-editorial {
     font-size: clamp(1.1rem, 4vw, 1.35rem);
-    margin-bottom: 18px;
+    margin-top: 0.35em;
+    margin-bottom: 0;
   }
 
   .ho-hero-lede {
@@ -2071,6 +2142,15 @@ input[type="button"],
    -------------------------------------------------------------------------- */
 
 @media (max-width: 480px) {
+  .hm-sig-cta-row {
+    width: 100%;
+  }
+
+  .hm-sig-cta-row .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
   .btn {
     font-size: 0.8125rem;
   }
@@ -2152,7 +2232,8 @@ input[type="button"],
   .system-card:hover,
   .ai-outcome-card:hover,
   .channel-chip:hover,
-  .focused-ui-card:hover {
+  .focused-ui-card:hover,
+  .hm-sig-pillar-card:hover {
     transform: none;
   }
 }

@@ -4,6 +4,66 @@
    Deep Navy night sky aesthetic: tiny, low opacity, slow gentle pulses.
    ========================================================================== */
 
+/* Shared Hero Grid, Vignette & Twinkling Stars (matched to Ways to Work With Us) */
+.hero-section,
+.hm-hero,
+.plat-hero,
+.ho-hero,
+.banquets-hero-section,
+.mem-hero,
+.about-hero-section,
+.contact-hero-section,
+.guide-hero,
+.audit-terms-hero,
+.legal-hero,
+main#main-content > section.ground-dark:first-child {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section::before,
+.hm-hero::before,
+.plat-hero::before,
+.ho-hero::before,
+.banquets-hero-section::before,
+.mem-hero::before,
+.about-hero-section::before,
+.contact-hero-section::before,
+.guide-hero::before,
+.audit-terms-hero::before,
+.legal-hero::before,
+main#main-content > section.ground-dark:first-child::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(177, 138, 56, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(177, 138, 56, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-section::after,
+.hm-hero::after,
+.plat-hero::after,
+.ho-hero::after,
+.banquets-hero-section::after,
+.mem-hero::after,
+.about-hero-section::after,
+.contact-hero-section::after,
+.guide-hero::after,
+.audit-terms-hero::after,
+.legal-hero::after,
+main#main-content > section.ground-dark:first-child::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 80% 70% at 50% 40%, rgba(11, 16, 32, 0) 0%, rgba(11, 16, 32, 0.65) 100%);
+  pointer-events: none;
+  z-index: 0;
+}
+
 .hero-stars-field {
   position: absolute;
   inset: 0;
@@ -14,19 +74,28 @@
   z-index: 1;
 }
 
-/* Ensure all hero foreground content sits firmly above the star field */
+/* Ensure all hero foreground content sits firmly above the grid, vignette, and star field */
+.hero-section > .container,
+.hm-hero > .container,
+.hm-hero-inner,
+.plat-hero > .container,
+.plat-hero-inner,
 .guide-hero > .container,
 .guide-hero-inner,
 .ho-hero > .container,
 .ho-hero-copy,
 .ho-hero-visual,
+.banquets-hero-section > .container,
 .mem-hero > .container,
 .mem-hero-inner,
+.about-hero-section > .container,
 .contact-hero-section > .container,
 .contact-hero-inner,
-.section.ground-dark > .container {
+.audit-terms-hero > .container,
+.legal-hero > .container,
+main#main-content > section.ground-dark:first-child > .container {
   position: relative;
-  z-index: 2;
+  z-index: 2 !important;
 }
 
 .star-point {

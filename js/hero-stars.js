@@ -1,27 +1,30 @@
 /**
  * OSPIRA HERO STARS
- * Injects a sparse field of twinkling star-like points into the hero section
- * of internal pages. Purely atmospheric.
- * Strictly skips the homepage. Respects prefers-reduced-motion.
+ * Injects a sparse field of twinkling star-like points into hero sections
+ * across all Ospira pages. Purely atmospheric.
+ * Respects prefers-reduced-motion.
  */
 (function () {
   'use strict';
-
-  // Guard: skip homepage under all URL formats (including subpath deployments)
-  var path = window.location.pathname.toLowerCase();
-  var isHomepage = path === '' || path.endsWith('/') || path.endsWith('/index.html') || path.endsWith('\\index.html') || path.endsWith('/index');
-  if (isHomepage) return;
 
   // Configuration: sparse, subtle, premium hotel night sky
   var STAR_COUNT_DESKTOP = 42;
   var STAR_COUNT_MOBILE  = 20;
   var GOLD_PROBABILITY   = 0.09; // Rare, understated Ospira Gold (~9%)
 
-  // Selectors for each internal page's hero container
+  // Selectors for each page's hero container
   var HERO_SELECTORS = [
-    '.guide-hero',           // what-ospira-does.html
-    '.ho-hero',              // hotel-owners.html
-    '.mem-hero'              // membership.html
+    '#hero-section',           // index.html
+    '.hm-hero',                // hotel-marketing.html
+    '.plat-hero',              // platform.html
+    '.ho-hero',                // hotel-owners.html
+    '.banquets-hero-section',  // banquets.html
+    '.mem-hero',               // ways-to-work.html, membership.html
+    '.about-hero-section',     // about.html
+    '.contact-hero-section',   // contact.html
+    '.guide-hero',             // what-ospira-does.html
+    '.audit-terms-hero',       // audit-terms.html
+    '.legal-hero'              // privacy.html, terms.html
   ];
 
   function findHero() {
@@ -29,10 +32,10 @@
       var el = document.querySelector(HERO_SELECTORS[i]);
       if (el) return el;
     }
-    // Fallback for how-it-works.html and banquets.html (first ground-dark section)
+    // Fallback for pages using generic first dark section hero (how-it-works.html, who-its-for.html)
     var main = document.querySelector('main#main-content');
     if (main) {
-      var fallback = main.querySelector('section.ground-dark');
+      var fallback = main.querySelector('section.ground-dark:first-child');
       if (fallback) return fallback;
     }
     return null;

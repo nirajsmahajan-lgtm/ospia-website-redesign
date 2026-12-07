@@ -18,6 +18,20 @@
   align-items: center;
 }
 
+.banquets-hero-eyebrow {
+  margin-bottom: var(--space-md);
+  display: flex;
+  justify-content: center;
+}
+
+.banquets-hero-eyebrow .eyebrow {
+  justify-content: center;
+  text-align: center;
+  letter-spacing: 0.14em;
+  color: var(--ospira-accent-gold);
+  margin-bottom: 0;
+}
+
 .banquets-hero-title {
   text-align: center !important;
   margin-left: auto !important;

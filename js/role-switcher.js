@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
       roleName: 'Hotel Owners',
       understandQuestion: '“Where is portfolio profit slipping, and which property needs help first?”',
       helpsSeeDesc: 'Daily portfolio summary comparing revenue and GOPPAR directly against budget across every property.',
-      auditCta: 'BOOK A 30-MIN PORTFOLIO AUDIT',
+      auditCta: 'Book a 30-min Audit',
       visualHtml: `
         <div class="role-ms-screen">
           <div class="role-ms-header">
@@ -96,7 +96,7 @@ document.addEventListener('DOMContentLoaded', () => {
       roleName: 'General Managers',
       understandQuestion: '“What changed since yesterday, and what needs my attention today?”',
       helpsSeeDesc: 'A daily property brief highlighting the operational and commercial changes that could affect today’s performance.',
-      auditCta: 'BOOK A 30-MIN PROPERTY AUDIT',
+      auditCta: 'Book a 30-min Audit',
       visualHtml: `
         <div class="role-ms-screen">
           <div class="role-ms-header">
@@ -116,7 +116,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             <div class="role-ms-gm-card">
               <div class="role-ms-sig-tag">02 &middot; BANQUETS</div>
-              <div class="role-ms-sig-val alert">12 enquiries waiting</div>
+              <div class="role-ms-sig-val alert">12 inquiries waiting</div>
               <div class="role-ms-sig-sub">Avg 9h 40m delay &middot; 4 wedding leads</div>
             </div>
 
@@ -144,7 +144,7 @@ document.addEventListener('DOMContentLoaded', () => {
       roleName: 'Commercial / Revenue',
       understandQuestion: '“Where are we losing revenue, and what is moving against the plan?”',
       helpsSeeDesc: 'Daily visibility into revenue pacing, rate position, channel mix, demand and commercial gaps.',
-      auditCta: 'BOOK A 30-MIN COMMERCIAL AUDIT',
+      auditCta: 'Book a 30-min Audit',
       visualHtml: `
         <div class="role-ms-screen">
           <div class="role-ms-header">
@@ -191,7 +191,7 @@ document.addEventListener('DOMContentLoaded', () => {
                   <div class="role-ms-cbar-dir" style="width: 32%;"></div>
                 </div>
                 <div class="role-ms-mini-labels">
-                  <span>OTA 68% (18% fee)</span>
+                  <span>OTA 68% (high fee)</span>
                   <span>Direct 32%</span>
                 </div>
               </div>
@@ -213,9 +213,9 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     banquet: {
       roleName: 'Operations / Banquets',
-      understandQuestion: '“Which enquiries, operational signals or delays need action before they become lost business?”',
-      helpsSeeDesc: 'A focused brief showing where response times, enquiries, occupancy and operational activity are drifting.',
-      auditCta: 'BOOK A 30-MIN OPERATIONS AUDIT',
+      understandQuestion: '“Which inquiries, operational signals or delays need action before they become lost business?”',
+      helpsSeeDesc: 'A focused brief showing where response times, inquiries, occupancy and operational activity are drifting.',
+      auditCta: 'Book a 30-min Audit',
       visualHtml: `
         <div class="role-ms-screen">
           <div class="role-ms-header">
@@ -228,7 +228,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
           <div class="role-ms-ops-grid">
             <div class="role-ms-ops-item">
-              <div class="role-ms-sig-tag">01 &middot; ENQUIRIES</div>
+              <div class="role-ms-sig-tag">01 &middot; INQUIRIES</div>
               <div class="role-ms-sig-val alert">12 waiting beyond window</div>
             </div>
             <div class="role-ms-ops-item">
@@ -246,7 +246,7 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
 
           <div class="role-ms-flow-box">
-            <div class="role-ms-flow-title">ENQUIRY &rarr; RESPONSE &rarr; ASSIGNMENT DELAY</div>
+            <div class="role-ms-flow-title">INQUIRY &rarr; RESPONSE &rarr; ASSIGNMENT DELAY</div>
             <div class="role-ms-flow-diagram">
               <div class="role-ms-flow-step">
                 <span class="role-ms-flow-badge">12 INBOUND</span>
@@ -262,7 +262,7 @@ document.addEventListener('DOMContentLoaded', () => {
             </div>
             <div class="role-ms-flow-status">
               <span class="role-ms-status-flag">&bull;</span>
-              <span>4 wedding enquiries (~&#8377;18.5L) waiting without owner</span>
+              <span>4 wedding inquiries (~&#8377;18.5L) waiting without owner</span>
             </div>
           </div>
         </div>

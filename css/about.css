@@ -4,16 +4,17 @@
    Keywords: Human, Credible, Experienced, Practical
    ========================================================================== */
 
-/* Hero Alignment (Centered Single-Column Editorial Hero) */
+/* Hero Alignment (Centered Single-Column Editorial Hero matching Platform & Ways to Work) */
 .hero-section.about-hero-section {
   min-height: auto;
-  padding-top: clamp(72px, 10vh, 116px);
-  padding-bottom: clamp(72px, 9.5vh, 108px);
+  padding-top: clamp(80px, 10vh, 120px);
+  padding-bottom: clamp(72px, 9vh, 108px);
   border-bottom: 1px solid var(--ospira-border-subtle);
   text-align: center;
 }
 
 .about-hero-content {
+  width: 100%;
   max-width: 840px;
   margin-left: auto;
   margin-right: auto;
@@ -25,16 +26,19 @@
 
 .about-hero-content .eyebrow {
   justify-content: center;
+  text-align: center;
   margin-bottom: var(--space-sm);
 }
 
 .about-hero-content .hero-title {
+  width: 100%;
   text-align: center;
   margin-bottom: var(--space-md);
   text-wrap: balance;
 }
 
 .about-hero-content .hero-title em {
+  width: 100%;
   text-align: center;
 }
 

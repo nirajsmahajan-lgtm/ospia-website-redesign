@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const briefData = {
     revenue: {
       headline: '₹9.0 L behind plan this month, with 3 weeks left to fix it.',
-      summary: 'You are reading this on the 1st. The old way, this gap surfaces on the 8th, after it has already cost you the month. One property is the bigger worry: it is pacing 50% below plan.',
+      summary: 'Surfaced early in the month while weeks remain to recover pacing. One property is the main priority because it is trailing monthly budget.',
       metrics: [
         { label: 'Revenue to Plan (MTD)', val: '94%', drift: false, sub: '₹1.40 Cr vs ₹1.49 Cr AOP' },
         { label: 'RevPAR (North ~80 keys)', val: '₹1,428', drift: true, sub: 'vs ₹2,876 target (50% gap)' },
@@ -40,14 +40,14 @@ document.addEventListener('DOMContentLoaded', () => {
       metrics: [
         { label: 'Direct Booking Share', val: '38.4%', drift: true, sub: 'Target: 48% direct mix' },
         { label: 'Booking Window', val: '14 Days', drift: false, sub: 'Compressed by 6 days' },
-        { label: 'Commission Outflow', val: '₹8.4 L', drift: true, sub: '+18% against budgeted commission' }
+        { label: 'Commission Outflow', val: '₹8.4 L', drift: true, sub: 'Above budgeted commission' }
       ],
       alerts: [
         {
           name: 'OTA Channel Dominance',
           badge: 'SEVERE',
           badgeClass: 'badge-drift',
-          desc: 'Weekend leisure bookings flowing 72% via Booking.com and MakeMyTrip while direct website booking engine conversion dropped.'
+          desc: 'Weekend leisure bookings routing heavily via third-party OTA platforms while direct website booking engine conversion dropped.'
         },
         {
           name: 'Rate Parity Leak',

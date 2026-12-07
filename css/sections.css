@@ -1597,6 +1597,359 @@
 }
 
 /* --------------------------------------------------------------------------
+   Homepage Signature Block: Hotel Marketing (Deep Navy Editorial Showcase)
+   -------------------------------------------------------------------------- */
+.hm-signature-section {
+  position: relative;
+  overflow: hidden;
+  background-color: #070B16;
+  background-image:
+    radial-gradient(64% 58% at 82% 32%, rgba(177, 138, 56, 0.11) 0%, rgba(11, 16, 32, 0) 72%),
+    radial-gradient(48% 50% at 14% 85%, rgba(177, 138, 56, 0.05) 0%, rgba(7, 11, 22, 0) 70%);
+  border-top: 1px solid rgba(177, 138, 56, 0.28);
+  border-bottom: 1px solid rgba(177, 138, 56, 0.28);
+  padding-top: clamp(64px, 8.5vh, 104px);
+  padding-bottom: clamp(64px, 8.5vh, 104px);
+}
+
+.hm-sig-top-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+@media (min-width: 960px) {
+  .hm-sig-top-grid {
+    grid-template-columns: 0.96fr 1.04fr;
+    grid-template-rows: 1fr auto auto 1fr;
+    column-gap: clamp(36px, 5vw, 68px);
+    row-gap: 0;
+    align-items: start;
+  }
+
+  .hm-sig-visual {
+    grid-column: 1;
+    grid-row: 1 / 5;
+    align-self: center;
+  }
+
+  .hm-sig-copy {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: end;
+  }
+
+  .hm-sig-cta-row {
+    grid-column: 2;
+    grid-row: 3;
+    align-self: start;
+  }
+}
+
+.hm-sig-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.125rem, 3.6vw + 0.45rem, 3.375rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: #F7F5F0;
+  margin-bottom: 24px;
+  text-wrap: balance;
+}
+
+.hm-sig-title-gold {
+  display: block;
+  margin-top: 0.26em;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.5rem, 2.3vw + 0.35rem, 2.2rem);
+  line-height: 1.24;
+  letter-spacing: -0.015em;
+  color: var(--ospira-accent-gold);
+}
+
+.hm-signature-section .hm-sig-lede {
+  font-family: var(--font-sans);
+  font-size: clamp(1rem, 0.45vw + 0.88rem, 1.1rem);
+  line-height: 1.7;
+  color: #C2C8D4;
+  max-width: 52ch;
+  margin-bottom: 0;
+}
+
+@media (min-width: 960px) {
+  .hm-signature-section .hm-sig-lede {
+    margin-bottom: 32px;
+  }
+}
+
+.hm-sig-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* Guest -> Hotel Pathway Architectural Panel */
+.hm-path-panel {
+  background: linear-gradient(180deg, #12182B 0%, #0B1020 100%);
+  border: 1px solid rgba(177, 138, 56, 0.26);
+  border-radius: var(--radius-lg);
+  padding: clamp(22px, 2.8vw, 32px);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.hm-path-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid rgba(177, 138, 56, 0.16);
+}
+
+.hm-path-panel-label {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #8892A4;
+}
+
+.hm-path-panel-pill {
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ospira-accent-gold);
+  background: rgba(177, 138, 56, 0.12);
+  border: 1px solid rgba(177, 138, 56, 0.35);
+  border-radius: 999px;
+  padding: 4px 10px;
+  white-space: nowrap;
+}
+
+.hm-route {
+  border-radius: 8px;
+  padding: 18px 16px;
+}
+
+.hm-route-direct {
+  background: rgba(177, 138, 56, 0.07);
+  border: 1px solid rgba(177, 138, 56, 0.36);
+}
+
+.hm-route-ota {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px dashed rgba(136, 146, 164, 0.25);
+}
+
+.hm-route-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.hm-route-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+
+.hm-route-tag-gold {
+  color: var(--ospira-accent-gold);
+}
+
+.hm-route-tag-muted {
+  color: #8892A4;
+}
+
+.hm-route-note {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  color: #C2C8D4;
+}
+
+.hm-route-ota .hm-route-note {
+  color: #8892A4;
+}
+
+.hm-route-nodes {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.hm-node {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border-radius: 6px;
+  background: #0B1020;
+  border: 1px solid rgba(177, 138, 56, 0.28);
+  flex-shrink: 0;
+}
+
+.hm-node-highlight {
+  background: rgba(177, 138, 56, 0.16);
+  border-color: rgba(177, 138, 56, 0.65);
+}
+
+.hm-node-muted {
+  background: rgba(11, 16, 32, 0.7);
+  border-color: rgba(136, 146, 164, 0.22);
+}
+
+.hm-node-intermediary {
+  background: rgba(184, 72, 74, 0.08);
+  border-color: rgba(184, 72, 74, 0.35);
+}
+
+.hm-node-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.hm-node-dot-gold {
+  background: var(--ospira-accent-gold);
+}
+
+.hm-node-dot-muted {
+  background: #535D6E;
+}
+
+.hm-node-title {
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  color: #F7F5F0;
+  white-space: nowrap;
+}
+
+.hm-node-muted .hm-node-title {
+  color: #8892A4;
+  font-weight: 600;
+}
+
+.hm-node-intermediary .hm-node-title {
+  color: #C2C8D4;
+  font-weight: 600;
+}
+
+.hm-connector {
+  flex: 1 1 24px;
+  min-width: 18px;
+  display: flex;
+  align-items: center;
+}
+
+.hm-connector svg {
+  width: 100%;
+  height: 14px;
+  display: block;
+}
+
+.hm-route-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 14px 0;
+}
+
+.hm-route-divider::before,
+.hm-route-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(177, 138, 56, 0.16);
+}
+
+.hm-route-divider span {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 12px;
+  color: #8892A4;
+}
+
+/* Three Elevated Navy Pillar Cards */
+.hm-sig-pillars {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  margin-top: clamp(36px, 5vh, 52px);
+}
+
+@media (min-width: 900px) {
+  .hm-sig-pillars {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+  }
+}
+
+.hm-sig-pillar-card {
+  background: #12182B;
+  border: 1px solid rgba(177, 138, 56, 0.22);
+  border-radius: 10px;
+  padding: 28px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: border-color 0.24s ease, transform 0.24s ease, box-shadow 0.24s ease, background-color 0.24s ease;
+}
+
+.hm-sig-pillar-card:hover {
+  border-color: rgba(177, 138, 56, 0.5);
+  background: #161D33;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.32);
+}
+
+.hm-sig-pillar-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hm-sig-pillar-num {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--ospira-accent-gold);
+  line-height: 1;
+}
+
+.hm-sig-pillar-rule {
+  flex: 1;
+  height: 1px;
+  background: rgba(177, 138, 56, 0.2);
+}
+
+.hm-signature-section .hm-sig-pillar-text {
+  font-family: var(--font-display);
+  font-size: clamp(1.0625rem, 1.15vw, 1.1875rem);
+  font-weight: 600;
+  line-height: 1.45;
+  color: #F7F5F0;
+  margin: 0;
+}
+
+/* --------------------------------------------------------------------------
    Support Model: Non-SaaS Operational Tiers
    -------------------------------------------------------------------------- */
 .support-tiers-grid {
