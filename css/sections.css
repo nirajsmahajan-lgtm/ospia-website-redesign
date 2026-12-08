@@ -2249,6 +2249,19 @@
   transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
 }
 
+.final-cta-form textarea.input-field {
+  height: auto;
+  min-height: 84px;
+  padding: 11px 14px;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.final-cta-form .select-field option {
+  background-color: #0B1020;
+  color: #F7F5F0;
+}
+
 .final-cta-form .input-field:focus,
 .final-cta-form .select-field:focus {
   border-color: var(--ospira-accent-gold);

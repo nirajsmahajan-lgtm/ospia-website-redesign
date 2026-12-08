@@ -101,6 +101,12 @@
   <div class="mobile-drawer" id="mobile-drawer">
     <ul class="mobile-nav-list">
       <li>
+        <a href="./" class="mobile-nav-link active" aria-current="page">
+          <span>Home</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
+      <li>
         <a href="./hotel-marketing.html" class="mobile-nav-link">
           <span>Hotel Marketing</span>
           <span class="mobile-nav-arrow">&rarr;</span>
@@ -656,12 +662,9 @@
             Three ways to work with Ospira.<br>
             <em>Choose the level of involvement that suits you.</em>
           </h2>
-          <p class="lede">
-            Software only, co-managed, or fully run for you. Same intelligence, matched to how your team works.
-          </p>
         </div>
 
-        <!-- Three Cards Displayed Side-by-Side (Matching Reference Layout) -->
+        <!-- Three Cards Displayed Side-by-Side (Compact Homepage View) -->
         <div class="service-cards-grid">
 
           <!-- Card 01: Platform -->
@@ -673,15 +676,10 @@
 
             <h3 class="service-card-title">Platform</h3>
 
-            <p class="service-card-statement">Your team makes the calls. Ospira delivers the brief.</p>
+            <p class="service-card-statement">Ospira sends the morning brief. Your team acts on it.</p>
 
             <div class="service-card-content">
-              <p class="service-card-audience">Designed for properties with an active in-house commercial team.</p>
-              <ul class="service-card-features">
-                <li>Daily morning commercial brief</li>
-                <li>Overnight data audit &amp; anomaly detection</li>
-                <li>No PMS migration or workflow changes</li>
-              </ul>
+              <p class="service-card-audience">For hotels with their own commercial team.</p>
             </div>
 
             <div class="service-card-bottom">
@@ -701,15 +699,10 @@
 
             <h3 class="service-card-title">Partner</h3>
 
-            <p class="service-card-statement">A dedicated revenue expert works alongside your leadership weekly.</p>
+            <p class="service-card-statement">A senior revenue specialist works with your team every week.</p>
 
             <div class="service-card-content">
-              <p class="service-card-audience">Designed for independent hotels wanting senior revenue guidance.</p>
-              <ul class="service-card-features">
-                <li>Weekly strategy sessions &amp; pricing review</li>
-                <li>Real-time signal tracking &amp; drift watch</li>
-                <li>Senior revenue specialist on call</li>
-              </ul>
+              <p class="service-card-audience">For independent hotels that want senior revenue guidance.</p>
             </div>
 
             <div class="service-card-bottom">
@@ -729,15 +722,10 @@
 
             <h3 class="service-card-title">Complete</h3>
 
-            <p class="service-card-statement">Ospira manages your rates, distribution, and revenue end-to-end.</p>
+            <p class="service-card-statement">Ospira runs your rates, distribution and revenue.</p>
 
             <div class="service-card-content">
-              <p class="service-card-audience">Designed for asset owners and GM-led properties without a revenue director.</p>
-              <ul class="service-card-features">
-                <li>Dynamic rate distribution across channels</li>
-                <li>WhatsApp inquiry &amp; reservation desk</li>
-                <li>Weekly owner P&amp;L brief</li>
-              </ul>
+              <p class="service-card-audience">For owners without a revenue director.</p>
             </div>
 
             <div class="service-card-bottom">
@@ -750,9 +738,35 @@
 
         </div>
 
-        <!-- Bottom Principle Note -->
-        <div class="spectrum-footnote" style="text-align: center; margin-top: clamp(24px, 3.2vh, 40px); font-size: var(--text-xs); color: #667085; max-width: 680px; margin-left: auto; margin-right: auto; line-height: 1.6;">
-          Start with software and add our team when you are ready, or start fully managed from day one.
+        <!-- Visual Involvement Spectrum -->
+        <div class="ways-spectrum" aria-label="Involvement progression from Platform to Partner to Complete">
+          <div class="ways-spectrum-steps">
+            <span class="ways-spectrum-step">Platform</span>
+            <span class="ways-spectrum-arrow" aria-hidden="true">&rarr;</span>
+            <span class="ways-spectrum-step">Partner</span>
+            <span class="ways-spectrum-arrow" aria-hidden="true">&rarr;</span>
+            <span class="ways-spectrum-step">Complete</span>
+          </div>
+          <div class="ways-spectrum-scale">
+            <span class="ways-scale-label">Your team leads</span>
+            <span class="ways-scale-line" aria-hidden="true"></span>
+            <span class="ways-scale-label ways-scale-label-right">Ospira leads</span>
+          </div>
+        </div>
+
+        <!-- Supporting Statement -->
+        <p class="ways-supporting-note">
+          Start with software and add our team when you're ready.
+        </p>
+
+        <!-- Primary & Secondary CTAs -->
+        <div class="ways-cta-row">
+          <a href="#audit" class="btn btn-primary btn-lg">
+            Book a 30-min Audit
+          </a>
+          <a href="./ways-to-work.html" class="btn btn-secondary btn-lg">
+            Compare the three ways to work &rarr;
+          </a>
         </div>
 
       </div>
@@ -857,68 +871,12 @@
             </p>
           </div>
 
-          <!-- RIGHT COLUMN: ~45% Premium Form Card -->
+          <!-- RIGHT COLUMN: ~45% Shared Audit Form Card -->
           <div class="final-cta-form-col">
-            <div class="final-cta-card" id="audit-form-card">
-              <div class="final-cta-card-header">
-                <h3 class="final-cta-card-title">Book a 30-min Audit</h3>
-                <p class="final-cta-card-subtitle">Confidential diagnostic &middot; Confirmed within 1 business day</p>
-              </div>
-
-              <form id="audit-request-form" class="final-cta-form">
-                <div class="form-group">
-                  <label class="form-label" for="audit-name">Full Name</label>
-                  <input type="text" id="audit-name" class="input-field" placeholder="e.g. Vikram Singhania" required>
-                </div>
-
-                <div class="final-cta-fields-row two-cols">
-                  <div class="form-group">
-                    <label class="form-label" for="audit-email">Work Email</label>
-                    <input type="email" id="audit-email" class="input-field" placeholder="name@hotelgroup.com" required>
-                  </div>
-                  <div class="form-group">
-                    <label class="form-label" for="audit-phone">Phone / WhatsApp</label>
-                    <input type="tel" id="audit-phone" class="input-field" placeholder="+91 98765 43210" required>
-                  </div>
-                </div>
-
-                <div class="final-cta-fields-row two-cols">
-                  <div class="form-group">
-                    <label class="form-label" for="audit-hotel">Hotel or Group Name</label>
-                    <input type="text" id="audit-hotel" class="input-field" placeholder="e.g. Grand Heritage Hotel" required>
-                  </div>
-                  <div class="form-group">
-                    <label class="form-label" for="audit-role">Role / Position <span style="font-weight: 400; opacity: 0.6; text-transform: none;">(Optional)</span></label>
-                    <select id="audit-role" class="select-field">
-                      <option value="" disabled selected>Select role</option>
-                      <option value="owner">Hotel Owner / Asset Manager</option>
-                      <option value="gm">General Manager</option>
-                      <option value="commercial">Commercial / Revenue</option>
-                      <option value="operations">Operations / Banquets</option>
-                      <option value="other">Corporate Leadership</option>
-                    </select>
-                  </div>
-                </div>
-
-                <button type="submit" class="btn btn-primary btn-lg final-cta-btn" style="width: 100%;">
-                  Book a 30-min Audit &rarr;
-                </button>
-
-                <div class="final-cta-reassurance">
-                  Confidential &middot; Read-only access &middot; We reply within one business day
-                </div>
-              </form>
-
-              <!-- Success Confirmation State -->
-              <div id="audit-form-success" style="display: none; padding: var(--space-xl); background-color: var(--ospira-navy); border: 1px solid var(--ospira-accent-gold); border-radius: var(--radius-sm); text-align: center;">
-                <div class="eyebrow" style="color: var(--ospira-accent-gold);">Request Confirmed</div>
-                <h3 class="subsection-title" style="color: #F7F5F0; margin-bottom: var(--space-sm);">
-                  Thank you, <span id="success-user-name"></span>.
-                </h3>
-                <p style="font-size: var(--text-sm); color: #C2C8D4; line-height: 1.6; margin: 0;">
-                  Our team will be in touch within one business day to set up read-only access for your property.
-                </p>
-              </div>
+            <div class="final-cta-card" id="audit-form-card" data-ospira-audit-form>
+              <noscript>
+                <p style="color: #C2C8D4; margin: 0;">Please enable JavaScript or email <a href="mailto:imran@ospira.ai" style="color: var(--ospira-accent-gold);">imran@ospira.ai</a> to book a 30-min Audit.</p>
+              </noscript>
             </div>
           </div>
 

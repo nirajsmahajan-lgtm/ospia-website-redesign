@@ -786,6 +786,46 @@
 }
 
 /* --------------------------------------------------------------------------
+   Section 8: Next Step (Warm Ivory #F7F5F0, Link to Platform)
+   -------------------------------------------------------------------------- */
+.hm-next-step-section {
+  background-color: var(--ospira-ivory);
+  border-top: 1px solid rgba(11, 16, 32, 0.08);
+  padding-top: clamp(56px, 7vh, 84px);
+  padding-bottom: clamp(56px, 7vh, 84px);
+}
+
+.hm-next-step-wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hm-next-step-wrap .eyebrow {
+  color: var(--ospira-gold-accessible);
+  letter-spacing: 0.14em;
+  margin-bottom: var(--space-sm);
+}
+
+.hm-next-step-headline {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.4vw + 0.4rem, 2.25rem);
+  font-weight: 700;
+  line-height: 1.24;
+  letter-spacing: var(--tracking-tight);
+  color: var(--ospira-navy);
+  margin: 0 auto var(--space-lg) auto;
+  max-width: 26ch;
+  text-wrap: balance;
+}
+
+.hm-next-step-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* --------------------------------------------------------------------------
    Mobile Safeguards & Touch Target Polish (320px to 430px)
    -------------------------------------------------------------------------- */
 @media (max-width: 479px) {
@@ -800,7 +840,8 @@
   }
 
   .hm-hero-actions .btn,
-  .hm-audit-actions .btn {
+  .hm-audit-actions .btn,
+  .hm-next-step-actions .btn {
     width: 100%;
     max-width: 320px;
     min-height: 50px;

@@ -288,3 +288,140 @@
     margin-bottom: 18px;
   }
 }
+
+/* ------------------------------------------------
+   Visual Involvement Spectrum & Ways CTA Row
+   ------------------------------------------------ */
+.ways-spectrum {
+  margin-top: clamp(28px, 4vh, 44px);
+  padding: 20px 24px;
+  background-color: #FFFFFF;
+  border: 1px solid rgba(177, 138, 56, 0.22);
+  border-radius: 12px;
+  max-width: 780px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ways-spectrum-steps {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.ways-spectrum-step {
+  font-family: var(--font-display);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--ospira-navy);
+  letter-spacing: -0.01em;
+}
+
+.ways-spectrum-arrow {
+  color: var(--ospira-gold-accessible);
+  font-weight: 700;
+  font-size: 0.9375rem;
+}
+
+.ways-spectrum-scale {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ways-scale-label {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ospira-dark-text-secondary);
+  white-space: nowrap;
+}
+
+.ways-scale-label-right {
+  color: var(--ospira-gold-accessible);
+}
+
+.ways-scale-line {
+  flex: 1 1 auto;
+  min-width: 24px;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(11, 16, 32, 0.25) 0%, var(--ospira-gold-accessible) 100%);
+  position: relative;
+}
+
+.ways-scale-line::after {
+  content: "";
+  position: absolute;
+  right: -1px;
+  top: 50%;
+  transform: translateY(-50%) rotate(45deg);
+  width: 7px;
+  height: 7px;
+  border-top: 2px solid var(--ospira-gold-accessible);
+  border-right: 2px solid var(--ospira-gold-accessible);
+}
+
+.ways-supporting-note {
+  text-align: center;
+  margin: clamp(20px, 2.8vh, 28px) auto 0 auto;
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--ospira-dark-text-secondary);
+  max-width: 580px;
+  line-height: 1.6;
+}
+
+.ways-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-top: clamp(20px, 3vh, 28px);
+}
+
+.ways-cta-row .btn-secondary {
+  color: var(--ospira-navy);
+  border-color: rgba(11, 16, 32, 0.24);
+}
+
+.ways-cta-row .btn-secondary:hover {
+  border-color: var(--ospira-gold-accessible);
+  color: var(--ospira-gold-accessible);
+  background-color: rgba(177, 138, 56, 0.08);
+}
+
+@media (max-width: 639px) {
+  .ways-spectrum {
+    padding: 16px 14px;
+  }
+
+  .ways-spectrum-step {
+    font-size: 0.84rem;
+  }
+
+  .ways-scale-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.05em;
+  }
+
+  .ways-cta-row {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .ways-cta-row .btn {
+    width: 100%;
+    max-width: 100%;
+    white-space: normal;
+    text-align: center;
+    height: auto;
+    min-height: 50px;
+    padding: 12px 18px;
+  }
+}

@@ -12,15 +12,15 @@
   <noscript>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Hanken+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
   </noscript>
-
+
 
   <script>
     (function(){var t=localStorage.getItem('ospira_theme_preference');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}})();
   </script>
   <script type="module" crossorigin src="./assets/hero-stars-DfIl8tNn.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/hero-stars-eIeTItoZ.css">
-  <link rel="stylesheet" crossorigin href="./assets/sections-DlJbWhUz.css">
-  <link rel="stylesheet" crossorigin href="./assets/service-levels-BYUHb5oT.css">
+  <link rel="stylesheet" crossorigin href="./assets/sections-DQXBQn8A.css">
+  <link rel="stylesheet" crossorigin href="./assets/service-levels-DBE2cKBE.css">
   <link rel="stylesheet" crossorigin href="./assets/membership-DJKB4Ibs.css">
 </head>
 <body>
@@ -82,6 +82,12 @@
   <!-- Mobile Navigation Drawer -->
   <div class="mobile-drawer" id="mobile-drawer">
     <ul class="mobile-nav-list">
+      <li>
+        <a href="./" class="mobile-nav-link">
+          <span>Home</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
       <li>
         <a href="./hotel-marketing.html" class="mobile-nav-link">
           <span>Hotel Marketing</span>
@@ -163,10 +169,10 @@
           <h2 class="mem-options-title" id="mem-options-h2">
             Three ways to work <em>with Ospira.</em>
           </h2>
-          <p class="mem-options-lede">Different hotel teams need different levels of involvement. Ospira can meet you where you are.</p>
+          <p class="mem-options-lede">Choose the level of involvement that suits you.</p>
         </div>
 
-        <!-- Three Cards Displayed Side-by-Side (Matching Reference Layout) -->
+        <!-- Three Cards Displayed Side-by-Side (Detailed Ways to Work View) -->
         <div class="service-cards-grid">
 
           <!-- Card 01: Platform -->
@@ -178,10 +184,10 @@
 
             <h3 class="service-card-title">Platform</h3>
 
-            <p class="service-card-statement">Your team makes the calls. Ospira delivers the brief.</p>
+            <p class="service-card-statement">Ospira sends the morning brief. Your team acts on it.</p>
 
             <div class="service-card-content">
-              <p class="service-card-audience">Designed for properties with an active in-house commercial team.</p>
+              <p class="service-card-audience">For hotels with their own commercial team.</p>
               <ul class="service-card-features">
                 <li>Daily morning commercial brief</li>
                 <li>Overnight data audit &amp; anomaly detection</li>
@@ -206,10 +212,10 @@
 
             <h3 class="service-card-title">Partner</h3>
 
-            <p class="service-card-statement">A dedicated revenue expert works alongside your leadership weekly.</p>
+            <p class="service-card-statement">A senior revenue specialist works with your team every week.</p>
 
             <div class="service-card-content">
-              <p class="service-card-audience">Designed for independent hotels wanting senior revenue guidance.</p>
+              <p class="service-card-audience">For independent hotels that want senior revenue guidance.</p>
               <ul class="service-card-features">
                 <li>Weekly strategy sessions &amp; pricing review</li>
                 <li>Real-time signal tracking &amp; drift watch</li>
@@ -234,10 +240,10 @@
 
             <h3 class="service-card-title">Complete</h3>
 
-            <p class="service-card-statement">Ospira manages your rates, distribution, and revenue end-to-end.</p>
+            <p class="service-card-statement">Ospira runs your rates, distribution and revenue.</p>
 
             <div class="service-card-content">
-              <p class="service-card-audience">Designed for asset owners and GM-led properties without a revenue director.</p>
+              <p class="service-card-audience">For owners without a revenue director.</p>
               <ul class="service-card-features">
                 <li>Dynamic rate distribution across channels</li>
                 <li>WhatsApp inquiry &amp; reservation desk</li>
@@ -255,9 +261,35 @@
 
         </div>
 
-        <!-- Bottom Principle Note -->
-        <div class="spectrum-footnote" style="text-align: center; margin-top: clamp(24px, 3.2vh, 40px); font-size: var(--text-xs); color: #667085; max-width: 680px; margin-left: auto; margin-right: auto; line-height: 1.6;">
-          Start with software and add our team when you are ready, or start fully managed from day one.
+        <!-- Visual Involvement Spectrum -->
+        <div class="ways-spectrum" aria-label="Involvement progression from Platform to Partner to Complete">
+          <div class="ways-spectrum-steps">
+            <span class="ways-spectrum-step">Platform</span>
+            <span class="ways-spectrum-arrow" aria-hidden="true">&rarr;</span>
+            <span class="ways-spectrum-step">Partner</span>
+            <span class="ways-spectrum-arrow" aria-hidden="true">&rarr;</span>
+            <span class="ways-spectrum-step">Complete</span>
+          </div>
+          <div class="ways-spectrum-scale">
+            <span class="ways-scale-label">Your team leads</span>
+            <span class="ways-scale-line" aria-hidden="true"></span>
+            <span class="ways-scale-label ways-scale-label-right">Ospira leads</span>
+          </div>
+        </div>
+
+        <!-- Supporting Statement -->
+        <p class="ways-supporting-note">
+          Start with software and add our team when you're ready.
+        </p>
+
+        <!-- Primary & Secondary CTAs -->
+        <div class="ways-cta-row">
+          <a href="./#audit" class="btn btn-primary btn-lg">
+            Book a 30-min Audit
+          </a>
+          <a href="./ways-to-work.html" class="btn btn-secondary btn-lg">
+            Compare the three ways to work &rarr;
+          </a>
         </div>
 
       </div>
@@ -383,6 +415,6 @@
       </div>
     </div>
   </footer>
-
+
 </body>
 </html>

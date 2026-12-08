@@ -89,6 +89,12 @@
   <div class="mobile-drawer" id="mobile-drawer">
     <ul class="mobile-nav-list">
       <li>
+        <a href="./" class="mobile-nav-link">
+          <span>Home</span>
+          <span class="mobile-nav-arrow">&rarr;</span>
+        </a>
+      </li>
+      <li>
         <a href="./hotel-marketing.html" class="mobile-nav-link">
           <span>Hotel Marketing</span>
           <span class="mobile-nav-arrow">&rarr;</span>
@@ -176,168 +182,12 @@
             </div>
           </div>
 
-          <!-- RIGHT SIDE: CONTACT FORM IN SUBTLE DEEP NAVY CARD -->
+          <!-- RIGHT SIDE: SHARED HOMEPAGE AUDIT FORM & DIRECT ACCESS -->
           <div class="contact-card-wrap">
-            <div class="contact-card">
-              <div class="contact-card-header">
-                <h2 class="contact-card-title">Tell us about your hotel</h2>
-                <p class="contact-card-subtitle">
-                  Fill in a few quick details below. Takes under 30 seconds.
-                </p>
-              </div>
-
-              <!-- Interactive Form -->
-              <form id="ospira-contact-form" class="contact-form" novalidate>
-                
-                <!-- Name -->
-                <div class="contact-field-group">
-                  <label for="contact-name" class="contact-label">
-                    <span>Name</span>
-                    <span class="req">*</span>
-                  </label>
-                  <input
-                    type="text"
-                    id="contact-name"
-                    name="name"
-                    class="contact-input"
-                    placeholder="e.g. Vikram Malhotra"
-                    autocomplete="name"
-                    required
-                  >
-                  <span class="contact-error-msg">Please enter your name</span>
-                </div>
-
-                <!-- Work Email -->
-                <div class="contact-field-group">
-                  <label for="contact-email" class="contact-label">
-                    <span>Work email</span>
-                    <span class="req">*</span>
-                  </label>
-                  <input
-                    type="email"
-                    id="contact-email"
-                    name="email"
-                    class="contact-input"
-                    placeholder="name@hotelcompany.com"
-                    autocomplete="email"
-                    required
-                  >
-                  <span class="contact-error-msg">Please enter a valid work email address</span>
-                </div>
-
-                <!-- Hotel / Property Name -->
-                <div class="contact-field-group">
-                  <label for="contact-hotel" class="contact-label">
-                    <span>Hotel / Property name</span>
-                    <span class="req">*</span>
-                  </label>
-                  <input
-                    type="text"
-                    id="contact-hotel"
-                    name="hotel"
-                    class="contact-input"
-                    placeholder="e.g. Orion Heritage Hotel &amp; Banquets"
-                    required
-                  >
-                  <span class="contact-error-msg">Please enter your hotel or property name</span>
-                </div>
-
-                <!-- Your Role & What would you like to discuss (Two Columns on desktop) -->
-                <div class="contact-field-row">
-                  
-                  <!-- Your Role -->
-                  <div class="contact-field-group">
-                    <label for="contact-role" class="contact-label">
-                      <span>Your role</span>
-                      <span class="req">*</span>
-                    </label>
-                    <div class="contact-select-wrap">
-                      <select id="contact-role" name="role" class="contact-select" required>
-                        <option value="" disabled selected>Select role...</option>
-                        <option value="Owner">Owner</option>
-                        <option value="General Manager">General Manager</option>
-                        <option value="Revenue / Commercial">Revenue / Commercial</option>
-                        <option value="Operations">Operations</option>
-                        <option value="Banquets">Banquets</option>
-                        <option value="Other">Other</option>
-                      </select>
-                      <span class="contact-select-arrow" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                          <polyline points="6 9 12 15 18 9"></polyline>
-                        </svg>
-                      </span>
-                    </div>
-                    <span class="contact-error-msg">Please select your role</span>
-                  </div>
-
-                  <!-- What would you like to discuss? -->
-                  <div class="contact-field-group">
-                    <label for="contact-topic" class="contact-label">
-                      <span>Discussion focus</span>
-                      <span class="req">*</span>
-                    </label>
-                    <div class="contact-select-wrap">
-                      <select id="contact-topic" name="topic" class="contact-select" required>
-                        <option value="" disabled selected>Select topic...</option>
-                        <option value="See what Ospira would find">See what Ospira would find</option>
-                        <option value="Revenue & commercial performance">Revenue &amp; commercial</option>
-                        <option value="Operations">Operations</option>
-                        <option value="Banquets">Banquets</option>
-                        <option value="Subscription">Subscription</option>
-                        <option value="Something else">Something else</option>
-                      </select>
-                      <span class="contact-select-arrow" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                          <polyline points="6 9 12 15 18 9"></polyline>
-                        </svg>
-                      </span>
-                    </div>
-                    <span class="contact-error-msg">Please select a discussion topic</span>
-                  </div>
-
-                </div>
-
-                <!-- Anything you'd like us to know? (Optional multiline) -->
-                <div class="contact-field-group">
-                  <label for="contact-message" class="contact-label">
-                    <span>Anything you'd like us to know?</span>
-                    <span class="opt">Optional</span>
-                  </label>
-                  <textarea
-                    id="contact-message"
-                    name="message"
-                    class="contact-textarea"
-                    rows="3"
-                    placeholder="Tell us a little about your property, current systems, or key priorities..."
-                  ></textarea>
-                </div>
-
-                <!-- Submit Button -->
-                <button type="submit" class="btn btn-primary btn-lg contact-submit-btn" id="contact-submit-btn">
-                  <span>Book a 30-min Audit</span>
-                  <span class="btn-arrow" aria-hidden="true">&rarr;</span>
-                </button>
-
-              </form>
-
-              <!-- Success Panel State (Shown after submit) -->
-              <div id="contact-form-success" class="contact-success-panel" role="status" aria-live="polite">
-                <div class="contact-success-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="20 6 9 17 4 12"></polyline>
-                  </svg>
-                </div>
-                <h3 class="contact-success-title">
-                  Thank you, <span id="contact-success-name"></span>.
-                </h3>
-                <p class="contact-success-body">
-                  We've received your inquiry for <strong id="contact-success-hotel" style="color: #F7F5F0;">your hotel</strong>. A member of our executive team will review your notes and reply directly within one business day.
-                </p>
-                <button type="button" class="contact-reset-btn" id="contact-reset-btn">
-                  Send another message
-                </button>
-              </div>
-
+            <div class="final-cta-card" id="audit-form-card" data-ospira-audit-form>
+              <noscript>
+                <p style="color: #C2C8D4; margin: 0;">Please enable JavaScript or email <a href="mailto:imran@ospira.ai" style="color: var(--ospira-accent-gold);">imran@ospira.ai</a> to book a 30-min Audit.</p>
+              </noscript>
             </div>
 
             <!-- DIRECT CONTACT AREA -->
@@ -513,7 +363,7 @@
 
   <script type="module" src="./js/theme.js"></script>
   <script type="module" src="./js/navigation.js"></script>
-  <script type="module" src="./js/contact.js"></script>
+  <script type="module" src="./js/audit-form.js"></script>
   <script type="module" src="./js/motion.js"></script>
   <script type="module" src="./js/hero-stars.js"></script>
 </body>
