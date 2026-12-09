@@ -159,6 +159,16 @@
   margin-bottom: 28px;
 }
 
+.service-card-content:last-child {
+  margin-bottom: 0;
+}
+
+.service-card-content:last-child .service-card-audience {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
 .service-card-audience,
 #support .service-card .service-card-audience,
 #support .service-card p.service-card-audience {
@@ -221,6 +231,10 @@
   text-decoration: underline;
   text-decoration-color: rgba(177, 138, 56, 0.5);
   text-underline-offset: 4px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
   transition: color var(--transition-fast), text-decoration-color var(--transition-fast);
 }
 
@@ -423,5 +437,195 @@
     height: auto;
     min-height: 50px;
     padding: 12px 18px;
+  }
+}
+
+/* ------------------------------------------------
+   Ways to Work Detail Modal
+   ------------------------------------------------ */
+.ways-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background-color: rgba(7, 11, 22, 0.78);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 220ms cubic-bezier(0.16, 1, 0.3, 1), visibility 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ways-modal-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.ways-modal-dialog {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  background-color: var(--ospira-navy);
+  color: var(--ospira-light-text-primary);
+  border: 1px solid rgba(177, 138, 56, 0.38);
+  border-radius: 14px;
+  padding: clamp(24px, 4vw, 40px);
+  box-shadow: 0 28px 72px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.04) inset;
+  transform: translateY(12px) scale(0.985);
+  transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ways-modal-backdrop.is-open .ways-modal-dialog {
+  transform: translateY(0) scale(1);
+}
+
+.ways-modal-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.ways-modal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.ways-modal-level {
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ospira-gold);
+}
+
+.ways-modal-descriptor {
+  font-family: var(--font-sans);
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--ospira-light-text-muted);
+}
+
+.ways-modal-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(177, 138, 56, 0.28);
+  background-color: rgba(18, 24, 43, 0.75);
+  color: #F7F5F0;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: border-color 160ms ease, background-color 160ms ease, color 160ms ease;
+}
+
+.ways-modal-close:hover,
+.ways-modal-close:focus-visible {
+  border-color: var(--ospira-gold);
+  background-color: rgba(177, 138, 56, 0.16);
+  color: var(--ospira-gold);
+  outline: none;
+}
+
+.ways-modal-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.875rem, 3vw, 2.375rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  color: #F7F5F0;
+  margin: 0 0 12px 0;
+}
+
+.ways-modal-statement {
+  font-family: var(--font-display);
+  font-size: clamp(1.0625rem, 1.4vw, 1.2rem);
+  font-weight: 600;
+  line-height: 1.45;
+  color: #F7F5F0;
+  margin: 0 0 10px 0;
+}
+
+.ways-modal-audience {
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: #C2C8D4;
+  margin: 0 0 22px 0;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(177, 138, 56, 0.18);
+}
+
+.ways-modal-features {
+  list-style: none;
+  margin: 0 0 28px 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.ways-modal-features li {
+  position: relative;
+  padding-left: 20px;
+  font-family: var(--font-sans);
+  font-size: 0.96875rem;
+  line-height: 1.55;
+  color: #C2C8D4;
+}
+
+.ways-modal-features li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.58em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--ospira-gold);
+}
+
+.ways-modal-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.ways-modal-footer .btn {
+  width: 100%;
+  justify-content: center;
+}
+
+@media (max-width: 480px) {
+  .ways-modal-backdrop {
+    padding: 12px;
+  }
+
+  .ways-modal-dialog {
+    padding: 22px 18px;
+    border-radius: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ways-modal-backdrop,
+  .ways-modal-dialog {
+    transition: none;
   }
 }
